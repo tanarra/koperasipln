@@ -1,0 +1,1419 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Users\DORAEMOON\AppData\Roaming\npm\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.8.3
+2 info using node@v24.15.0
+3 silly config load:file:C:\Users\DORAEMOON\AppData\Roaming\npm\node_modules\npm\npmrc
+4 silly config load:file:D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\.npmrc
+5 silly config load:file:C:\Users\DORAEMOON\.npmrc
+6 silly config load:file:C:\Users\DORAEMOON\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm ci
+8 verbose argv "ci" "--ignore-scripts" "--no-audit" "--no-fund" "--cache" ".npm-cache"
+9 verbose logfile logs-max:10 dir:D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\.npm-cache\_logs\2026-11-12T03_38_23_220Z-
+10 verbose logfile D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\.npm-cache\_logs\2026-11-12T03_38_23_220Z-debug-0.log
+11 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+12 silly logfile done cleaning log files
+13 http fetch GET https://registry.npmjs.org/npm attempt 1 failed with ECONNREFUSED
+14 silly idealTree buildDeps
+15 silly reify moves {}
+16 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@tailwindcss\oxide-wasm32-wasi
+17 silly reify mark deleted [
+17 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@tailwindcss\\oxide-wasm32-wasi'
+17 silly reify ]
+18 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\lightningcss-win32-arm64-msvc
+19 silly reify mark deleted [
+19 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\lightningcss-win32-arm64-msvc'
+19 silly reify ]
+20 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\lightningcss-linux-x64-musl
+21 silly reify mark deleted [
+21 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\lightningcss-linux-x64-musl'
+21 silly reify ]
+22 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\lightningcss-linux-x64-gnu
+23 silly reify mark deleted [
+23 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\lightningcss-linux-x64-gnu'
+23 silly reify ]
+24 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\lightningcss-linux-arm64-musl
+25 silly reify mark deleted [
+25 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\lightningcss-linux-arm64-musl'
+25 silly reify ]
+26 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\lightningcss-linux-arm64-gnu
+27 silly reify mark deleted [
+27 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\lightningcss-linux-arm64-gnu'
+27 silly reify ]
+28 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\lightningcss-linux-arm-gnueabihf
+29 silly reify mark deleted [
+29 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\lightningcss-linux-arm-gnueabihf'
+29 silly reify ]
+30 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\lightningcss-freebsd-x64
+31 silly reify mark deleted [
+31 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\lightningcss-freebsd-x64'
+31 silly reify ]
+32 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\lightningcss-darwin-x64
+33 silly reify mark deleted [
+33 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\lightningcss-darwin-x64'
+33 silly reify ]
+34 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\lightningcss-darwin-arm64
+35 silly reify mark deleted [
+35 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\lightningcss-darwin-arm64'
+35 silly reify ]
+36 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\lightningcss-android-arm64
+37 silly reify mark deleted [
+37 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\lightningcss-android-arm64'
+37 silly reify ]
+38 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@unrs\resolver-binding-win32-ia32-msvc
+39 silly reify mark deleted [
+39 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@unrs\\resolver-binding-win32-ia32-msvc'
+39 silly reify ]
+40 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@unrs\resolver-binding-win32-arm64-msvc
+41 silly reify mark deleted [
+41 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@unrs\\resolver-binding-win32-arm64-msvc'
+41 silly reify ]
+42 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@unrs\resolver-binding-openharmony-arm64
+43 silly reify mark deleted [
+43 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@unrs\\resolver-binding-openharmony-arm64'
+43 silly reify ]
+44 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@unrs\resolver-binding-linux-x64-musl
+45 silly reify mark deleted [
+45 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@unrs\\resolver-binding-linux-x64-musl'
+45 silly reify ]
+46 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@unrs\resolver-binding-linux-x64-gnu
+47 silly reify mark deleted [
+47 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@unrs\\resolver-binding-linux-x64-gnu'
+47 silly reify ]
+48 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@unrs\resolver-binding-linux-s390x-gnu
+49 silly reify mark deleted [
+49 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@unrs\\resolver-binding-linux-s390x-gnu'
+49 silly reify ]
+50 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@unrs\resolver-binding-linux-riscv64-musl
+51 silly reify mark deleted [
+51 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@unrs\\resolver-binding-linux-riscv64-musl'
+51 silly reify ]
+52 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@unrs\resolver-binding-linux-riscv64-gnu
+53 silly reify mark deleted [
+53 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@unrs\\resolver-binding-linux-riscv64-gnu'
+53 silly reify ]
+54 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@unrs\resolver-binding-linux-ppc64-gnu
+55 silly reify mark deleted [
+55 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@unrs\\resolver-binding-linux-ppc64-gnu'
+55 silly reify ]
+56 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@unrs\resolver-binding-linux-loong64-musl
+57 silly reify mark deleted [
+57 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@unrs\\resolver-binding-linux-loong64-musl'
+57 silly reify ]
+58 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@unrs\resolver-binding-linux-loong64-gnu
+59 silly reify mark deleted [
+59 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@unrs\\resolver-binding-linux-loong64-gnu'
+59 silly reify ]
+60 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@unrs\resolver-binding-linux-arm64-musl
+61 silly reify mark deleted [
+61 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@unrs\\resolver-binding-linux-arm64-musl'
+61 silly reify ]
+62 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@unrs\resolver-binding-linux-arm64-gnu
+63 silly reify mark deleted [
+63 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@unrs\\resolver-binding-linux-arm64-gnu'
+63 silly reify ]
+64 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@unrs\resolver-binding-linux-arm-musleabihf
+65 silly reify mark deleted [
+65 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@unrs\\resolver-binding-linux-arm-musleabihf'
+65 silly reify ]
+66 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@unrs\resolver-binding-linux-arm-gnueabihf
+67 silly reify mark deleted [
+67 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@unrs\\resolver-binding-linux-arm-gnueabihf'
+67 silly reify ]
+68 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@unrs\resolver-binding-freebsd-x64
+69 silly reify mark deleted [
+69 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@unrs\\resolver-binding-freebsd-x64'
+69 silly reify ]
+70 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@unrs\resolver-binding-darwin-x64
+71 silly reify mark deleted [
+71 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@unrs\\resolver-binding-darwin-x64'
+71 silly reify ]
+72 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@unrs\resolver-binding-darwin-arm64
+73 silly reify mark deleted [
+73 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@unrs\\resolver-binding-darwin-arm64'
+73 silly reify ]
+74 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@unrs\resolver-binding-android-arm64
+75 silly reify mark deleted [
+75 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@unrs\\resolver-binding-android-arm64'
+75 silly reify ]
+76 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@unrs\resolver-binding-android-arm-eabi
+77 silly reify mark deleted [
+77 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@unrs\\resolver-binding-android-arm-eabi'
+77 silly reify ]
+78 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@tailwindcss\oxide-win32-arm64-msvc
+79 silly reify mark deleted [
+79 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@tailwindcss\\oxide-win32-arm64-msvc'
+79 silly reify ]
+80 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@tailwindcss\oxide-linux-x64-musl
+81 silly reify mark deleted [
+81 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@tailwindcss\\oxide-linux-x64-musl'
+81 silly reify ]
+82 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@tailwindcss\oxide-linux-x64-gnu
+83 silly reify mark deleted [
+83 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@tailwindcss\\oxide-linux-x64-gnu'
+83 silly reify ]
+84 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@tailwindcss\oxide-linux-arm64-musl
+85 silly reify mark deleted [
+85 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@tailwindcss\\oxide-linux-arm64-musl'
+85 silly reify ]
+86 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@tailwindcss\oxide-linux-arm64-gnu
+87 silly reify mark deleted [
+87 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@tailwindcss\\oxide-linux-arm64-gnu'
+87 silly reify ]
+88 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@tailwindcss\oxide-linux-arm-gnueabihf
+89 silly reify mark deleted [
+89 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@tailwindcss\\oxide-linux-arm-gnueabihf'
+89 silly reify ]
+90 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@tailwindcss\oxide-freebsd-x64
+91 silly reify mark deleted [
+91 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@tailwindcss\\oxide-freebsd-x64'
+91 silly reify ]
+92 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@tailwindcss\oxide-darwin-x64
+93 silly reify mark deleted [
+93 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@tailwindcss\\oxide-darwin-x64'
+93 silly reify ]
+94 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@tailwindcss\oxide-darwin-arm64
+95 silly reify mark deleted [
+95 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@tailwindcss\\oxide-darwin-arm64'
+95 silly reify ]
+96 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@tailwindcss\oxide-android-arm64
+97 silly reify mark deleted [
+97 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@tailwindcss\\oxide-android-arm64'
+97 silly reify ]
+98 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@next\swc-win32-arm64-msvc
+99 silly reify mark deleted [
+99 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@next\\swc-win32-arm64-msvc'
+99 silly reify ]
+100 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@next\swc-linux-x64-musl
+101 silly reify mark deleted [
+101 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@next\\swc-linux-x64-musl'
+101 silly reify ]
+102 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@next\swc-linux-x64-gnu
+103 silly reify mark deleted [
+103 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@next\\swc-linux-x64-gnu'
+103 silly reify ]
+104 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@next\swc-linux-arm64-musl
+105 silly reify mark deleted [
+105 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@next\\swc-linux-arm64-musl'
+105 silly reify ]
+106 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@next\swc-linux-arm64-gnu
+107 silly reify mark deleted [
+107 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@next\\swc-linux-arm64-gnu'
+107 silly reify ]
+108 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@next\swc-darwin-x64
+109 silly reify mark deleted [
+109 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@next\\swc-darwin-x64'
+109 silly reify ]
+110 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@next\swc-darwin-arm64
+111 silly reify mark deleted [
+111 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@next\\swc-darwin-arm64'
+111 silly reify ]
+112 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@img\sharp-win32-ia32
+113 silly reify mark deleted [
+113 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@img\\sharp-win32-ia32'
+113 silly reify ]
+114 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@img\sharp-win32-arm64
+115 silly reify mark deleted [
+115 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@img\\sharp-win32-arm64'
+115 silly reify ]
+116 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@img\sharp-webcontainers-wasm32
+117 silly reify mark deleted [
+117 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@img\\sharp-webcontainers-wasm32'
+117 silly reify ]
+118 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@img\sharp-linuxmusl-x64
+119 silly reify mark deleted [
+119 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@img\\sharp-linuxmusl-x64'
+119 silly reify ]
+120 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@img\sharp-linuxmusl-arm64
+121 silly reify mark deleted [
+121 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@img\\sharp-linuxmusl-arm64'
+121 silly reify ]
+122 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@img\sharp-linux-x64
+123 silly reify mark deleted [
+123 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@img\\sharp-linux-x64'
+123 silly reify ]
+124 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@img\sharp-linux-s390x
+125 silly reify mark deleted [
+125 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@img\\sharp-linux-s390x'
+125 silly reify ]
+126 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@img\sharp-linux-riscv64
+127 silly reify mark deleted [
+127 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@img\\sharp-linux-riscv64'
+127 silly reify ]
+128 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@img\sharp-linux-ppc64
+129 silly reify mark deleted [
+129 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@img\\sharp-linux-ppc64'
+129 silly reify ]
+130 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@img\sharp-linux-arm64
+131 silly reify mark deleted [
+131 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@img\\sharp-linux-arm64'
+131 silly reify ]
+132 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@img\sharp-linux-arm
+133 silly reify mark deleted [
+133 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@img\\sharp-linux-arm'
+133 silly reify ]
+134 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@img\sharp-libvips-linuxmusl-x64
+135 silly reify mark deleted [
+135 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@img\\sharp-libvips-linuxmusl-x64'
+135 silly reify ]
+136 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@img\sharp-libvips-linuxmusl-arm64
+137 silly reify mark deleted [
+137 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@img\\sharp-libvips-linuxmusl-arm64'
+137 silly reify ]
+138 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@img\sharp-libvips-linux-x64
+139 silly reify mark deleted [
+139 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@img\\sharp-libvips-linux-x64'
+139 silly reify ]
+140 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@img\sharp-libvips-linux-s390x
+141 silly reify mark deleted [
+141 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@img\\sharp-libvips-linux-s390x'
+141 silly reify ]
+142 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@img\sharp-libvips-linux-riscv64
+143 silly reify mark deleted [
+143 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@img\\sharp-libvips-linux-riscv64'
+143 silly reify ]
+144 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@img\sharp-libvips-linux-ppc64
+145 silly reify mark deleted [
+145 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@img\\sharp-libvips-linux-ppc64'
+145 silly reify ]
+146 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@img\sharp-libvips-linux-arm64
+147 silly reify mark deleted [
+147 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@img\\sharp-libvips-linux-arm64'
+147 silly reify ]
+148 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@img\sharp-libvips-linux-arm
+149 silly reify mark deleted [
+149 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@img\\sharp-libvips-linux-arm'
+149 silly reify ]
+150 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@img\sharp-libvips-darwin-x64
+151 silly reify mark deleted [
+151 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@img\\sharp-libvips-darwin-x64'
+151 silly reify ]
+152 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@img\sharp-libvips-darwin-arm64
+153 silly reify mark deleted [
+153 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@img\\sharp-libvips-darwin-arm64'
+153 silly reify ]
+154 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@img\sharp-freebsd-wasm32
+155 silly reify mark deleted [
+155 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@img\\sharp-freebsd-wasm32'
+155 silly reify ]
+156 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@img\sharp-darwin-x64
+157 silly reify mark deleted [
+157 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@img\\sharp-darwin-x64'
+157 silly reify ]
+158 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@img\sharp-darwin-arm64
+159 silly reify mark deleted [
+159 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@img\\sharp-darwin-arm64'
+159 silly reify ]
+160 silly tarball no local data for zod@https://registry.npmjs.org/zod/-/zod-4.6.7.tgz. Extracting by manifest.
+161 silly tarball no local data for yocto-queue@https://registry.npmjs.org/yocto-queue/-/yocto-queue-0.1.0.tgz. Extracting by manifest.
+162 silly tarball no local data for zod-validation-error@https://registry.npmjs.org/zod-validation-error/-/zod-validation-error-4.0.2.tgz. Extracting by manifest.
+163 silly tarball no local data for zeptomatch@https://registry.npmjs.org/zeptomatch/-/zeptomatch-2.1.0.tgz. Extracting by manifest.
+164 silly tarball no local data for xtend@https://registry.npmjs.org/xtend/-/xtend-4.0.2.tgz. Extracting by manifest.
+165 silly tarball no local data for yallist@https://registry.npmjs.org/yallist/-/yallist-3.1.1.tgz. Extracting by manifest.
+166 silly tarball no local data for word-wrap@https://registry.npmjs.org/word-wrap/-/word-wrap-1.2.5.tgz. Extracting by manifest.
+167 silly tarball no local data for which-typed-array@https://registry.npmjs.org/which-typed-array/-/which-typed-array-1.1.24.tgz. Extracting by manifest.
+168 silly tarball no local data for which-collection@https://registry.npmjs.org/which-collection/-/which-collection-1.0.2.tgz. Extracting by manifest.
+169 silly tarball no local data for which-boxed-primitive@https://registry.npmjs.org/which-boxed-primitive/-/which-boxed-primitive-1.1.1.tgz. Extracting by manifest.
+170 silly tarball no local data for which-builtin-type@https://registry.npmjs.org/which-builtin-type/-/which-builtin-type-1.2.1.tgz. Extracting by manifest.
+171 silly tarball no local data for uri-js@https://registry.npmjs.org/uri-js/-/uri-js-4.4.1.tgz. Extracting by manifest.
+172 silly tarball no local data for valibot@https://registry.npmjs.org/valibot/-/valibot-1.4.2.tgz. Extracting by manifest.
+173 silly tarball no local data for update-browserslist-db@https://registry.npmjs.org/update-browserslist-db/-/update-browserslist-db-1.3.4.tgz. Extracting by manifest.
+174 silly tarball no local data for typescript-eslint@https://registry.npmjs.org/typescript-eslint/-/typescript-eslint-8.72.1.tgz. Extracting by manifest.
+175 silly tarball no local data for unrs-resolver@https://registry.npmjs.org/unrs-resolver/-/unrs-resolver-1.13.0.tgz. Extracting by manifest.
+176 silly tarball no local data for unbox-primitive@https://registry.npmjs.org/unbox-primitive/-/unbox-primitive-1.1.0.tgz. Extracting by manifest.
+177 silly tarball no local data for undici-types@https://registry.npmjs.org/undici-types/-/undici-types-6.21.0.tgz. Extracting by manifest.
+178 silly tarball no local data for typescript@https://registry.npmjs.org/typescript/-/typescript-5.9.3.tgz. Extracting by manifest.
+179 silly tarball no local data for typed-array-byte-length@https://registry.npmjs.org/typed-array-byte-length/-/typed-array-byte-length-1.0.3.tgz. Extracting by manifest.
+180 silly tarball no local data for typed-array-length@https://registry.npmjs.org/typed-array-length/-/typed-array-length-1.0.8.tgz. Extracting by manifest.
+181 silly tarball no local data for typed-array-byte-offset@https://registry.npmjs.org/typed-array-byte-offset/-/typed-array-byte-offset-1.0.5.tgz. Extracting by manifest.
+182 silly tarball no local data for typed-array-buffer@https://registry.npmjs.org/typed-array-buffer/-/typed-array-buffer-1.0.3.tgz. Extracting by manifest.
+183 silly tarball no local data for type-check@https://registry.npmjs.org/type-check/-/type-check-0.4.0.tgz. Extracting by manifest.
+184 silly tarball no local data for tslib@https://registry.npmjs.org/tslib/-/tslib-2.9.1.tgz. Extracting by manifest.
+185 silly tarball no local data for ts-api-utils@https://registry.npmjs.org/ts-api-utils/-/ts-api-utils-2.5.0.tgz. Extracting by manifest.
+186 silly tarball no local data for which@https://registry.npmjs.org/which/-/which-2.0.2.tgz. Extracting by manifest.
+187 silly tarball no local data for tsconfig-paths@https://registry.npmjs.org/tsconfig-paths/-/tsconfig-paths-3.15.0.tgz. Extracting by manifest.
+188 silly tarball no local data for to-regex-range@https://registry.npmjs.org/to-regex-range/-/to-regex-range-5.0.1.tgz. Extracting by manifest.
+189 silly tarball no local data for tailwindcss@https://registry.npmjs.org/tailwindcss/-/tailwindcss-4.3.3.tgz. Extracting by manifest.
+190 silly tarball no local data for tapable@https://registry.npmjs.org/tapable/-/tapable-2.3.3.tgz. Extracting by manifest.
+191 silly tarball no local data for supports-preserve-symlinks-flag@https://registry.npmjs.org/supports-preserve-symlinks-flag/-/supports-preserve-symlinks-flag-1.0.0.tgz. Extracting by manifest.
+192 silly tarball no local data for tinyglobby@https://registry.npmjs.org/tinyglobby/-/tinyglobby-0.2.17.tgz. Extracting by manifest.
+193 silly tarball no local data for supports-color@https://registry.npmjs.org/supports-color/-/supports-color-7.2.0.tgz. Extracting by manifest.
+194 silly tarball no local data for styled-jsx@https://registry.npmjs.org/styled-jsx/-/styled-jsx-5.1.6.tgz. Extracting by manifest.
+195 silly tarball no local data for strip-json-comments@https://registry.npmjs.org/strip-json-comments/-/strip-json-comments-3.1.1.tgz. Extracting by manifest.
+196 silly tarball no local data for string.prototype.trimstart@https://registry.npmjs.org/string.prototype.trimstart/-/string.prototype.trimstart-1.0.8.tgz. Extracting by manifest.
+197 silly tarball no local data for string.prototype.trimend@https://registry.npmjs.org/string.prototype.trimend/-/string.prototype.trimend-1.0.10.tgz. Extracting by manifest.
+198 silly tarball no local data for strip-bom@https://registry.npmjs.org/strip-bom/-/strip-bom-3.0.0.tgz. Extracting by manifest.
+199 silly tarball no local data for string.prototype.trim@https://registry.npmjs.org/string.prototype.trim/-/string.prototype.trim-1.2.11.tgz. Extracting by manifest.
+200 silly tarball no local data for string.prototype.matchall@https://registry.npmjs.org/string.prototype.matchall/-/string.prototype.matchall-4.1.0.tgz. Extracting by manifest.
+201 silly tarball no local data for string.prototype.includes@https://registry.npmjs.org/string.prototype.includes/-/string.prototype.includes-2.0.1.tgz. Extracting by manifest.
+202 silly tarball no local data for string.prototype.repeat@https://registry.npmjs.org/string.prototype.repeat/-/string.prototype.repeat-1.0.0.tgz. Extracting by manifest.
+203 silly tarball no local data for std-env@https://registry.npmjs.org/std-env/-/std-env-3.10.0.tgz. Extracting by manifest.
+204 silly tarball no local data for stable-hash@https://registry.npmjs.org/stable-hash/-/stable-hash-0.0.5.tgz. Extracting by manifest.
+205 silly tarball no local data for sql-escaper@https://registry.npmjs.org/sql-escaper/-/sql-escaper-1.5.2.tgz. Extracting by manifest.
+206 silly tarball no local data for stop-iteration-iterator@https://registry.npmjs.org/stop-iteration-iterator/-/stop-iteration-iterator-1.1.0.tgz. Extracting by manifest.
+207 silly tarball no local data for source-map-js@https://registry.npmjs.org/source-map-js/-/source-map-js-1.2.2.tgz. Extracting by manifest.
+208 silly tarball no local data for signal-exit@https://registry.npmjs.org/signal-exit/-/signal-exit-4.1.0.tgz. Extracting by manifest.
+209 silly tarball no local data for side-channel-weakmap@https://registry.npmjs.org/side-channel-weakmap/-/side-channel-weakmap-1.0.2.tgz. Extracting by manifest.
+210 silly tarball no local data for split2@https://registry.npmjs.org/split2/-/split2-4.2.0.tgz. Extracting by manifest.
+211 silly tarball no local data for side-channel-map@https://registry.npmjs.org/side-channel-map/-/side-channel-map-1.0.1.tgz. Extracting by manifest.
+212 silly tarball no local data for side-channel-list@https://registry.npmjs.org/side-channel-list/-/side-channel-list-1.0.1.tgz. Extracting by manifest.
+213 silly tarball no local data for sharp@https://registry.npmjs.org/sharp/-/sharp-0.35.5.tgz. Extracting by manifest.
+214 silly tarball no local data for side-channel@https://registry.npmjs.org/side-channel/-/side-channel-1.1.1.tgz. Extracting by manifest.
+215 silly tarball no local data for shebang-regex@https://registry.npmjs.org/shebang-regex/-/shebang-regex-3.0.0.tgz. Extracting by manifest.
+216 silly tarball no local data for set-function-name@https://registry.npmjs.org/set-function-name/-/set-function-name-2.0.2.tgz. Extracting by manifest.
+217 silly tarball no local data for set-function-length@https://registry.npmjs.org/set-function-length/-/set-function-length-1.2.2.tgz. Extracting by manifest.
+218 silly tarball no local data for set-proto@https://registry.npmjs.org/set-proto/-/set-proto-1.0.0.tgz. Extracting by manifest.
+219 silly tarball no local data for semver@https://registry.npmjs.org/semver/-/semver-6.3.1.tgz. Extracting by manifest.
+220 silly tarball no local data for scheduler@https://registry.npmjs.org/scheduler/-/scheduler-0.28.0.tgz. Extracting by manifest.
+221 silly tarball no local data for safer-buffer@https://registry.npmjs.org/safer-buffer/-/safer-buffer-2.1.2.tgz. Extracting by manifest.
+222 silly tarball no local data for shebang-command@https://registry.npmjs.org/shebang-command/-/shebang-command-2.0.0.tgz. Extracting by manifest.
+223 silly tarball no local data for safe-regex2@https://registry.npmjs.org/safe-regex2/-/safe-regex2-5.1.2.tgz. Extracting by manifest.
+224 silly tarball no local data for safe-regex-test@https://registry.npmjs.org/safe-regex-test/-/safe-regex-test-1.1.0.tgz. Extracting by manifest.
+225 silly tarball no local data for safe-array-concat@https://registry.npmjs.org/safe-array-concat/-/safe-array-concat-1.1.4.tgz. Extracting by manifest.
+226 silly tarball no local data for robust-predicates@https://registry.npmjs.org/robust-predicates/-/robust-predicates-3.0.3.tgz. Extracting by manifest.
+227 silly tarball no local data for reusify@https://registry.npmjs.org/reusify/-/reusify-1.1.0.tgz. Extracting by manifest.
+228 silly tarball no local data for safe-push-apply@https://registry.npmjs.org/safe-push-apply/-/safe-push-apply-1.0.0.tgz. Extracting by manifest.
+229 silly tarball no local data for ret@https://registry.npmjs.org/ret/-/ret-0.5.1.tgz. Extracting by manifest.
+230 silly tarball no local data for retry@https://registry.npmjs.org/retry/-/retry-0.12.0.tgz. Extracting by manifest.
+231 silly tarball no local data for resolve-pkg-maps@https://registry.npmjs.org/resolve-pkg-maps/-/resolve-pkg-maps-1.0.0.tgz. Extracting by manifest.
+232 silly tarball no local data for resolve@https://registry.npmjs.org/resolve/-/resolve-2.0.0-next.7.tgz. Extracting by manifest.
+233 silly tarball no local data for run-parallel@https://registry.npmjs.org/run-parallel/-/run-parallel-1.2.0.tgz. Extracting by manifest.
+234 silly tarball no local data for resolve-from@https://registry.npmjs.org/resolve-from/-/resolve-from-4.0.0.tgz. Extracting by manifest.
+235 silly tarball no local data for regexp.prototype.flags@https://registry.npmjs.org/regexp.prototype.flags/-/regexp.prototype.flags-1.5.4.tgz. Extracting by manifest.
+236 silly tarball no local data for remeda@https://registry.npmjs.org/remeda/-/remeda-2.33.4.tgz. Extracting by manifest.
+237 silly tarball no local data for require-from-string@https://registry.npmjs.org/require-from-string/-/require-from-string-2.0.2.tgz. Extracting by manifest.
+238 silly tarball no local data for reflect.getprototypeof@https://registry.npmjs.org/reflect.getprototypeof/-/reflect.getprototypeof-1.0.10.tgz. Extracting by manifest.
+239 silly tarball no local data for react-is@https://registry.npmjs.org/react-is/-/react-is-16.13.1.tgz. Extracting by manifest.
+240 silly tarball no local data for readdirp@https://registry.npmjs.org/readdirp/-/readdirp-5.1.1.tgz. Extracting by manifest.
+241 silly tarball no local data for queue-microtask@https://registry.npmjs.org/queue-microtask/-/queue-microtask-1.2.3.tgz. Extracting by manifest.
+242 silly tarball no local data for rc9@https://registry.npmjs.org/rc9/-/rc9-3.1.0.tgz. Extracting by manifest.
+243 silly tarball no local data for react-dom@https://registry.npmjs.org/react-dom/-/react-dom-19.3.0.tgz. Extracting by manifest.
+244 silly tarball no local data for react@https://registry.npmjs.org/react/-/react-19.3.0.tgz. Extracting by manifest.
+245 silly tarball no local data for pure-rand@https://registry.npmjs.org/pure-rand/-/pure-rand-6.1.0.tgz. Extracting by manifest.
+246 silly tarball no local data for prop-types@https://registry.npmjs.org/prop-types/-/prop-types-15.8.1.tgz. Extracting by manifest.
+247 silly tarball no local data for proper-lockfile@https://registry.npmjs.org/proper-lockfile/-/proper-lockfile-4.1.2.tgz. Extracting by manifest.
+248 silly tarball no local data for prelude-ls@https://registry.npmjs.org/prelude-ls/-/prelude-ls-1.2.1.tgz. Extracting by manifest.
+249 silly tarball no local data for postgres-bytea@https://registry.npmjs.org/postgres-bytea/-/postgres-bytea-1.0.1.tgz. Extracting by manifest.
+250 silly tarball no local data for prisma@https://registry.npmjs.org/prisma/-/prisma-7.10.1.tgz. Extracting by manifest.
+251 silly tarball no local data for postgres-interval@https://registry.npmjs.org/postgres-interval/-/postgres-interval-1.2.0.tgz. Extracting by manifest.
+252 silly tarball no local data for postgres-date@https://registry.npmjs.org/postgres-date/-/postgres-date-1.0.7.tgz. Extracting by manifest.
+253 silly tarball no local data for postgres-array@https://registry.npmjs.org/postgres-array/-/postgres-array-3.0.4.tgz. Extracting by manifest.
+254 silly tarball no local data for postcss@https://registry.npmjs.org/postcss/-/postcss-8.5.23.tgz. Extracting by manifest.
+255 silly tarball no local data for postgres@https://registry.npmjs.org/postgres/-/postgres-3.4.7.tgz. Extracting by manifest.
+256 silly tarball no local data for pkg-types@https://registry.npmjs.org/pkg-types/-/pkg-types-2.4.0.tgz. Extracting by manifest.
+257 silly tarball no local data for possible-typed-array-names@https://registry.npmjs.org/possible-typed-array-names/-/possible-typed-array-names-1.1.0.tgz. Extracting by manifest.
+258 silly tarball no local data for picocolors@https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz. Extracting by manifest.
+259 silly tarball no local data for picomatch@https://registry.npmjs.org/picomatch/-/picomatch-2.3.2.tgz. Extracting by manifest.
+260 silly tarball no local data for pgpass@https://registry.npmjs.org/pgpass/-/pgpass-1.0.5.tgz. Extracting by manifest.
+261 silly tarball no local data for pg-pool@https://registry.npmjs.org/pg-pool/-/pg-pool-3.14.0.tgz. Extracting by manifest.
+262 silly tarball no local data for punycode@https://registry.npmjs.org/punycode/-/punycode-2.3.1.tgz. Extracting by manifest.
+263 silly tarball no local data for pg-types@https://registry.npmjs.org/pg-types/-/pg-types-2.2.0.tgz. Extracting by manifest.
+264 silly tarball no local data for pg-protocol@https://registry.npmjs.org/pg-protocol/-/pg-protocol-1.16.1.tgz. Extracting by manifest.
+265 silly tarball no local data for pg-int8@https://registry.npmjs.org/pg-int8/-/pg-int8-1.0.1.tgz. Extracting by manifest.
+266 silly tarball no local data for pg-cloudflare@https://registry.npmjs.org/pg-cloudflare/-/pg-cloudflare-1.4.1.tgz. Extracting by manifest.
+267 silly tarball no local data for pg-connection-string@https://registry.npmjs.org/pg-connection-string/-/pg-connection-string-2.14.1.tgz. Extracting by manifest.
+268 silly tarball no local data for perfect-debounce@https://registry.npmjs.org/perfect-debounce/-/perfect-debounce-2.1.0.tgz. Extracting by manifest.
+269 silly tarball no local data for pg@https://registry.npmjs.org/pg/-/pg-8.23.1.tgz. Extracting by manifest.
+270 silly tarball no local data for parent-module@https://registry.npmjs.org/parent-module/-/parent-module-1.0.1.tgz. Extracting by manifest.
+271 silly tarball no local data for pathe@https://registry.npmjs.org/pathe/-/pathe-2.0.3.tgz. Extracting by manifest.
+272 silly tarball no local data for path-exists@https://registry.npmjs.org/path-exists/-/path-exists-4.0.0.tgz. Extracting by manifest.
+273 silly tarball no local data for path-parse@https://registry.npmjs.org/path-parse/-/path-parse-1.0.7.tgz. Extracting by manifest.
+274 silly tarball no local data for p-locate@https://registry.npmjs.org/p-locate/-/p-locate-5.0.0.tgz. Extracting by manifest.
+275 silly tarball no local data for p-limit@https://registry.npmjs.org/p-limit/-/p-limit-3.1.0.tgz. Extracting by manifest.
+276 silly tarball no local data for own-keys@https://registry.npmjs.org/own-keys/-/own-keys-1.0.2.tgz. Extracting by manifest.
+277 silly tarball no local data for ohash@https://registry.npmjs.org/ohash/-/ohash-2.0.12.tgz. Extracting by manifest.
+278 silly tarball no local data for object.values@https://registry.npmjs.org/object.values/-/object.values-1.2.1.tgz. Extracting by manifest.
+279 silly tarball no local data for path-key@https://registry.npmjs.org/path-key/-/path-key-3.1.1.tgz. Extracting by manifest.
+280 silly tarball no local data for object.groupby@https://registry.npmjs.org/object.groupby/-/object.groupby-1.0.3.tgz. Extracting by manifest.
+281 silly tarball no local data for optionator@https://registry.npmjs.org/optionator/-/optionator-0.9.4.tgz. Extracting by manifest.
+282 silly tarball no local data for object.fromentries@https://registry.npmjs.org/object.fromentries/-/object.fromentries-2.0.8.tgz. Extracting by manifest.
+283 silly tarball no local data for object-keys@https://registry.npmjs.org/object-keys/-/object-keys-1.1.1.tgz. Extracting by manifest.
+284 silly tarball no local data for object.assign@https://registry.npmjs.org/object.assign/-/object.assign-4.1.7.tgz. Extracting by manifest.
+285 silly tarball no local data for object-inspect@https://registry.npmjs.org/object-inspect/-/object-inspect-1.13.4.tgz. Extracting by manifest.
+286 silly tarball no local data for object.entries@https://registry.npmjs.org/object.entries/-/object.entries-1.1.9.tgz. Extracting by manifest.
+287 silly tarball no local data for object-assign@https://registry.npmjs.org/object-assign/-/object-assign-4.1.1.tgz. Extracting by manifest.
+288 silly tarball no local data for node-releases@https://registry.npmjs.org/node-releases/-/node-releases-2.0.63.tgz. Extracting by manifest.
+289 silly tarball no local data for node-exports-info@https://registry.npmjs.org/node-exports-info/-/node-exports-info-1.6.2.tgz. Extracting by manifest.
+290 silly tarball no local data for natural-compare@https://registry.npmjs.org/natural-compare/-/natural-compare-1.4.0.tgz. Extracting by manifest.
+291 silly tarball no local data for napi-postinstall@https://registry.npmjs.org/napi-postinstall/-/napi-postinstall-0.3.7.tgz. Extracting by manifest.
+292 silly tarball no local data for named-placeholders@https://registry.npmjs.org/named-placeholders/-/named-placeholders-1.1.6.tgz. Extracting by manifest.
+293 silly tarball no local data for mysql2@https://registry.npmjs.org/mysql2/-/mysql2-3.24.4.tgz. Extracting by manifest.
+294 silly tarball no local data for ms@https://registry.npmjs.org/ms/-/ms-2.1.3.tgz. Extracting by manifest.
+295 silly tarball no local data for nanoid@https://registry.npmjs.org/nanoid/-/nanoid-3.3.20.tgz. Extracting by manifest.
+296 silly tarball no local data for minimist@https://registry.npmjs.org/minimist/-/minimist-1.2.8.tgz. Extracting by manifest.
+297 silly tarball no local data for minimatch@https://registry.npmjs.org/minimatch/-/minimatch-3.1.5.tgz. Extracting by manifest.
+298 silly tarball no local data for micromatch@https://registry.npmjs.org/micromatch/-/micromatch-4.0.8.tgz. Extracting by manifest.
+299 silly tarball no local data for magic-string@https://registry.npmjs.org/magic-string/-/magic-string-0.30.21.tgz. Extracting by manifest.
+300 silly tarball no local data for math-intrinsics@https://registry.npmjs.org/math-intrinsics/-/math-intrinsics-1.1.0.tgz. Extracting by manifest.
+301 silly tarball no local data for next@https://registry.npmjs.org/next/-/next-16.4.3.tgz. Extracting by manifest.
+302 silly tarball no local data for lru.min@https://registry.npmjs.org/lru.min/-/lru.min-1.1.5.tgz. Extracting by manifest.
+303 silly tarball no local data for merge2@https://registry.npmjs.org/merge2/-/merge2-1.4.1.tgz. Extracting by manifest.
+304 silly tarball no local data for lru-cache@https://registry.npmjs.org/lru-cache/-/lru-cache-5.1.1.tgz. Extracting by manifest.
+305 silly tarball no local data for long@https://registry.npmjs.org/long/-/long-5.3.2.tgz. Extracting by manifest.
+306 silly tarball no local data for lodash.merge@https://registry.npmjs.org/lodash.merge/-/lodash.merge-4.6.2.tgz. Extracting by manifest.
+307 silly tarball no local data for locate-path@https://registry.npmjs.org/locate-path/-/locate-path-6.0.0.tgz. Extracting by manifest.
+308 silly tarball no local data for loose-envify@https://registry.npmjs.org/loose-envify/-/loose-envify-1.4.0.tgz. Extracting by manifest.
+309 silly tarball no local data for levn@https://registry.npmjs.org/levn/-/levn-0.4.1.tgz. Extracting by manifest.
+310 silly tarball no local data for lightningcss-win32-x64-msvc@https://registry.npmjs.org/lightningcss-win32-x64-msvc/-/lightningcss-win32-x64-msvc-1.32.0.tgz. Extracting by manifest.
+311 silly tarball no local data for lodash@https://registry.npmjs.org/lodash/-/lodash-4.18.1.tgz. Extracting by manifest.
+312 silly tarball no local data for lightningcss@https://registry.npmjs.org/lightningcss/-/lightningcss-1.32.0.tgz. Extracting by manifest.
+313 silly tarball no local data for language-subtag-registry@https://registry.npmjs.org/language-subtag-registry/-/language-subtag-registry-0.3.23.tgz. Extracting by manifest.
+314 silly tarball no local data for json5@https://registry.npmjs.org/json5/-/json5-2.2.3.tgz. Extracting by manifest.
+315 silly tarball no local data for jsx-ast-utils@https://registry.npmjs.org/jsx-ast-utils/-/jsx-ast-utils-3.3.5.tgz. Extracting by manifest.
+316 silly tarball no local data for keyv@https://registry.npmjs.org/keyv/-/keyv-4.5.4.tgz. Extracting by manifest.
+317 silly tarball no local data for language-tags@https://registry.npmjs.org/language-tags/-/language-tags-1.0.9.tgz. Extracting by manifest.
+318 silly tarball no local data for json-stable-stringify-without-jsonify@https://registry.npmjs.org/json-stable-stringify-without-jsonify/-/json-stable-stringify-without-jsonify-1.0.1.tgz. Extracting by manifest.
+319 silly tarball no local data for json-schema-traverse@https://registry.npmjs.org/json-schema-traverse/-/json-schema-traverse-0.4.1.tgz. Extracting by manifest.
+320 silly tarball no local data for jsesc@https://registry.npmjs.org/jsesc/-/jsesc-3.1.0.tgz. Extracting by manifest.
+321 silly tarball no local data for json-buffer@https://registry.npmjs.org/json-buffer/-/json-buffer-3.0.1.tgz. Extracting by manifest.
+322 silly tarball no local data for js-yaml@https://registry.npmjs.org/js-yaml/-/js-yaml-4.3.2.tgz. Extracting by manifest.
+323 silly tarball no local data for iterator.prototype@https://registry.npmjs.org/iterator.prototype/-/iterator.prototype-1.1.5.tgz. Extracting by manifest.
+324 silly tarball no local data for js-tokens@https://registry.npmjs.org/js-tokens/-/js-tokens-4.0.0.tgz. Extracting by manifest.
+325 silly tarball no local data for jiti@https://registry.npmjs.org/jiti/-/jiti-2.7.0.tgz. Extracting by manifest.
+326 silly tarball no local data for isexe@https://registry.npmjs.org/isexe/-/isexe-2.0.0.tgz. Extracting by manifest.
+327 silly tarball no local data for is-weakset@https://registry.npmjs.org/is-weakset/-/is-weakset-2.0.4.tgz. Extracting by manifest.
+328 silly tarball no local data for isarray@https://registry.npmjs.org/isarray/-/isarray-2.0.5.tgz. Extracting by manifest.
+329 silly tarball no local data for is-weakref@https://registry.npmjs.org/is-weakref/-/is-weakref-1.1.1.tgz. Extracting by manifest.
+330 silly tarball no local data for is-weakmap@https://registry.npmjs.org/is-weakmap/-/is-weakmap-2.0.2.tgz. Extracting by manifest.
+331 silly tarball no local data for is-typed-array@https://registry.npmjs.org/is-typed-array/-/is-typed-array-1.1.15.tgz. Extracting by manifest.
+332 silly tarball no local data for is-symbol@https://registry.npmjs.org/is-symbol/-/is-symbol-1.1.1.tgz. Extracting by manifest.
+333 silly tarball no local data for is-string@https://registry.npmjs.org/is-string/-/is-string-1.1.1.tgz. Extracting by manifest.
+334 silly tarball no local data for is-shared-array-buffer@https://registry.npmjs.org/is-shared-array-buffer/-/is-shared-array-buffer-1.0.4.tgz. Extracting by manifest.
+335 silly tarball no local data for is-number-object@https://registry.npmjs.org/is-number-object/-/is-number-object-1.1.1.tgz. Extracting by manifest.
+336 silly tarball no local data for is-set@https://registry.npmjs.org/is-set/-/is-set-2.0.3.tgz. Extracting by manifest.
+337 silly tarball no local data for is-property@https://registry.npmjs.org/is-property/-/is-property-1.0.2.tgz. Extracting by manifest.
+338 silly tarball no local data for is-number@https://registry.npmjs.org/is-number/-/is-number-7.0.0.tgz. Extracting by manifest.
+339 silly tarball no local data for is-glob@https://registry.npmjs.org/is-glob/-/is-glob-4.0.3.tgz. Extracting by manifest.
+340 silly tarball no local data for is-regex@https://registry.npmjs.org/is-regex/-/is-regex-1.2.1.tgz. Extracting by manifest.
+341 silly tarball no local data for is-map@https://registry.npmjs.org/is-map/-/is-map-2.0.3.tgz. Extracting by manifest.
+342 silly tarball no local data for is-negative-zero@https://registry.npmjs.org/is-negative-zero/-/is-negative-zero-2.0.3.tgz. Extracting by manifest.
+343 silly tarball no local data for is-generator-function@https://registry.npmjs.org/is-generator-function/-/is-generator-function-1.1.2.tgz. Extracting by manifest.
+344 silly tarball no local data for is-finalizationregistry@https://registry.npmjs.org/is-finalizationregistry/-/is-finalizationregistry-1.1.1.tgz. Extracting by manifest.
+345 silly tarball no local data for is-date-object@https://registry.npmjs.org/is-date-object/-/is-date-object-1.1.0.tgz. Extracting by manifest.
+346 silly tarball no local data for is-extglob@https://registry.npmjs.org/is-extglob/-/is-extglob-2.1.1.tgz. Extracting by manifest.
+347 silly tarball no local data for is-document.all@https://registry.npmjs.org/is-document.all/-/is-document.all-1.0.0.tgz. Extracting by manifest.
+348 silly tarball no local data for is-callable@https://registry.npmjs.org/is-callable/-/is-callable-1.2.7.tgz. Extracting by manifest.
+349 silly tarball no local data for is-boolean-object@https://registry.npmjs.org/is-boolean-object/-/is-boolean-object-1.2.2.tgz. Extracting by manifest.
+350 silly tarball no local data for is-data-view@https://registry.npmjs.org/is-data-view/-/is-data-view-1.0.2.tgz. Extracting by manifest.
+351 silly tarball no local data for is-bun-module@https://registry.npmjs.org/is-bun-module/-/is-bun-module-2.0.0.tgz. Extracting by manifest.
+352 silly tarball no local data for is-bigint@https://registry.npmjs.org/is-bigint/-/is-bigint-1.1.0.tgz. Extracting by manifest.
+353 silly tarball no local data for is-core-module@https://registry.npmjs.org/is-core-module/-/is-core-module-2.17.0.tgz. Extracting by manifest.
+354 silly tarball no local data for is-array-buffer@https://registry.npmjs.org/is-array-buffer/-/is-array-buffer-3.0.5.tgz. Extracting by manifest.
+355 silly tarball no local data for is-async-function@https://registry.npmjs.org/is-async-function/-/is-async-function-2.1.1.tgz. Extracting by manifest.
+356 silly tarball no local data for internmap@https://registry.npmjs.org/internmap/-/internmap-2.0.3.tgz. Extracting by manifest.
+357 silly tarball no local data for import-fresh@https://registry.npmjs.org/import-fresh/-/import-fresh-3.3.1.tgz. Extracting by manifest.
+358 silly tarball no local data for imurmurhash@https://registry.npmjs.org/imurmurhash/-/imurmurhash-0.1.4.tgz. Extracting by manifest.
+359 silly tarball no local data for ignore@https://registry.npmjs.org/ignore/-/ignore-5.3.2.tgz. Extracting by manifest.
+360 silly tarball no local data for internal-slot@https://registry.npmjs.org/internal-slot/-/internal-slot-1.1.0.tgz. Extracting by manifest.
+361 silly tarball no local data for hermes-estree@https://registry.npmjs.org/hermes-estree/-/hermes-estree-0.25.1.tgz. Extracting by manifest.
+362 silly tarball no local data for iconv-lite@https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.7.3.tgz. Extracting by manifest.
+363 silly tarball no local data for has-tostringtag@https://registry.npmjs.org/has-tostringtag/-/has-tostringtag-1.0.2.tgz. Extracting by manifest.
+364 silly tarball no local data for hermes-parser@https://registry.npmjs.org/hermes-parser/-/hermes-parser-0.25.1.tgz. Extracting by manifest.
+365 silly tarball no local data for has-symbols@https://registry.npmjs.org/has-symbols/-/has-symbols-1.1.0.tgz. Extracting by manifest.
+366 silly tarball no local data for hasown@https://registry.npmjs.org/hasown/-/hasown-2.0.4.tgz. Extracting by manifest.
+367 silly tarball no local data for has-proto@https://registry.npmjs.org/has-proto/-/has-proto-1.2.0.tgz. Extracting by manifest.
+368 silly tarball no local data for has-bigints@https://registry.npmjs.org/has-bigints/-/has-bigints-1.1.0.tgz. Extracting by manifest.
+369 silly tarball no local data for has-property-descriptors@https://registry.npmjs.org/has-property-descriptors/-/has-property-descriptors-1.0.2.tgz. Extracting by manifest.
+370 silly tarball no local data for graphmatch@https://registry.npmjs.org/graphmatch/-/graphmatch-1.1.1.tgz. Extracting by manifest.
+371 silly tarball no local data for has-flag@https://registry.npmjs.org/has-flag/-/has-flag-4.0.0.tgz. Extracting by manifest.
+372 silly tarball no local data for grammex@https://registry.npmjs.org/grammex/-/grammex-3.1.13.tgz. Extracting by manifest.
+373 silly tarball no local data for globalthis@https://registry.npmjs.org/globalthis/-/globalthis-1.0.4.tgz. Extracting by manifest.
+374 silly tarball no local data for graceful-fs@https://registry.npmjs.org/graceful-fs/-/graceful-fs-4.2.11.tgz. Extracting by manifest.
+375 silly tarball no local data for globals@https://registry.npmjs.org/globals/-/globals-14.0.0.tgz. Extracting by manifest.
+376 silly tarball no local data for gopd@https://registry.npmjs.org/gopd/-/gopd-1.2.0.tgz. Extracting by manifest.
+377 silly tarball no local data for glob-parent@https://registry.npmjs.org/glob-parent/-/glob-parent-6.0.2.tgz. Extracting by manifest.
+378 silly tarball no local data for giget@https://registry.npmjs.org/giget/-/giget-3.3.1.tgz. Extracting by manifest.
+379 silly tarball no local data for get-proto@https://registry.npmjs.org/get-proto/-/get-proto-1.0.1.tgz. Extracting by manifest.
+380 silly tarball no local data for get-tsconfig@https://registry.npmjs.org/get-tsconfig/-/get-tsconfig-4.14.3.tgz. Extracting by manifest.
+381 silly tarball no local data for generator-function@https://registry.npmjs.org/generator-function/-/generator-function-2.0.1.tgz. Extracting by manifest.
+382 silly tarball no local data for get-port-please@https://registry.npmjs.org/get-port-please/-/get-port-please-3.2.0.tgz. Extracting by manifest.
+383 silly tarball no local data for get-symbol-description@https://registry.npmjs.org/get-symbol-description/-/get-symbol-description-1.1.0.tgz. Extracting by manifest.
+384 silly tarball no local data for get-intrinsic@https://registry.npmjs.org/get-intrinsic/-/get-intrinsic-1.3.0.tgz. Extracting by manifest.
+385 silly tarball no local data for functions-have-names@https://registry.npmjs.org/functions-have-names/-/functions-have-names-1.2.3.tgz. Extracting by manifest.
+386 silly tarball no local data for generate-function@https://registry.npmjs.org/generate-function/-/generate-function-2.3.1.tgz. Extracting by manifest.
+387 silly tarball no local data for gensync@https://registry.npmjs.org/gensync/-/gensync-1.0.0-beta.2.tgz. Extracting by manifest.
+388 silly tarball no local data for function.prototype.name@https://registry.npmjs.org/function.prototype.name/-/function.prototype.name-1.2.0.tgz. Extracting by manifest.
+389 silly tarball no local data for function-bind@https://registry.npmjs.org/function-bind/-/function-bind-1.1.2.tgz. Extracting by manifest.
+390 silly tarball no local data for flatted@https://registry.npmjs.org/flatted/-/flatted-3.4.4.tgz. Extracting by manifest.
+391 silly tarball no local data for flat-cache@https://registry.npmjs.org/flat-cache/-/flat-cache-4.0.1.tgz. Extracting by manifest.
+392 silly tarball no local data for foreground-child@https://registry.npmjs.org/foreground-child/-/foreground-child-3.3.1.tgz. Extracting by manifest.
+393 silly tarball no local data for find-up@https://registry.npmjs.org/find-up/-/find-up-5.0.0.tgz. Extracting by manifest.
+394 silly tarball no local data for find-my-way@https://registry.npmjs.org/find-my-way/-/find-my-way-9.7.0.tgz. Extracting by manifest.
+395 silly tarball no local data for file-entry-cache@https://registry.npmjs.org/file-entry-cache/-/file-entry-cache-8.0.0.tgz. Extracting by manifest.
+396 silly tarball no local data for fill-range@https://registry.npmjs.org/fill-range/-/fill-range-7.1.1.tgz. Extracting by manifest.
+397 silly tarball no local data for fast-uri@https://registry.npmjs.org/fast-uri/-/fast-uri-3.1.9.tgz. Extracting by manifest.
+398 silly tarball no local data for fastq@https://registry.npmjs.org/fastq/-/fastq-1.20.3.tgz. Extracting by manifest.
+399 silly tarball no local data for fast-json-stable-stringify@https://registry.npmjs.org/fast-json-stable-stringify/-/fast-json-stable-stringify-2.1.0.tgz. Extracting by manifest.
+400 silly tarball no local data for fast-querystring@https://registry.npmjs.org/fast-querystring/-/fast-querystring-1.1.2.tgz. Extracting by manifest.
+401 silly tarball no local data for fast-glob@https://registry.npmjs.org/fast-glob/-/fast-glob-3.3.1.tgz. Extracting by manifest.
+402 silly tarball no local data for fast-levenshtein@https://registry.npmjs.org/fast-levenshtein/-/fast-levenshtein-2.0.6.tgz. Extracting by manifest.
+403 silly tarball no local data for for-each@https://registry.npmjs.org/for-each/-/for-each-0.3.5.tgz. Extracting by manifest.
+404 silly tarball no local data for fast-deep-equal@https://registry.npmjs.org/fast-deep-equal/-/fast-deep-equal-3.1.3.tgz. Extracting by manifest.
+405 silly tarball no local data for exsolve@https://registry.npmjs.org/exsolve/-/exsolve-1.2.0.tgz. Extracting by manifest.
+406 silly tarball no local data for fast-decode-uri-component@https://registry.npmjs.org/fast-decode-uri-component/-/fast-decode-uri-component-1.0.1.tgz. Extracting by manifest.
+407 silly tarball no local data for fast-check@https://registry.npmjs.org/fast-check/-/fast-check-3.23.2.tgz. Extracting by manifest.
+408 silly tarball no local data for esutils@https://registry.npmjs.org/esutils/-/esutils-2.0.3.tgz. Extracting by manifest.
+409 silly tarball no local data for esrecurse@https://registry.npmjs.org/esrecurse/-/esrecurse-4.3.0.tgz. Extracting by manifest.
+410 silly tarball no local data for esquery@https://registry.npmjs.org/esquery/-/esquery-1.7.0.tgz. Extracting by manifest.
+411 silly tarball no local data for estraverse@https://registry.npmjs.org/estraverse/-/estraverse-5.3.0.tgz. Extracting by manifest.
+412 silly tarball no local data for espree@https://registry.npmjs.org/espree/-/espree-10.4.0.tgz. Extracting by manifest.
+413 silly tarball no local data for eslint-visitor-keys@https://registry.npmjs.org/eslint-visitor-keys/-/eslint-visitor-keys-4.2.1.tgz. Extracting by manifest.
+414 silly tarball no local data for eslint-scope@https://registry.npmjs.org/eslint-scope/-/eslint-scope-8.4.0.tgz. Extracting by manifest.
+415 silly tarball no local data for eslint-plugin-react-hooks@https://registry.npmjs.org/eslint-plugin-react-hooks/-/eslint-plugin-react-hooks-7.1.1.tgz. Extracting by manifest.
+416 silly tarball no local data for eslint-plugin-react@https://registry.npmjs.org/eslint-plugin-react/-/eslint-plugin-react-7.37.5.tgz. Extracting by manifest.
+417 silly tarball no local data for eslint-plugin-jsx-a11y@https://registry.npmjs.org/eslint-plugin-jsx-a11y/-/eslint-plugin-jsx-a11y-6.10.2.tgz. Extracting by manifest.
+418 silly tarball no local data for eslint-import-resolver-typescript@https://registry.npmjs.org/eslint-import-resolver-typescript/-/eslint-import-resolver-typescript-3.10.1.tgz. Extracting by manifest.
+419 silly tarball no local data for eslint-module-utils@https://registry.npmjs.org/eslint-module-utils/-/eslint-module-utils-2.14.0.tgz. Extracting by manifest.
+420 silly tarball no local data for eslint-config-next@https://registry.npmjs.org/eslint-config-next/-/eslint-config-next-16.4.3.tgz. Extracting by manifest.
+421 silly tarball no local data for eslint-import-resolver-node@https://registry.npmjs.org/eslint-import-resolver-node/-/eslint-import-resolver-node-0.3.10.tgz. Extracting by manifest.
+422 silly tarball no local data for eslint@https://registry.npmjs.org/eslint/-/eslint-9.39.5.tgz. Extracting by manifest.
+423 silly tarball no local data for eslint-plugin-import@https://registry.npmjs.org/eslint-plugin-import/-/eslint-plugin-import-2.32.0.tgz. Extracting by manifest.
+424 silly tarball no local data for escape-string-regexp@https://registry.npmjs.org/escape-string-regexp/-/escape-string-regexp-4.0.0.tgz. Extracting by manifest.
+425 silly tarball no local data for es-to-primitive@https://registry.npmjs.org/es-to-primitive/-/es-to-primitive-1.3.4.tgz. Extracting by manifest.
+426 silly tarball no local data for escalade@https://registry.npmjs.org/escalade/-/escalade-3.2.0.tgz. Extracting by manifest.
+427 silly tarball no local data for es-set-tostringtag@https://registry.npmjs.org/es-set-tostringtag/-/es-set-tostringtag-2.1.0.tgz. Extracting by manifest.
+428 silly tarball no local data for es-object-atoms@https://registry.npmjs.org/es-object-atoms/-/es-object-atoms-1.1.2.tgz. Extracting by manifest.
+429 silly tarball no local data for es-shim-unscopables@https://registry.npmjs.org/es-shim-unscopables/-/es-shim-unscopables-1.1.0.tgz. Extracting by manifest.
+430 silly tarball no local data for es-iterator-helpers@https://registry.npmjs.org/es-iterator-helpers/-/es-iterator-helpers-1.4.0.tgz. Extracting by manifest.
+431 silly tarball no local data for es-abstract-get@https://registry.npmjs.org/es-abstract-get/-/es-abstract-get-1.0.0.tgz. Extracting by manifest.
+432 silly tarball no local data for es-define-property@https://registry.npmjs.org/es-define-property/-/es-define-property-1.0.1.tgz. Extracting by manifest.
+433 silly tarball no local data for es-errors@https://registry.npmjs.org/es-errors/-/es-errors-1.3.0.tgz. Extracting by manifest.
+434 silly tarball no local data for env-paths@https://registry.npmjs.org/env-paths/-/env-paths-3.0.0.tgz. Extracting by manifest.
+435 silly tarball no local data for enhanced-resolve@https://registry.npmjs.org/enhanced-resolve/-/enhanced-resolve-5.26.0.tgz. Extracting by manifest.
+436 silly tarball no local data for es-abstract@https://registry.npmjs.org/es-abstract/-/es-abstract-1.24.2.tgz. Extracting by manifest.
+437 silly tarball no local data for emoji-regex@https://registry.npmjs.org/emoji-regex/-/emoji-regex-9.2.2.tgz. Extracting by manifest.
+438 silly tarball no local data for empathic@https://registry.npmjs.org/empathic/-/empathic-2.0.0.tgz. Extracting by manifest.
+439 silly tarball no local data for elkjs@https://registry.npmjs.org/elkjs/-/elkjs-0.11.1.tgz. Extracting by manifest.
+440 silly tarball no local data for effect@https://registry.npmjs.org/effect/-/effect-3.20.0.tgz. Extracting by manifest.
+441 silly tarball no local data for dotenv@https://registry.npmjs.org/dotenv/-/dotenv-18.0.9.tgz. Extracting by manifest.
+442 silly tarball no local data for electron-to-chromium@https://registry.npmjs.org/electron-to-chromium/-/electron-to-chromium-1.5.472.tgz. Extracting by manifest.
+443 silly tarball no local data for detect-libc@https://registry.npmjs.org/detect-libc/-/detect-libc-2.1.2.tgz. Extracting by manifest.
+444 silly tarball no local data for dunder-proto@https://registry.npmjs.org/dunder-proto/-/dunder-proto-1.0.1.tgz. Extracting by manifest.
+445 silly tarball no local data for delaunator@https://registry.npmjs.org/delaunator/-/delaunator-5.1.0.tgz. Extracting by manifest.
+446 silly tarball no local data for destr@https://registry.npmjs.org/destr/-/destr-2.0.5.tgz. Extracting by manifest.
+447 silly tarball no local data for doctrine@https://registry.npmjs.org/doctrine/-/doctrine-2.1.0.tgz. Extracting by manifest.
+448 silly tarball no local data for defu@https://registry.npmjs.org/defu/-/defu-6.1.7.tgz. Extracting by manifest.
+449 silly tarball no local data for define-properties@https://registry.npmjs.org/define-properties/-/define-properties-1.2.1.tgz. Extracting by manifest.
+450 silly tarball no local data for define-data-property@https://registry.npmjs.org/define-data-property/-/define-data-property-1.1.4.tgz. Extracting by manifest.
+451 silly tarball no local data for deepmerge-ts@https://registry.npmjs.org/deepmerge-ts/-/deepmerge-ts-8.0.2.tgz. Extracting by manifest.
+452 silly tarball no local data for data-view-byte-offset@https://registry.npmjs.org/data-view-byte-offset/-/data-view-byte-offset-1.0.1.tgz. Extracting by manifest.
+453 silly tarball no local data for deep-is@https://registry.npmjs.org/deep-is/-/deep-is-0.1.4.tgz. Extracting by manifest.
+454 silly tarball no local data for debug@https://registry.npmjs.org/debug/-/debug-4.4.3.tgz. Extracting by manifest.
+455 silly tarball no local data for damerau-levenshtein@https://registry.npmjs.org/damerau-levenshtein/-/damerau-levenshtein-1.0.8.tgz. Extracting by manifest.
+456 silly tarball no local data for data-view-buffer@https://registry.npmjs.org/data-view-buffer/-/data-view-buffer-1.0.2.tgz. Extracting by manifest.
+457 silly tarball no local data for data-view-byte-length@https://registry.npmjs.org/data-view-byte-length/-/data-view-byte-length-1.0.2.tgz. Extracting by manifest.
+458 silly tarball no local data for d3-time-format@https://registry.npmjs.org/d3-time-format/-/d3-time-format-4.1.0.tgz. Extracting by manifest.
+459 silly tarball no local data for d3-shape@https://registry.npmjs.org/d3-shape/-/d3-shape-3.2.0.tgz. Extracting by manifest.
+460 silly tarball no local data for d3-time@https://registry.npmjs.org/d3-time/-/d3-time-3.1.0.tgz. Extracting by manifest.
+461 silly tarball no local data for d3-path@https://registry.npmjs.org/d3-path/-/d3-path-3.1.0.tgz. Extracting by manifest.
+462 silly tarball no local data for d3-scale@https://registry.npmjs.org/d3-scale/-/d3-scale-4.0.2.tgz. Extracting by manifest.
+463 silly tarball no local data for d3-format@https://registry.npmjs.org/d3-format/-/d3-format-3.1.0.tgz. Extracting by manifest.
+464 silly tarball no local data for d3-geo@https://registry.npmjs.org/d3-geo/-/d3-geo-3.1.0.tgz. Extracting by manifest.
+465 silly tarball no local data for d3-interpolate@https://registry.npmjs.org/d3-interpolate/-/d3-interpolate-3.0.1.tgz. Extracting by manifest.
+466 silly tarball no local data for d3-color@https://registry.npmjs.org/d3-color/-/d3-color-3.1.0.tgz. Extracting by manifest.
+467 silly tarball no local data for d3-delaunay@https://registry.npmjs.org/d3-delaunay/-/d3-delaunay-6.0.2.tgz. Extracting by manifest.
+468 silly tarball no local data for d3-array@https://registry.npmjs.org/d3-array/-/d3-array-3.2.4.tgz. Extracting by manifest.
+469 silly tarball no local data for cross-spawn@https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.0.6.tgz. Extracting by manifest.
+470 silly tarball no local data for csstype@https://registry.npmjs.org/csstype/-/csstype-3.2.3.tgz. Extracting by manifest.
+471 silly tarball no local data for concat-map@https://registry.npmjs.org/concat-map/-/concat-map-0.0.1.tgz. Extracting by manifest.
+472 silly tarball no local data for confbox@https://registry.npmjs.org/confbox/-/confbox-0.2.4.tgz. Extracting by manifest.
+473 silly tarball no local data for convert-source-map@https://registry.npmjs.org/convert-source-map/-/convert-source-map-2.0.0.tgz. Extracting by manifest.
+474 silly tarball no local data for color-convert@https://registry.npmjs.org/color-convert/-/color-convert-2.0.1.tgz. Extracting by manifest.
+475 silly tarball no local data for client-only@https://registry.npmjs.org/client-only/-/client-only-0.0.1.tgz. Extracting by manifest.
+476 silly tarball no local data for color-name@https://registry.npmjs.org/color-name/-/color-name-1.1.4.tgz. Extracting by manifest.
+477 silly tarball no local data for chalk@https://registry.npmjs.org/chalk/-/chalk-4.1.2.tgz. Extracting by manifest.
+478 silly tarball no local data for chokidar@https://registry.npmjs.org/chokidar/-/chokidar-5.0.0.tgz. Extracting by manifest.
+479 silly tarball no local data for classnames@https://registry.npmjs.org/classnames/-/classnames-2.5.1.tgz. Extracting by manifest.
+480 silly tarball no local data for callsites@https://registry.npmjs.org/callsites/-/callsites-3.1.0.tgz. Extracting by manifest.
+481 silly tarball no local data for caniuse-lite@https://registry.npmjs.org/caniuse-lite/-/caniuse-lite-1.0.30001820.tgz. Extracting by manifest.
+482 silly tarball no local data for call-bound@https://registry.npmjs.org/call-bound/-/call-bound-1.0.4.tgz. Extracting by manifest.
+483 silly tarball no local data for call-bind@https://registry.npmjs.org/call-bind/-/call-bind-1.0.9.tgz. Extracting by manifest.
+484 silly tarball no local data for c12@https://registry.npmjs.org/c12/-/c12-3.3.4.tgz. Extracting by manifest.
+485 silly tarball no local data for call-bind-apply-helpers@https://registry.npmjs.org/call-bind-apply-helpers/-/call-bind-apply-helpers-1.0.2.tgz. Extracting by manifest.
+486 silly tarball no local data for browserslist@https://registry.npmjs.org/browserslist/-/browserslist-4.29.5.tgz. Extracting by manifest.
+487 silly tarball no local data for brace-expansion@https://registry.npmjs.org/brace-expansion/-/brace-expansion-1.1.21.tgz. Extracting by manifest.
+488 silly tarball no local data for balanced-match@https://registry.npmjs.org/balanced-match/-/balanced-match-1.0.2.tgz. Extracting by manifest.
+489 silly tarball no local data for braces@https://registry.npmjs.org/braces/-/braces-3.0.3.tgz. Extracting by manifest.
+490 silly tarball no local data for axobject-query@https://registry.npmjs.org/axobject-query/-/axobject-query-4.1.0.tgz. Extracting by manifest.
+491 silly tarball no local data for axe-core@https://registry.npmjs.org/axe-core/-/axe-core-4.14.0.tgz. Extracting by manifest.
+492 silly tarball no local data for better-result@https://registry.npmjs.org/better-result/-/better-result-2.10.0.tgz. Extracting by manifest.
+493 silly tarball no local data for aws-ssl-profiles@https://registry.npmjs.org/aws-ssl-profiles/-/aws-ssl-profiles-1.1.2.tgz. Extracting by manifest.
+494 silly tarball no local data for available-typed-arrays@https://registry.npmjs.org/available-typed-arrays/-/available-typed-arrays-1.0.7.tgz. Extracting by manifest.
+495 silly tarball no local data for baseline-browser-mapping@https://registry.npmjs.org/baseline-browser-mapping/-/baseline-browser-mapping-2.11.34.tgz. Extracting by manifest.
+496 silly tarball no local data for async-function@https://registry.npmjs.org/async-function/-/async-function-1.0.0.tgz. Extracting by manifest.
+497 silly tarball no local data for arraybuffer.prototype.slice@https://registry.npmjs.org/arraybuffer.prototype.slice/-/arraybuffer.prototype.slice-1.0.4.tgz. Extracting by manifest.
+498 silly tarball no local data for ast-types-flow@https://registry.npmjs.org/ast-types-flow/-/ast-types-flow-0.0.8.tgz. Extracting by manifest.
+499 silly tarball no local data for array.prototype.tosorted@https://registry.npmjs.org/array.prototype.tosorted/-/array.prototype.tosorted-1.1.4.tgz. Extracting by manifest.
+500 silly tarball no local data for array.prototype.flatmap@https://registry.npmjs.org/array.prototype.flatmap/-/array.prototype.flatmap-1.3.3.tgz. Extracting by manifest.
+501 silly tarball no local data for array.prototype.findlast@https://registry.npmjs.org/array.prototype.findlast/-/array.prototype.findlast-1.2.5.tgz. Extracting by manifest.
+502 silly tarball no local data for array.prototype.flat@https://registry.npmjs.org/array.prototype.flat/-/array.prototype.flat-1.3.3.tgz. Extracting by manifest.
+503 silly tarball no local data for array.prototype.findlastindex@https://registry.npmjs.org/array.prototype.findlastindex/-/array.prototype.findlastindex-1.2.6.tgz. Extracting by manifest.
+504 silly tarball no local data for array-includes@https://registry.npmjs.org/array-includes/-/array-includes-3.2.0.tgz. Extracting by manifest.
+505 silly tarball no local data for aria-query@https://registry.npmjs.org/aria-query/-/aria-query-5.3.2.tgz. Extracting by manifest.
+506 silly tarball no local data for array-buffer-byte-length@https://registry.npmjs.org/array-buffer-byte-length/-/array-buffer-byte-length-1.0.2.tgz. Extracting by manifest.
+507 silly tarball no local data for argparse@https://registry.npmjs.org/argparse/-/argparse-2.0.1.tgz. Extracting by manifest.
+508 silly tarball no local data for ansi-styles@https://registry.npmjs.org/ansi-styles/-/ansi-styles-4.3.0.tgz. Extracting by manifest.
+509 silly tarball no local data for acorn@https://registry.npmjs.org/acorn/-/acorn-8.19.0.tgz. Extracting by manifest.
+510 silly tarball no local data for acorn-jsx@https://registry.npmjs.org/acorn-jsx/-/acorn-jsx-5.3.2.tgz. Extracting by manifest.
+511 silly tarball no local data for ajv@https://registry.npmjs.org/ajv/-/ajv-6.15.0.tgz. Extracting by manifest.
+512 silly tarball no local data for @visx/scale@https://registry.npmjs.org/@visx/scale/-/scale-4.0.1-alpha.0.tgz. Extracting by manifest.
+513 silly tarball no local data for @visx/shape@https://registry.npmjs.org/@visx/shape/-/shape-4.0.1-alpha.0.tgz. Extracting by manifest.
+514 silly tarball no local data for @visx/responsive@https://registry.npmjs.org/@visx/responsive/-/responsive-4.0.1-alpha.0.tgz. Extracting by manifest.
+515 silly tarball no local data for @visx/group@https://registry.npmjs.org/@visx/group/-/group-4.0.1-alpha.0.tgz. Extracting by manifest.
+516 silly tarball no local data for @visx/point@https://registry.npmjs.org/@visx/point/-/point-4.0.1-alpha.0.tgz. Extracting by manifest.
+517 silly tarball no local data for @visx/vendor@https://registry.npmjs.org/@visx/vendor/-/vendor-4.0.0-alpha.0.tgz. Extracting by manifest.
+518 silly tarball no local data for @visx/grid@https://registry.npmjs.org/@visx/grid/-/grid-4.0.1-alpha.0.tgz. Extracting by manifest.
+519 silly tarball no local data for @visx/event@https://registry.npmjs.org/@visx/event/-/event-4.0.1-alpha.0.tgz. Extracting by manifest.
+520 silly tarball no local data for @visx/curve@https://registry.npmjs.org/@visx/curve/-/curve-4.0.1-alpha.0.tgz. Extracting by manifest.
+521 silly tarball no local data for @unrs/resolver-binding-win32-x64-msvc@https://registry.npmjs.org/@unrs/resolver-binding-win32-x64-msvc/-/resolver-binding-win32-x64-msvc-1.13.0.tgz. Extracting by manifest.
+522 silly tarball no local data for @typescript-eslint/visitor-keys@https://registry.npmjs.org/@typescript-eslint/visitor-keys/-/visitor-keys-8.72.1.tgz. Extracting by manifest.
+523 silly tarball no local data for @typescript-eslint/typescript-estree@https://registry.npmjs.org/@typescript-eslint/typescript-estree/-/typescript-estree-8.72.1.tgz. Extracting by manifest.
+524 silly tarball no local data for @typescript-eslint/types@https://registry.npmjs.org/@typescript-eslint/types/-/types-8.72.1.tgz. Extracting by manifest.
+525 silly tarball no local data for @typescript-eslint/type-utils@https://registry.npmjs.org/@typescript-eslint/type-utils/-/type-utils-8.72.1.tgz. Extracting by manifest.
+526 silly tarball no local data for @typescript-eslint/utils@https://registry.npmjs.org/@typescript-eslint/utils/-/utils-8.72.1.tgz. Extracting by manifest.
+527 silly tarball no local data for @typescript-eslint/tsconfig-utils@https://registry.npmjs.org/@typescript-eslint/tsconfig-utils/-/tsconfig-utils-8.72.1.tgz. Extracting by manifest.
+528 silly tarball no local data for @typescript-eslint/scope-manager@https://registry.npmjs.org/@typescript-eslint/scope-manager/-/scope-manager-8.72.1.tgz. Extracting by manifest.
+529 silly tarball no local data for @typescript-eslint/parser@https://registry.npmjs.org/@typescript-eslint/parser/-/parser-8.72.1.tgz. Extracting by manifest.
+530 silly tarball no local data for @typescript-eslint/eslint-plugin@https://registry.npmjs.org/@typescript-eslint/eslint-plugin/-/eslint-plugin-8.72.1.tgz. Extracting by manifest.
+531 silly tarball no local data for @types/react-dom@https://registry.npmjs.org/@types/react-dom/-/react-dom-19.3.0.tgz. Extracting by manifest.
+532 silly tarball no local data for @types/react@https://registry.npmjs.org/@types/react/-/react-19.3.0.tgz. Extracting by manifest.
+533 silly tarball no local data for @types/pg@https://registry.npmjs.org/@types/pg/-/pg-8.23.1.tgz. Extracting by manifest.
+534 silly tarball no local data for @types/node@https://registry.npmjs.org/@types/node/-/node-20.19.43.tgz. Extracting by manifest.
+535 silly tarball no local data for @types/lodash@https://registry.npmjs.org/@types/lodash/-/lodash-4.17.27.tgz. Extracting by manifest.
+536 silly tarball no local data for @types/geojson@https://registry.npmjs.org/@types/geojson/-/geojson-7946.0.16.tgz. Extracting by manifest.
+537 silly tarball no local data for @types/json-schema@https://registry.npmjs.org/@types/json-schema/-/json-schema-7.0.15.tgz. Extracting by manifest.
+538 silly tarball no local data for @types/json5@https://registry.npmjs.org/@types/json5/-/json5-0.0.29.tgz. Extracting by manifest.
+539 silly tarball no local data for @types/estree@https://registry.npmjs.org/@types/estree/-/estree-1.0.10.tgz. Extracting by manifest.
+540 silly tarball no local data for @types/d3-time-format@https://registry.npmjs.org/@types/d3-time-format/-/d3-time-format-2.1.0.tgz. Extracting by manifest.
+541 silly tarball no local data for @types/d3-time@https://registry.npmjs.org/@types/d3-time/-/d3-time-3.0.0.tgz. Extracting by manifest.
+542 silly tarball no local data for @typescript-eslint/project-service@https://registry.npmjs.org/@typescript-eslint/project-service/-/project-service-8.72.1.tgz. Extracting by manifest.
+543 silly tarball no local data for @types/d3-scale@https://registry.npmjs.org/@types/d3-scale/-/d3-scale-4.0.2.tgz. Extracting by manifest.
+544 silly tarball no local data for @types/d3-shape@https://registry.npmjs.org/@types/d3-shape/-/d3-shape-3.1.7.tgz. Extracting by manifest.
+545 silly tarball no local data for @types/d3-path@https://registry.npmjs.org/@types/d3-path/-/d3-path-3.1.1.tgz. Extracting by manifest.
+546 silly tarball no local data for @types/d3-interpolate@https://registry.npmjs.org/@types/d3-interpolate/-/d3-interpolate-3.0.1.tgz. Extracting by manifest.
+547 silly tarball no local data for @types/d3-delaunay@https://registry.npmjs.org/@types/d3-delaunay/-/d3-delaunay-6.0.1.tgz. Extracting by manifest.
+548 silly tarball no local data for @types/d3-geo@https://registry.npmjs.org/@types/d3-geo/-/d3-geo-3.1.0.tgz. Extracting by manifest.
+549 silly tarball no local data for @types/d3-color@https://registry.npmjs.org/@types/d3-color/-/d3-color-3.1.0.tgz. Extracting by manifest.
+550 silly tarball no local data for @types/d3-format@https://registry.npmjs.org/@types/d3-format/-/d3-format-3.0.1.tgz. Extracting by manifest.
+551 silly tarball no local data for @types/d3-array@https://registry.npmjs.org/@types/d3-array/-/d3-array-3.0.3.tgz. Extracting by manifest.
+552 silly tarball no local data for @tailwindcss/turbopack@https://registry.npmjs.org/@tailwindcss/turbopack/-/turbopack-4.3.3.tgz. Extracting by manifest.
+553 silly tarball no local data for @tailwindcss/oxide-win32-x64-msvc@https://registry.npmjs.org/@tailwindcss/oxide-win32-x64-msvc/-/oxide-win32-x64-msvc-4.3.3.tgz. Extracting by manifest.
+554 silly tarball no local data for @tailwindcss/oxide@https://registry.npmjs.org/@tailwindcss/oxide/-/oxide-4.3.3.tgz. Extracting by manifest.
+555 silly tarball no local data for @tailwindcss/node@https://registry.npmjs.org/@tailwindcss/node/-/node-4.3.3.tgz. Extracting by manifest.
+556 silly tarball no local data for @swc/helpers@https://registry.npmjs.org/@swc/helpers/-/helpers-0.5.23.tgz. Extracting by manifest.
+557 silly tarball no local data for @rtsao/scc@https://registry.npmjs.org/@rtsao/scc/-/scc-1.1.0.tgz. Extracting by manifest.
+558 silly tarball no local data for @standard-schema/spec@https://registry.npmjs.org/@standard-schema/spec/-/spec-1.1.0.tgz. Extracting by manifest.
+559 silly tarball no local data for @radix-ui/react-use-controllable-state@https://registry.npmjs.org/@radix-ui/react-use-controllable-state/-/react-use-controllable-state-1.2.2.tgz. Extracting by manifest.
+560 silly tarball no local data for @radix-ui/react-use-layout-effect@https://registry.npmjs.org/@radix-ui/react-use-layout-effect/-/react-use-layout-effect-1.1.1.tgz. Extracting by manifest.
+561 silly tarball no local data for @radix-ui/react-use-effect-event@https://registry.npmjs.org/@radix-ui/react-use-effect-event/-/react-use-effect-event-0.0.2.tgz. Extracting by manifest.
+562 silly tarball no local data for @radix-ui/react-toggle@https://registry.npmjs.org/@radix-ui/react-toggle/-/react-toggle-1.1.10.tgz. Extracting by manifest.
+563 silly tarball no local data for @radix-ui/react-slot@https://registry.npmjs.org/@radix-ui/react-slot/-/react-slot-1.2.3.tgz. Extracting by manifest.
+564 silly tarball no local data for @radix-ui/react-compose-refs@https://registry.npmjs.org/@radix-ui/react-compose-refs/-/react-compose-refs-1.1.2.tgz. Extracting by manifest.
+565 silly tarball no local data for @radix-ui/react-primitive@https://registry.npmjs.org/@radix-ui/react-primitive/-/react-primitive-2.1.3.tgz. Extracting by manifest.
+566 silly tarball no local data for @prisma/studio-core@https://registry.npmjs.org/@prisma/studio-core/-/studio-core-0.33.0.tgz. Extracting by manifest.
+567 silly tarball no local data for @radix-ui/primitive@https://registry.npmjs.org/@radix-ui/primitive/-/primitive-1.1.3.tgz. Extracting by manifest.
+568 silly tarball no local data for @prisma/engines-version@https://registry.npmjs.org/@prisma/engines-version/-/engines-version-8.1.0-1.d1b3f377ca835d73fd50954a5e22128b9ebdd6b8.tgz. Extracting by manifest.
+569 silly tarball no local data for @prisma/get-platform@https://registry.npmjs.org/@prisma/get-platform/-/get-platform-7.2.0.tgz. Extracting by manifest.
+570 silly tarball no local data for @prisma/streams-local@https://registry.npmjs.org/@prisma/streams-local/-/streams-local-0.1.11.tgz. Extracting by manifest.
+571 silly tarball no local data for @prisma/query-plan-executor@https://registry.npmjs.org/@prisma/query-plan-executor/-/query-plan-executor-7.2.0.tgz. Extracting by manifest.
+572 silly tarball no local data for @prisma/fetch-engine@https://registry.npmjs.org/@prisma/fetch-engine/-/fetch-engine-7.10.1.tgz. Extracting by manifest.
+573 silly tarball no local data for @prisma/debug@https://registry.npmjs.org/@prisma/debug/-/debug-7.10.1.tgz. Extracting by manifest.
+574 silly tarball no local data for @prisma/dev@https://registry.npmjs.org/@prisma/dev/-/dev-0.24.17.tgz. Extracting by manifest.
+575 silly tarball no local data for @prisma/driver-adapter-utils@https://registry.npmjs.org/@prisma/driver-adapter-utils/-/driver-adapter-utils-7.10.1.tgz. Extracting by manifest.
+576 silly tarball no local data for @prisma/client-runtime-utils@https://registry.npmjs.org/@prisma/client-runtime-utils/-/client-runtime-utils-7.10.1.tgz. Extracting by manifest.
+577 silly tarball no local data for @prisma/config@https://registry.npmjs.org/@prisma/config/-/config-7.10.1.tgz. Extracting by manifest.
+578 silly tarball no local data for @prisma/adapter-pg@https://registry.npmjs.org/@prisma/adapter-pg/-/adapter-pg-7.10.1.tgz. Extracting by manifest.
+579 silly tarball no local data for @prisma/engines@https://registry.npmjs.org/@prisma/engines/-/engines-7.10.1.tgz. Extracting by manifest.
+580 silly tarball no local data for @prisma/client@https://registry.npmjs.org/@prisma/client/-/client-7.10.1.tgz. Extracting by manifest.
+581 silly tarball no local data for @nodelib/fs.walk@https://registry.npmjs.org/@nodelib/fs.walk/-/fs.walk-1.2.8.tgz. Extracting by manifest.
+582 silly tarball no local data for @nolyfill/is-core-module@https://registry.npmjs.org/@nolyfill/is-core-module/-/is-core-module-1.0.39.tgz. Extracting by manifest.
+583 silly tarball no local data for @next/swc-win32-x64-msvc@https://registry.npmjs.org/@next/swc-win32-x64-msvc/-/swc-win32-x64-msvc-16.4.3.tgz. Extracting by manifest.
+584 silly tarball no local data for @nodelib/fs.stat@https://registry.npmjs.org/@nodelib/fs.stat/-/fs.stat-2.0.5.tgz. Extracting by manifest.
+585 silly tarball no local data for @nodelib/fs.scandir@https://registry.npmjs.org/@nodelib/fs.scandir/-/fs.scandir-2.1.5.tgz. Extracting by manifest.
+586 silly tarball no local data for @next/eslint-plugin-next@https://registry.npmjs.org/@next/eslint-plugin-next/-/eslint-plugin-next-16.4.3.tgz. Extracting by manifest.
+587 silly tarball no local data for @next/env@https://registry.npmjs.org/@next/env/-/env-16.4.3.tgz. Extracting by manifest.
+588 silly tarball no local data for @jridgewell/sourcemap-codec@https://registry.npmjs.org/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.6.0.tgz. Extracting by manifest.
+589 silly tarball no local data for @jridgewell/trace-mapping@https://registry.npmjs.org/@jridgewell/trace-mapping/-/trace-mapping-0.3.31.tgz. Extracting by manifest.
+590 silly tarball no local data for @jridgewell/remapping@https://registry.npmjs.org/@jridgewell/remapping/-/remapping-2.3.5.tgz. Extracting by manifest.
+591 silly tarball no local data for @jridgewell/resolve-uri@https://registry.npmjs.org/@jridgewell/resolve-uri/-/resolve-uri-3.1.2.tgz. Extracting by manifest.
+592 silly tarball no local data for @jridgewell/gen-mapping@https://registry.npmjs.org/@jridgewell/gen-mapping/-/gen-mapping-0.3.13.tgz. Extracting by manifest.
+593 silly tarball no local data for @img/sharp-win32-x64@https://registry.npmjs.org/@img/sharp-win32-x64/-/sharp-win32-x64-0.35.5.tgz. Extracting by manifest.
+594 silly tarball no local data for @img/colour@https://registry.npmjs.org/@img/colour/-/colour-1.1.0.tgz. Extracting by manifest.
+595 silly tarball no local data for @img/sharp-wasm32@https://registry.npmjs.org/@img/sharp-wasm32/-/sharp-wasm32-0.35.5.tgz. Extracting by manifest.
+596 silly tarball no local data for @humanwhocodes/retry@https://registry.npmjs.org/@humanwhocodes/retry/-/retry-0.4.3.tgz. Extracting by manifest.
+597 silly tarball no local data for @humanwhocodes/module-importer@https://registry.npmjs.org/@humanwhocodes/module-importer/-/module-importer-1.0.1.tgz. Extracting by manifest.
+598 silly tarball no local data for @humanfs/core@https://registry.npmjs.org/@humanfs/core/-/core-0.19.2.tgz. Extracting by manifest.
+599 silly tarball no local data for @humanfs/node@https://registry.npmjs.org/@humanfs/node/-/node-0.16.8.tgz. Extracting by manifest.
+600 silly tarball no local data for @eslint/plugin-kit@https://registry.npmjs.org/@eslint/plugin-kit/-/plugin-kit-0.4.1.tgz. Extracting by manifest.
+601 silly tarball no local data for @eslint/object-schema@https://registry.npmjs.org/@eslint/object-schema/-/object-schema-2.1.7.tgz. Extracting by manifest.
+602 silly tarball no local data for @humanfs/types@https://registry.npmjs.org/@humanfs/types/-/types-0.15.0.tgz. Extracting by manifest.
+603 silly tarball no local data for @eslint/eslintrc@https://registry.npmjs.org/@eslint/eslintrc/-/eslintrc-3.3.7.tgz. Extracting by manifest.
+604 silly tarball no local data for @eslint/js@https://registry.npmjs.org/@eslint/js/-/js-9.39.5.tgz. Extracting by manifest.
+605 silly tarball no local data for @eslint/core@https://registry.npmjs.org/@eslint/core/-/core-0.17.0.tgz. Extracting by manifest.
+606 silly tarball no local data for @eslint-community/regexpp@https://registry.npmjs.org/@eslint-community/regexpp/-/regexpp-4.12.2.tgz. Extracting by manifest.
+607 silly tarball no local data for @eslint/config-helpers@https://registry.npmjs.org/@eslint/config-helpers/-/config-helpers-0.4.2.tgz. Extracting by manifest.
+608 silly tarball no local data for @eslint-community/eslint-utils@https://registry.npmjs.org/@eslint-community/eslint-utils/-/eslint-utils-4.10.1.tgz. Extracting by manifest.
+609 silly tarball no local data for @eslint/config-array@https://registry.npmjs.org/@eslint/config-array/-/config-array-0.21.2.tgz. Extracting by manifest.
+610 silly tarball no local data for @emnapi/runtime@https://registry.npmjs.org/@emnapi/runtime/-/runtime-1.11.3.tgz. Extracting by manifest.
+611 silly tarball no local data for @electric-sql/pglite-tools@https://registry.npmjs.org/@electric-sql/pglite-tools/-/pglite-tools-0.3.3.tgz. Extracting by manifest.
+612 silly tarball no local data for @electric-sql/pglite-socket@https://registry.npmjs.org/@electric-sql/pglite-socket/-/pglite-socket-0.1.3.tgz. Extracting by manifest.
+613 silly tarball no local data for @babel/types@https://registry.npmjs.org/@babel/types/-/types-7.29.11.tgz. Extracting by manifest.
+614 silly tarball no local data for @babel/traverse@https://registry.npmjs.org/@babel/traverse/-/traverse-7.29.12.tgz. Extracting by manifest.
+615 silly tarball no local data for @babel/helpers@https://registry.npmjs.org/@babel/helpers/-/helpers-7.29.10.tgz. Extracting by manifest.
+616 silly tarball no local data for @electric-sql/pglite@https://registry.npmjs.org/@electric-sql/pglite/-/pglite-0.4.3.tgz. Extracting by manifest.
+617 silly tarball no local data for @babel/parser@https://registry.npmjs.org/@babel/parser/-/parser-7.29.12.tgz. Extracting by manifest.
+618 silly tarball no local data for @babel/helper-module-transforms@https://registry.npmjs.org/@babel/helper-module-transforms/-/helper-module-transforms-7.29.7.tgz. Extracting by manifest.
+619 silly tarball no local data for @babel/helper-validator-identifier@https://registry.npmjs.org/@babel/helper-validator-identifier/-/helper-validator-identifier-7.29.7.tgz. Extracting by manifest.
+620 silly tarball no local data for @babel/helper-validator-option@https://registry.npmjs.org/@babel/helper-validator-option/-/helper-validator-option-7.29.7.tgz. Extracting by manifest.
+621 silly tarball no local data for @babel/template@https://registry.npmjs.org/@babel/template/-/template-7.29.7.tgz. Extracting by manifest.
+622 silly tarball no local data for @babel/helper-module-imports@https://registry.npmjs.org/@babel/helper-module-imports/-/helper-module-imports-7.29.7.tgz. Extracting by manifest.
+623 silly tarball no local data for @babel/helper-string-parser@https://registry.npmjs.org/@babel/helper-string-parser/-/helper-string-parser-7.29.11.tgz. Extracting by manifest.
+624 silly tarball no local data for @babel/helper-globals@https://registry.npmjs.org/@babel/helper-globals/-/helper-globals-7.29.7.tgz. Extracting by manifest.
+625 silly tarball no local data for @babel/helper-compilation-targets@https://registry.npmjs.org/@babel/helper-compilation-targets/-/helper-compilation-targets-7.29.7.tgz. Extracting by manifest.
+626 silly tarball no local data for @babel/compat-data@https://registry.npmjs.org/@babel/compat-data/-/compat-data-7.29.7.tgz. Extracting by manifest.
+627 silly tarball no local data for @babel/code-frame@https://registry.npmjs.org/@babel/code-frame/-/code-frame-7.29.7.tgz. Extracting by manifest.
+628 silly tarball no local data for @babel/core@https://registry.npmjs.org/@babel/core/-/core-7.29.7.tgz. Extracting by manifest.
+629 silly tarball no local data for json5@https://registry.npmjs.org/json5/-/json5-1.0.2.tgz. Extracting by manifest.
+630 silly tarball no local data for @alloc/quick-lru@https://registry.npmjs.org/@alloc/quick-lru/-/quick-lru-5.3.0.tgz. Extracting by manifest.
+631 silly tarball no local data for picomatch@https://registry.npmjs.org/picomatch/-/picomatch-4.0.7.tgz. Extracting by manifest.
+632 silly tarball no local data for fdir@https://registry.npmjs.org/fdir/-/fdir-6.5.0.tgz. Extracting by manifest.
+633 silly tarball no local data for signal-exit@https://registry.npmjs.org/signal-exit/-/signal-exit-3.0.7.tgz. Extracting by manifest.
+634 silly tarball no local data for semver@https://registry.npmjs.org/semver/-/semver-7.8.5.tgz. Extracting by manifest.
+635 silly tarball no local data for confbox@https://registry.npmjs.org/confbox/-/confbox-0.3.2.tgz. Extracting by manifest.
+636 silly tarball no local data for postgres-array@https://registry.npmjs.org/postgres-array/-/postgres-array-2.0.0.tgz. Extracting by manifest.
+637 silly tarball no local data for semver@https://registry.npmjs.org/semver/-/semver-7.8.5.tgz. Extracting by manifest.
+638 silly tarball no local data for glob-parent@https://registry.npmjs.org/glob-parent/-/glob-parent-5.1.2.tgz. Extracting by manifest.
+639 silly tarball no local data for debug@https://registry.npmjs.org/debug/-/debug-3.2.7.tgz. Extracting by manifest.
+640 silly tarball no local data for @babel/generator@https://registry.npmjs.org/@babel/generator/-/generator-7.29.12.tgz. Extracting by manifest.
+641 silly tarball no local data for debug@https://registry.npmjs.org/debug/-/debug-3.2.7.tgz. Extracting by manifest.
+642 silly tarball no local data for debug@https://registry.npmjs.org/debug/-/debug-3.2.7.tgz. Extracting by manifest.
+643 silly tarball no local data for d3-array@https://registry.npmjs.org/d3-array/-/d3-array-3.2.1.tgz. Extracting by manifest.
+644 silly tarball no local data for dotenv@https://registry.npmjs.org/dotenv/-/dotenv-17.4.2.tgz. Extracting by manifest.
+645 silly tarball no local data for globals@https://registry.npmjs.org/globals/-/globals-16.4.0.tgz. Extracting by manifest.
+646 silly tarball no local data for minimatch@https://registry.npmjs.org/minimatch/-/minimatch-10.2.6.tgz. Extracting by manifest.
+647 silly tarball no local data for brace-expansion@https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.0.12.tgz. Extracting by manifest.
+648 silly tarball no local data for semver@https://registry.npmjs.org/semver/-/semver-7.8.5.tgz. Extracting by manifest.
+649 silly tarball no local data for ignore@https://registry.npmjs.org/ignore/-/ignore-7.0.14.tgz. Extracting by manifest.
+650 silly tarball no local data for eslint-visitor-keys@https://registry.npmjs.org/eslint-visitor-keys/-/eslint-visitor-keys-5.0.1.tgz. Extracting by manifest.
+651 silly tarball no local data for ajv@https://registry.npmjs.org/ajv/-/ajv-8.20.0.tgz. Extracting by manifest.
+652 silly tarball no local data for balanced-match@https://registry.npmjs.org/balanced-match/-/balanced-match-4.0.4.tgz. Extracting by manifest.
+653 silly tarball no local data for json-schema-traverse@https://registry.npmjs.org/json-schema-traverse/-/json-schema-traverse-1.0.0.tgz. Extracting by manifest.
+654 silly tarball no local data for @prisma/debug@https://registry.npmjs.org/@prisma/debug/-/debug-7.2.0.tgz. Extracting by manifest.
+655 silly tarball no local data for @prisma/get-platform@https://registry.npmjs.org/@prisma/get-platform/-/get-platform-7.10.1.tgz. Extracting by manifest.
+656 silly tarball no local data for @prisma/get-platform@https://registry.npmjs.org/@prisma/get-platform/-/get-platform-7.10.1.tgz. Extracting by manifest.
+657 silly tarball no local data for eslint-visitor-keys@https://registry.npmjs.org/eslint-visitor-keys/-/eslint-visitor-keys-3.4.3.tgz. Extracting by manifest.
+658 silly tarball no local data for eslint-visitor-keys@https://registry.npmjs.org/eslint-visitor-keys/-/eslint-visitor-keys-3.4.3.tgz. Extracting by manifest.
+659 silly tarball no local data for @eslint-community/eslint-utils@https://registry.npmjs.org/@eslint-community/eslint-utils/-/eslint-utils-4.9.1.tgz. Extracting by manifest.
+660 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\sharp
+661 silly reify mark deleted [
+661 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\sharp'
+661 silly reify ]
+662 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@img\colour
+663 silly reify mark deleted [
+663 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@img\\colour'
+663 silly reify ]
+664 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\sharp\node_modules\semver
+665 silly reify mark deleted [
+665 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\sharp\\node_modules\\semver',
+665 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\sharp\\node_modules\\.bin\\semver',
+665 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\sharp\\node_modules\\.bin\\semver.cmd',
+665 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\sharp\\node_modules\\.bin\\semver.ps1'
+665 silly reify ]
+666 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\pg-cloudflare
+667 silly reify mark deleted [
+667 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\pg-cloudflare'
+667 silly reify ]
+668 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\lightningcss-win32-x64-msvc
+669 silly reify mark deleted [
+669 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\lightningcss-win32-x64-msvc'
+669 silly reify ]
+670 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@unrs\resolver-binding-win32-x64-msvc
+671 silly reify mark deleted [
+671 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@unrs\\resolver-binding-win32-x64-msvc'
+671 silly reify ]
+672 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@tailwindcss\oxide-win32-x64-msvc
+673 silly reify mark deleted [
+673 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@tailwindcss\\oxide-win32-x64-msvc'
+673 silly reify ]
+674 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@next\swc-win32-x64-msvc
+675 silly reify mark deleted [
+675 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@next\\swc-win32-x64-msvc'
+675 silly reify ]
+676 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@img\sharp-win32-x64
+677 silly reify mark deleted [
+677 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@img\\sharp-win32-x64'
+677 silly reify ]
+678 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@img\colour
+679 silly reify mark deleted [
+679 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@img\\colour'
+679 silly reify ]
+680 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\sharp
+681 silly reify mark deleted [
+681 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\sharp'
+681 silly reify ]
+682 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\sharp\node_modules\semver
+683 silly reify mark deleted [
+683 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\sharp\\node_modules\\semver',
+683 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\sharp\\node_modules\\.bin\\semver',
+683 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\sharp\\node_modules\\.bin\\semver.cmd',
+683 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\sharp\\node_modules\\.bin\\semver.ps1'
+683 silly reify ]
+684 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@img\sharp-wasm32
+685 silly reify mark deleted [
+685 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@img\\sharp-wasm32'
+685 silly reify ]
+686 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@img\sharp-freebsd-wasm32
+687 silly reify mark deleted [
+687 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@img\\sharp-freebsd-wasm32'
+687 silly reify ]
+688 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@img\sharp-webcontainers-wasm32
+689 silly reify mark deleted [
+689 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@img\\sharp-webcontainers-wasm32'
+689 silly reify ]
+690 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@emnapi\runtime
+691 silly reify mark deleted [
+691 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@emnapi\\runtime'
+691 silly reify ]
+692 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@img\sharp-wasm32
+693 silly reify mark deleted [
+693 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@img\\sharp-wasm32'
+693 silly reify ]
+694 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@tailwindcss\oxide-wasm32-wasi
+695 silly reify mark deleted [
+695 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@tailwindcss\\oxide-wasm32-wasi'
+695 silly reify ]
+696 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@img\sharp-freebsd-wasm32
+697 silly reify mark deleted [
+697 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@img\\sharp-freebsd-wasm32'
+697 silly reify ]
+698 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@img\sharp-webcontainers-wasm32
+699 silly reify mark deleted [
+699 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@img\\sharp-webcontainers-wasm32'
+699 silly reify ]
+700 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\sharp\node_modules\semver
+701 silly reify mark deleted [
+701 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\sharp\\node_modules\\semver',
+701 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\sharp\\node_modules\\.bin\\semver',
+701 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\sharp\\node_modules\\.bin\\semver.cmd',
+701 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\sharp\\node_modules\\.bin\\semver.ps1'
+701 silly reify ]
+702 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\sharp
+703 silly reify mark deleted [
+703 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\sharp'
+703 silly reify ]
+704 verbose reify failed optional dependency D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@img\colour
+705 silly reify mark deleted [
+705 silly reify   'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@img\\colour'
+705 silly reify ]
+706 warn cleanup Failed to remove some directories [
+706 warn cleanup   [
+706 warn cleanup     '\\\\?\\D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@prisma\\get-platform',
+706 warn cleanup     [Error: EPERM: operation not permitted, rmdir 'D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\node_modules\@prisma\get-platform'] {
+706 warn cleanup       errno: -4048,
+706 warn cleanup       code: 'EPERM',
+706 warn cleanup       syscall: 'rmdir',
+706 warn cleanup       path: 'D:\\PROJECT\\Pengadaan-PLN-Koperasi-main\\Pengadaan-PLN-Koperasi-main\\node_modules\\@prisma\\get-platform'
+706 warn cleanup     }
+706 warn cleanup   ]
+706 warn cleanup ]
+707 verbose stack Error: request to https://registry.npmjs.org/zod-validation-error/-/zod-validation-error-4.0.2.tgz failed: cache mode is 'only-if-cached' but no cached response is available.
+707 verbose stack     at cacheFetch (C:\Users\DORAEMOON\AppData\Roaming\npm\node_modules\npm\node_modules\make-fetch-happen\lib\cache\index.js:12:13)
+707 verbose stack     at async fetch (C:\Users\DORAEMOON\AppData\Roaming\npm\node_modules\npm\node_modules\make-fetch-happen\lib\fetch.js:98:7)
+708 error code ENOTCACHED
+709 error request to https://registry.npmjs.org/zod-validation-error/-/zod-validation-error-4.0.2.tgz failed: cache mode is 'only-if-cached' but no cached response is available.
+710 silly unfinished npm timer reify 1794454704107
+711 silly unfinished npm timer reify:unpack 1794454704180
+712 silly unfinished npm timer reifyNode:node_modules/zod-validation-error 1794454704180
+713 silly unfinished npm timer reifyNode:node_modules/zod 1794454704180
+714 silly unfinished npm timer reifyNode:node_modules/zeptomatch 1794454704180
+715 silly unfinished npm timer reifyNode:node_modules/yocto-queue 1794454704180
+716 silly unfinished npm timer reifyNode:node_modules/yallist 1794454704180
+717 silly unfinished npm timer reifyNode:node_modules/xtend 1794454704180
+718 silly unfinished npm timer reifyNode:node_modules/word-wrap 1794454704180
+719 silly unfinished npm timer reifyNode:node_modules/which-typed-array 1794454704180
+720 silly unfinished npm timer reifyNode:node_modules/which-collection 1794454704180
+721 silly unfinished npm timer reifyNode:node_modules/which-builtin-type 1794454704180
+722 silly unfinished npm timer reifyNode:node_modules/which-boxed-primitive 1794454704180
+723 silly unfinished npm timer reifyNode:node_modules/which 1794454704180
+724 silly unfinished npm timer reifyNode:node_modules/valibot 1794454704180
+725 silly unfinished npm timer reifyNode:node_modules/uri-js 1794454704180
+726 silly unfinished npm timer reifyNode:node_modules/update-browserslist-db 1794454704180
+727 silly unfinished npm timer reifyNode:node_modules/unrs-resolver 1794454704180
+728 silly unfinished npm timer reifyNode:node_modules/undici-types 1794454704180
+729 silly unfinished npm timer reifyNode:node_modules/unbox-primitive 1794454704180
+730 silly unfinished npm timer reifyNode:node_modules/typescript-eslint 1794454704180
+731 silly unfinished npm timer reifyNode:node_modules/typescript 1794454704180
+732 silly unfinished npm timer reifyNode:node_modules/typed-array-length 1794454704180
+733 silly unfinished npm timer reifyNode:node_modules/typed-array-byte-offset 1794454704180
+734 silly unfinished npm timer reifyNode:node_modules/typed-array-byte-length 1794454704180
+735 silly unfinished npm timer reifyNode:node_modules/typed-array-buffer 1794454704180
+736 silly unfinished npm timer reifyNode:node_modules/type-check 1794454704180
+737 silly unfinished npm timer reifyNode:node_modules/tslib 1794454704180
+738 silly unfinished npm timer reifyNode:node_modules/tsconfig-paths 1794454704180
+739 silly unfinished npm timer reifyNode:node_modules/tsconfig-paths/node_modules/json5 1794454704180
+740 silly unfinished npm timer reifyNode:node_modules/ts-api-utils 1794454704180
+741 silly unfinished npm timer reifyNode:node_modules/to-regex-range 1794454704180
+742 silly unfinished npm timer reifyNode:node_modules/tinyglobby 1794454704180
+743 silly unfinished npm timer reifyNode:node_modules/tinyglobby/node_modules/picomatch 1794454704180
+744 silly unfinished npm timer reifyNode:node_modules/tinyglobby/node_modules/fdir 1794454704180
+745 silly unfinished npm timer reifyNode:node_modules/tapable 1794454704180
+746 silly unfinished npm timer reifyNode:node_modules/tailwindcss 1794454704180
+747 silly unfinished npm timer reifyNode:node_modules/supports-preserve-symlinks-flag 1794454704180
+748 silly unfinished npm timer reifyNode:node_modules/supports-color 1794454704180
+749 silly unfinished npm timer reifyNode:node_modules/styled-jsx 1794454704180
+750 silly unfinished npm timer reifyNode:node_modules/strip-json-comments 1794454704180
+751 silly unfinished npm timer reifyNode:node_modules/strip-bom 1794454704180
+752 silly unfinished npm timer reifyNode:node_modules/string.prototype.trimstart 1794454704180
+753 silly unfinished npm timer reifyNode:node_modules/string.prototype.trimend 1794454704180
+754 silly unfinished npm timer reifyNode:node_modules/string.prototype.trim 1794454704180
+755 silly unfinished npm timer reifyNode:node_modules/string.prototype.repeat 1794454704180
+756 silly unfinished npm timer reifyNode:node_modules/string.prototype.matchall 1794454704180
+757 silly unfinished npm timer reifyNode:node_modules/string.prototype.includes 1794454704180
+758 silly unfinished npm timer reifyNode:node_modules/stop-iteration-iterator 1794454704180
+759 silly unfinished npm timer reifyNode:node_modules/std-env 1794454704180
+760 silly unfinished npm timer reifyNode:node_modules/stable-hash 1794454704180
+761 silly unfinished npm timer reifyNode:node_modules/sql-escaper 1794454704180
+762 silly unfinished npm timer reifyNode:node_modules/split2 1794454704180
+763 silly unfinished npm timer reifyNode:node_modules/source-map-js 1794454704180
+764 silly unfinished npm timer reifyNode:node_modules/signal-exit 1794454704180
+765 silly unfinished npm timer reifyNode:node_modules/side-channel-weakmap 1794454704180
+766 silly unfinished npm timer reifyNode:node_modules/side-channel-map 1794454704180
+767 silly unfinished npm timer reifyNode:node_modules/side-channel-list 1794454704180
+768 silly unfinished npm timer reifyNode:node_modules/side-channel 1794454704180
+769 silly unfinished npm timer reifyNode:node_modules/shebang-regex 1794454704180
+770 silly unfinished npm timer reifyNode:node_modules/shebang-command 1794454704180
+771 silly unfinished npm timer reifyNode:node_modules/set-proto 1794454704180
+772 silly unfinished npm timer reifyNode:node_modules/set-function-name 1794454704180
+773 silly unfinished npm timer reifyNode:node_modules/set-function-length 1794454704180
+774 silly unfinished npm timer reifyNode:node_modules/semver 1794454704180
+775 silly unfinished npm timer reifyNode:node_modules/scheduler 1794454704180
+776 silly unfinished npm timer reifyNode:node_modules/safer-buffer 1794454704180
+777 silly unfinished npm timer reifyNode:node_modules/safe-regex2 1794454704180
+778 silly unfinished npm timer reifyNode:node_modules/safe-regex-test 1794454704180
+779 silly unfinished npm timer reifyNode:node_modules/safe-push-apply 1794454704180
+780 silly unfinished npm timer reifyNode:node_modules/safe-array-concat 1794454704180
+781 silly unfinished npm timer reifyNode:node_modules/run-parallel 1794454704180
+782 silly unfinished npm timer reifyNode:node_modules/robust-predicates 1794454704180
+783 silly unfinished npm timer reifyNode:node_modules/reusify 1794454704180
+784 silly unfinished npm timer reifyNode:node_modules/retry 1794454704180
+785 silly unfinished npm timer reifyNode:node_modules/ret 1794454704180
+786 silly unfinished npm timer reifyNode:node_modules/resolve-pkg-maps 1794454704180
+787 silly unfinished npm timer reifyNode:node_modules/resolve-from 1794454704180
+788 silly unfinished npm timer reifyNode:node_modules/resolve 1794454704180
+789 silly unfinished npm timer reifyNode:node_modules/require-from-string 1794454704180
+790 silly unfinished npm timer reifyNode:node_modules/remeda 1794454704180
+791 silly unfinished npm timer reifyNode:node_modules/regexp.prototype.flags 1794454704180
+792 silly unfinished npm timer reifyNode:node_modules/reflect.getprototypeof 1794454704180
+793 silly unfinished npm timer reifyNode:node_modules/readdirp 1794454704180
+794 silly unfinished npm timer reifyNode:node_modules/react-is 1794454704180
+795 silly unfinished npm timer reifyNode:node_modules/react-dom 1794454704180
+796 silly unfinished npm timer reifyNode:node_modules/react 1794454704180
+797 silly unfinished npm timer reifyNode:node_modules/rc9 1794454704180
+798 silly unfinished npm timer reifyNode:node_modules/queue-microtask 1794454704180
+799 silly unfinished npm timer reifyNode:node_modules/pure-rand 1794454704180
+800 silly unfinished npm timer reifyNode:node_modules/punycode 1794454704180
+801 silly unfinished npm timer reifyNode:node_modules/proper-lockfile 1794454704180
+802 silly unfinished npm timer reifyNode:node_modules/proper-lockfile/node_modules/signal-exit 1794454704180
+803 silly unfinished npm timer reifyNode:node_modules/prop-types 1794454704180
+804 silly unfinished npm timer reifyNode:node_modules/prisma 1794454704180
+805 silly unfinished npm timer reifyNode:node_modules/prelude-ls 1794454704180
+806 silly unfinished npm timer reifyNode:node_modules/postgres-interval 1794454704180
+807 silly unfinished npm timer reifyNode:node_modules/postgres-date 1794454704180
+808 silly unfinished npm timer reifyNode:node_modules/postgres-bytea 1794454704180
+809 silly unfinished npm timer reifyNode:node_modules/postgres-array 1794454704180
+810 silly unfinished npm timer reifyNode:node_modules/postgres 1794454704180
+811 silly unfinished npm timer reifyNode:node_modules/postcss 1794454704180
+812 silly unfinished npm timer reifyNode:node_modules/possible-typed-array-names 1794454704180
+813 silly unfinished npm timer reifyNode:node_modules/pkg-types 1794454704180
+814 silly unfinished npm timer reifyNode:node_modules/pkg-types/node_modules/confbox 1794454704180
+815 silly unfinished npm timer reifyNode:node_modules/picomatch 1794454704180
+816 silly unfinished npm timer reifyNode:node_modules/picocolors 1794454704180
+817 silly unfinished npm timer reifyNode:node_modules/pgpass 1794454704180
+818 silly unfinished npm timer reifyNode:node_modules/pg-types 1794454704180
+819 silly unfinished npm timer reifyNode:node_modules/pg-types/node_modules/postgres-array 1794454704180
+820 silly unfinished npm timer reifyNode:node_modules/pg-protocol 1794454704180
+821 silly unfinished npm timer reifyNode:node_modules/pg-pool 1794454704180
+822 silly unfinished npm timer reifyNode:node_modules/pg-int8 1794454704180
+823 silly unfinished npm timer reifyNode:node_modules/pg-connection-string 1794454704180
+824 silly unfinished npm timer reifyNode:node_modules/pg 1794454704180
+825 silly unfinished npm timer reifyNode:node_modules/perfect-debounce 1794454704180
+826 silly unfinished npm timer reifyNode:node_modules/pathe 1794454704180
+827 silly unfinished npm timer reifyNode:node_modules/path-parse 1794454704180
+828 silly unfinished npm timer reifyNode:node_modules/path-key 1794454704180
+829 silly unfinished npm timer reifyNode:node_modules/path-exists 1794454704180
+830 silly unfinished npm timer reifyNode:node_modules/parent-module 1794454704180
+831 silly unfinished npm timer reifyNode:node_modules/p-locate 1794454704180
+832 silly unfinished npm timer reifyNode:node_modules/p-limit 1794454704180
+833 silly unfinished npm timer reifyNode:node_modules/own-keys 1794454704180
+834 silly unfinished npm timer reifyNode:node_modules/optionator 1794454704180
+835 silly unfinished npm timer reifyNode:node_modules/ohash 1794454704180
+836 silly unfinished npm timer reifyNode:node_modules/object.values 1794454704180
+837 silly unfinished npm timer reifyNode:node_modules/object.groupby 1794454704180
+838 silly unfinished npm timer reifyNode:node_modules/object.fromentries 1794454704180
+839 silly unfinished npm timer reifyNode:node_modules/object.entries 1794454704180
+840 silly unfinished npm timer reifyNode:node_modules/object.assign 1794454704180
+841 silly unfinished npm timer reifyNode:node_modules/object-keys 1794454704180
+842 silly unfinished npm timer reifyNode:node_modules/object-inspect 1794454704180
+843 silly unfinished npm timer reifyNode:node_modules/object-assign 1794454704180
+844 silly unfinished npm timer reifyNode:node_modules/node-releases 1794454704180
+845 silly unfinished npm timer reifyNode:node_modules/node-exports-info 1794454704180
+846 silly unfinished npm timer reifyNode:node_modules/next 1794454704180
+847 silly unfinished npm timer reifyNode:node_modules/natural-compare 1794454704180
+848 silly unfinished npm timer reifyNode:node_modules/napi-postinstall 1794454704180
+849 silly unfinished npm timer reifyNode:node_modules/nanoid 1794454704180
+850 silly unfinished npm timer reifyNode:node_modules/named-placeholders 1794454704180
+851 silly unfinished npm timer reifyNode:node_modules/mysql2 1794454704180
+852 silly unfinished npm timer reifyNode:node_modules/ms 1794454704180
+853 silly unfinished npm timer reifyNode:node_modules/minimist 1794454704181
+854 silly unfinished npm timer reifyNode:node_modules/minimatch 1794454704181
+855 silly unfinished npm timer reifyNode:node_modules/micromatch 1794454704181
+856 silly unfinished npm timer reifyNode:node_modules/merge2 1794454704181
+857 silly unfinished npm timer reifyNode:node_modules/math-intrinsics 1794454704181
+858 silly unfinished npm timer reifyNode:node_modules/magic-string 1794454704181
+859 silly unfinished npm timer reifyNode:node_modules/lru.min 1794454704181
+860 silly unfinished npm timer reifyNode:node_modules/lru-cache 1794454704181
+861 silly unfinished npm timer reifyNode:node_modules/loose-envify 1794454704181
+862 silly unfinished npm timer reifyNode:node_modules/long 1794454704181
+863 silly unfinished npm timer reifyNode:node_modules/lodash.merge 1794454704181
+864 silly unfinished npm timer reifyNode:node_modules/lodash 1794454704181
+865 silly unfinished npm timer reifyNode:node_modules/locate-path 1794454704181
+866 silly unfinished npm timer reifyNode:node_modules/lightningcss 1794454704181
+867 silly unfinished npm timer reifyNode:node_modules/levn 1794454704181
+868 silly unfinished npm timer reifyNode:node_modules/language-tags 1794454704181
+869 silly unfinished npm timer reifyNode:node_modules/language-subtag-registry 1794454704181
+870 silly unfinished npm timer reifyNode:node_modules/keyv 1794454704181
+871 silly unfinished npm timer reifyNode:node_modules/jsx-ast-utils 1794454704181
+872 silly unfinished npm timer reifyNode:node_modules/json5 1794454704181
+873 silly unfinished npm timer reifyNode:node_modules/json-stable-stringify-without-jsonify 1794454704181
+874 silly unfinished npm timer reifyNode:node_modules/json-schema-traverse 1794454704181
+875 silly unfinished npm timer reifyNode:node_modules/json-buffer 1794454704181
+876 silly unfinished npm timer reifyNode:node_modules/jsesc 1794454704181
+877 silly unfinished npm timer reifyNode:node_modules/js-yaml 1794454704181
+878 silly unfinished npm timer reifyNode:node_modules/js-tokens 1794454704181
+879 silly unfinished npm timer reifyNode:node_modules/jiti 1794454704181
+880 silly unfinished npm timer reifyNode:node_modules/iterator.prototype 1794454704181
+881 silly unfinished npm timer reifyNode:node_modules/isexe 1794454704181
+882 silly unfinished npm timer reifyNode:node_modules/isarray 1794454704181
+883 silly unfinished npm timer reifyNode:node_modules/is-weakset 1794454704181
+884 silly unfinished npm timer reifyNode:node_modules/is-weakref 1794454704181
+885 silly unfinished npm timer reifyNode:node_modules/is-weakmap 1794454704181
+886 silly unfinished npm timer reifyNode:node_modules/is-typed-array 1794454704181
+887 silly unfinished npm timer reifyNode:node_modules/is-symbol 1794454704181
+888 silly unfinished npm timer reifyNode:node_modules/is-string 1794454704181
+889 silly unfinished npm timer reifyNode:node_modules/is-shared-array-buffer 1794454704181
+890 silly unfinished npm timer reifyNode:node_modules/is-set 1794454704181
+891 silly unfinished npm timer reifyNode:node_modules/is-regex 1794454704181
+892 silly unfinished npm timer reifyNode:node_modules/is-property 1794454704181
+893 silly unfinished npm timer reifyNode:node_modules/is-number-object 1794454704181
+894 silly unfinished npm timer reifyNode:node_modules/is-number 1794454704181
+895 silly unfinished npm timer reifyNode:node_modules/is-negative-zero 1794454704181
+896 silly unfinished npm timer reifyNode:node_modules/is-map 1794454704181
+897 silly unfinished npm timer reifyNode:node_modules/is-glob 1794454704181
+898 silly unfinished npm timer reifyNode:node_modules/is-generator-function 1794454704181
+899 silly unfinished npm timer reifyNode:node_modules/is-finalizationregistry 1794454704181
+900 silly unfinished npm timer reifyNode:node_modules/is-extglob 1794454704181
+901 silly unfinished npm timer reifyNode:node_modules/is-document.all 1794454704181
+902 silly unfinished npm timer reifyNode:node_modules/is-date-object 1794454704181
+903 silly unfinished npm timer reifyNode:node_modules/is-data-view 1794454704181
+904 silly unfinished npm timer reifyNode:node_modules/is-core-module 1794454704181
+905 silly unfinished npm timer reifyNode:node_modules/is-callable 1794454704181
+906 silly unfinished npm timer reifyNode:node_modules/is-bun-module 1794454704181
+907 silly unfinished npm timer reifyNode:node_modules/is-bun-module/node_modules/semver 1794454704181
+908 silly unfinished npm timer reifyNode:node_modules/is-boolean-object 1794454704181
+909 silly unfinished npm timer reifyNode:node_modules/is-bigint 1794454704181
+910 silly unfinished npm timer reifyNode:node_modules/is-async-function 1794454704181
+911 silly unfinished npm timer reifyNode:node_modules/is-array-buffer 1794454704181
+912 silly unfinished npm timer reifyNode:node_modules/internmap 1794454704181
+913 silly unfinished npm timer reifyNode:node_modules/internal-slot 1794454704181
+914 silly unfinished npm timer reifyNode:node_modules/imurmurhash 1794454704181
+915 silly unfinished npm timer reifyNode:node_modules/import-fresh 1794454704181
+916 silly unfinished npm timer reifyNode:node_modules/ignore 1794454704181
+917 silly unfinished npm timer reifyNode:node_modules/iconv-lite 1794454704181
+918 silly unfinished npm timer reifyNode:node_modules/hermes-parser 1794454704181
+919 silly unfinished npm timer reifyNode:node_modules/hermes-estree 1794454704181
+920 silly unfinished npm timer reifyNode:node_modules/hasown 1794454704181
+921 silly unfinished npm timer reifyNode:node_modules/has-tostringtag 1794454704181
+922 silly unfinished npm timer reifyNode:node_modules/has-symbols 1794454704181
+923 silly unfinished npm timer reifyNode:node_modules/has-proto 1794454704181
+924 silly unfinished npm timer reifyNode:node_modules/has-property-descriptors 1794454704181
+925 silly unfinished npm timer reifyNode:node_modules/has-flag 1794454704181
+926 silly unfinished npm timer reifyNode:node_modules/has-bigints 1794454704181
+927 silly unfinished npm timer reifyNode:node_modules/graphmatch 1794454704181
+928 silly unfinished npm timer reifyNode:node_modules/grammex 1794454704181
+929 silly unfinished npm timer reifyNode:node_modules/graceful-fs 1794454704181
+930 silly unfinished npm timer reifyNode:node_modules/gopd 1794454704181
+931 silly unfinished npm timer reifyNode:node_modules/globalthis 1794454704181
+932 silly unfinished npm timer reifyNode:node_modules/globals 1794454704181
+933 silly unfinished npm timer reifyNode:node_modules/glob-parent 1794454704181
+934 silly unfinished npm timer reifyNode:node_modules/giget 1794454704181
+935 silly unfinished npm timer reifyNode:node_modules/get-tsconfig 1794454704181
+936 silly unfinished npm timer reifyNode:node_modules/get-symbol-description 1794454704181
+937 silly unfinished npm timer reifyNode:node_modules/get-proto 1794454704181
+938 silly unfinished npm timer reifyNode:node_modules/get-port-please 1794454704181
+939 silly unfinished npm timer reifyNode:node_modules/get-intrinsic 1794454704181
+940 silly unfinished npm timer reifyNode:node_modules/gensync 1794454704181
+941 silly unfinished npm timer reifyNode:node_modules/generator-function 1794454704181
+942 silly unfinished npm timer reifyNode:node_modules/generate-function 1794454704181
+943 silly unfinished npm timer reifyNode:node_modules/functions-have-names 1794454704181
+944 silly unfinished npm timer reifyNode:node_modules/function.prototype.name 1794454704181
+945 silly unfinished npm timer reifyNode:node_modules/function-bind 1794454704181
+946 silly unfinished npm timer reifyNode:node_modules/foreground-child 1794454704181
+947 silly unfinished npm timer reifyNode:node_modules/for-each 1794454704181
+948 silly unfinished npm timer reifyNode:node_modules/flatted 1794454704181
+949 silly unfinished npm timer reifyNode:node_modules/flat-cache 1794454704181
+950 silly unfinished npm timer reifyNode:node_modules/find-up 1794454704181
+951 silly unfinished npm timer reifyNode:node_modules/find-my-way 1794454704181
+952 silly unfinished npm timer reifyNode:node_modules/fill-range 1794454704181
+953 silly unfinished npm timer reifyNode:node_modules/file-entry-cache 1794454704181
+954 silly unfinished npm timer reifyNode:node_modules/fastq 1794454704181
+955 silly unfinished npm timer reifyNode:node_modules/fast-uri 1794454704181
+956 silly unfinished npm timer reifyNode:node_modules/fast-querystring 1794454704181
+957 silly unfinished npm timer reifyNode:node_modules/fast-levenshtein 1794454704181
+958 silly unfinished npm timer reifyNode:node_modules/fast-json-stable-stringify 1794454704181
+959 silly unfinished npm timer reifyNode:node_modules/fast-glob 1794454704181
+960 silly unfinished npm timer reifyNode:node_modules/fast-glob/node_modules/glob-parent 1794454704181
+961 silly unfinished npm timer reifyNode:node_modules/fast-deep-equal 1794454704181
+962 silly unfinished npm timer reifyNode:node_modules/fast-decode-uri-component 1794454704181
+963 silly unfinished npm timer reifyNode:node_modules/fast-check 1794454704181
+964 silly unfinished npm timer reifyNode:node_modules/exsolve 1794454704181
+965 silly unfinished npm timer reifyNode:node_modules/esutils 1794454704181
+966 silly unfinished npm timer reifyNode:node_modules/estraverse 1794454704181
+967 silly unfinished npm timer reifyNode:node_modules/esrecurse 1794454704181
+968 silly unfinished npm timer reifyNode:node_modules/esquery 1794454704181
+969 silly unfinished npm timer reifyNode:node_modules/espree 1794454704181
+970 silly unfinished npm timer reifyNode:node_modules/eslint-visitor-keys 1794454704181
+971 silly unfinished npm timer reifyNode:node_modules/eslint-scope 1794454704181
+972 silly unfinished npm timer reifyNode:node_modules/eslint-plugin-react-hooks 1794454704181
+973 silly unfinished npm timer reifyNode:node_modules/eslint-plugin-react 1794454704181
+974 silly unfinished npm timer reifyNode:node_modules/eslint-plugin-jsx-a11y 1794454704181
+975 silly unfinished npm timer reifyNode:node_modules/eslint-plugin-import 1794454704181
+976 silly unfinished npm timer reifyNode:node_modules/eslint-plugin-import/node_modules/debug 1794454704181
+977 silly unfinished npm timer reifyNode:node_modules/eslint-module-utils 1794454704181
+978 silly unfinished npm timer reifyNode:node_modules/eslint-module-utils/node_modules/debug 1794454704181
+979 silly unfinished npm timer reifyNode:node_modules/eslint-import-resolver-typescript 1794454704181
+980 silly unfinished npm timer reifyNode:node_modules/eslint-import-resolver-node 1794454704181
+981 silly unfinished npm timer reifyNode:node_modules/eslint-import-resolver-node/node_modules/debug 1794454704181
+982 silly unfinished npm timer reifyNode:node_modules/eslint-config-next 1794454704181
+983 silly unfinished npm timer reifyNode:node_modules/eslint-config-next/node_modules/globals 1794454704181
+984 silly unfinished npm timer reifyNode:node_modules/eslint 1794454704181
+985 silly unfinished npm timer reifyNode:node_modules/escape-string-regexp 1794454704181
+986 silly unfinished npm timer reifyNode:node_modules/escalade 1794454704181
+987 silly unfinished npm timer reifyNode:node_modules/es-to-primitive 1794454704181
+988 silly unfinished npm timer reifyNode:node_modules/es-shim-unscopables 1794454704181
+989 silly unfinished npm timer reifyNode:node_modules/es-set-tostringtag 1794454704181
+990 silly unfinished npm timer reifyNode:node_modules/es-object-atoms 1794454704181
+991 silly unfinished npm timer reifyNode:node_modules/es-iterator-helpers 1794454704181
+992 silly unfinished npm timer reifyNode:node_modules/es-errors 1794454704181
+993 silly unfinished npm timer reifyNode:node_modules/es-define-property 1794454704181
+994 silly unfinished npm timer reifyNode:node_modules/es-abstract-get 1794454704181
+995 silly unfinished npm timer reifyNode:node_modules/es-abstract 1794454704181
+996 silly unfinished npm timer reifyNode:node_modules/env-paths 1794454704181
+997 silly unfinished npm timer reifyNode:node_modules/enhanced-resolve 1794454704181
+998 silly unfinished npm timer reifyNode:node_modules/empathic 1794454704181
+999 silly unfinished npm timer reifyNode:node_modules/emoji-regex 1794454704181
+1000 silly unfinished npm timer reifyNode:node_modules/elkjs 1794454704181
+1001 silly unfinished npm timer reifyNode:node_modules/electron-to-chromium 1794454704181
+1002 silly unfinished npm timer reifyNode:node_modules/effect 1794454704181
+1003 silly unfinished npm timer reifyNode:node_modules/dunder-proto 1794454704181
+1004 silly unfinished npm timer reifyNode:node_modules/dotenv 1794454704181
+1005 silly unfinished npm timer reifyNode:node_modules/doctrine 1794454704181
+1006 silly unfinished npm timer reifyNode:node_modules/detect-libc 1794454704181
+1007 silly unfinished npm timer reifyNode:node_modules/destr 1794454704181
+1008 silly unfinished npm timer reifyNode:node_modules/delaunator 1794454704181
+1009 silly unfinished npm timer reifyNode:node_modules/defu 1794454704181
+1010 silly unfinished npm timer reifyNode:node_modules/define-properties 1794454704181
+1011 silly unfinished npm timer reifyNode:node_modules/define-data-property 1794454704181
+1012 silly unfinished npm timer reifyNode:node_modules/deepmerge-ts 1794454704181
+1013 silly unfinished npm timer reifyNode:node_modules/deep-is 1794454704181
+1014 silly unfinished npm timer reifyNode:node_modules/debug 1794454704181
+1015 silly unfinished npm timer reifyNode:node_modules/data-view-byte-offset 1794454704181
+1016 silly unfinished npm timer reifyNode:node_modules/data-view-byte-length 1794454704181
+1017 silly unfinished npm timer reifyNode:node_modules/data-view-buffer 1794454704181
+1018 silly unfinished npm timer reifyNode:node_modules/damerau-levenshtein 1794454704181
+1019 silly unfinished npm timer reifyNode:node_modules/d3-time-format 1794454704181
+1020 silly unfinished npm timer reifyNode:node_modules/d3-time 1794454704181
+1021 silly unfinished npm timer reifyNode:node_modules/d3-shape 1794454704181
+1022 silly unfinished npm timer reifyNode:node_modules/d3-scale 1794454704181
+1023 silly unfinished npm timer reifyNode:node_modules/d3-path 1794454704181
+1024 silly unfinished npm timer reifyNode:node_modules/d3-interpolate 1794454704181
+1025 silly unfinished npm timer reifyNode:node_modules/d3-geo 1794454704181
+1026 silly unfinished npm timer reifyNode:node_modules/d3-format 1794454704181
+1027 silly unfinished npm timer reifyNode:node_modules/d3-delaunay 1794454704181
+1028 silly unfinished npm timer reifyNode:node_modules/d3-color 1794454704181
+1029 silly unfinished npm timer reifyNode:node_modules/d3-array 1794454704181
+1030 silly unfinished npm timer reifyNode:node_modules/csstype 1794454704181
+1031 silly unfinished npm timer reifyNode:node_modules/cross-spawn 1794454704181
+1032 silly unfinished npm timer reifyNode:node_modules/convert-source-map 1794454704181
+1033 silly unfinished npm timer reifyNode:node_modules/confbox 1794454704181
+1034 silly unfinished npm timer reifyNode:node_modules/concat-map 1794454704181
+1035 silly unfinished npm timer reifyNode:node_modules/color-name 1794454704181
+1036 silly unfinished npm timer reifyNode:node_modules/color-convert 1794454704181
+1037 silly unfinished npm timer reifyNode:node_modules/client-only 1794454704181
+1038 silly unfinished npm timer reifyNode:node_modules/classnames 1794454704181
+1039 silly unfinished npm timer reifyNode:node_modules/chokidar 1794454704181
+1040 silly unfinished npm timer reifyNode:node_modules/chalk 1794454704181
+1041 silly unfinished npm timer reifyNode:node_modules/caniuse-lite 1794454704181
+1042 silly unfinished npm timer reifyNode:node_modules/callsites 1794454704181
+1043 silly unfinished npm timer reifyNode:node_modules/call-bound 1794454704181
+1044 silly unfinished npm timer reifyNode:node_modules/call-bind-apply-helpers 1794454704181
+1045 silly unfinished npm timer reifyNode:node_modules/call-bind 1794454704181
+1046 silly unfinished npm timer reifyNode:node_modules/c12 1794454704181
+1047 silly unfinished npm timer reifyNode:node_modules/c12/node_modules/dotenv 1794454704181
+1048 silly unfinished npm timer reifyNode:node_modules/browserslist 1794454704181
+1049 silly unfinished npm timer reifyNode:node_modules/braces 1794454704182
+1050 silly unfinished npm timer reifyNode:node_modules/brace-expansion 1794454704182
+1051 silly unfinished npm timer reifyNode:node_modules/better-result 1794454704182
+1052 silly unfinished npm timer reifyNode:node_modules/baseline-browser-mapping 1794454704182
+1053 silly unfinished npm timer reifyNode:node_modules/balanced-match 1794454704182
+1054 silly unfinished npm timer reifyNode:node_modules/axobject-query 1794454704182
+1055 silly unfinished npm timer reifyNode:node_modules/axe-core 1794454704182
+1056 silly unfinished npm timer reifyNode:node_modules/aws-ssl-profiles 1794454704182
+1057 silly unfinished npm timer reifyNode:node_modules/available-typed-arrays 1794454704182
+1058 silly unfinished npm timer reifyNode:node_modules/async-function 1794454704182
+1059 silly unfinished npm timer reifyNode:node_modules/ast-types-flow 1794454704182
+1060 silly unfinished npm timer reifyNode:node_modules/arraybuffer.prototype.slice 1794454704182
+1061 silly unfinished npm timer reifyNode:node_modules/array.prototype.tosorted 1794454704182
+1062 silly unfinished npm timer reifyNode:node_modules/array.prototype.flatmap 1794454704182
+1063 silly unfinished npm timer reifyNode:node_modules/array.prototype.flat 1794454704182
+1064 silly unfinished npm timer reifyNode:node_modules/array.prototype.findlastindex 1794454704182
+1065 silly unfinished npm timer reifyNode:node_modules/array.prototype.findlast 1794454704182
+1066 silly unfinished npm timer reifyNode:node_modules/array-includes 1794454704182
+1067 silly unfinished npm timer reifyNode:node_modules/array-buffer-byte-length 1794454704182
+1068 silly unfinished npm timer reifyNode:node_modules/aria-query 1794454704182
+1069 silly unfinished npm timer reifyNode:node_modules/argparse 1794454704182
+1070 silly unfinished npm timer reifyNode:node_modules/ansi-styles 1794454704182
+1071 silly unfinished npm timer reifyNode:node_modules/ajv 1794454704182
+1072 silly unfinished npm timer reifyNode:node_modules/acorn-jsx 1794454704182
+1073 silly unfinished npm timer reifyNode:node_modules/acorn 1794454704182
+1074 silly unfinished npm timer reifyNode:node_modules/@visx/vendor 1794454704182
+1075 silly unfinished npm timer reifyNode:node_modules/@visx/vendor/node_modules/d3-array 1794454704182
+1076 silly unfinished npm timer reifyNode:node_modules/@visx/shape 1794454704182
+1077 silly unfinished npm timer reifyNode:node_modules/@visx/scale 1794454704182
+1078 silly unfinished npm timer reifyNode:node_modules/@visx/responsive 1794454704182
+1079 silly unfinished npm timer reifyNode:node_modules/@visx/point 1794454704182
+1080 silly unfinished npm timer reifyNode:node_modules/@visx/group 1794454704182
+1081 silly unfinished npm timer reifyNode:node_modules/@visx/grid 1794454704182
+1082 silly unfinished npm timer reifyNode:node_modules/@visx/event 1794454704182
+1083 silly unfinished npm timer reifyNode:node_modules/@visx/curve 1794454704182
+1084 silly unfinished npm timer reifyNode:node_modules/@typescript-eslint/visitor-keys 1794454704182
+1085 silly unfinished npm timer reifyNode:node_modules/@typescript-eslint/visitor-keys/node_modules/eslint-visitor-keys 1794454704182
+1086 silly unfinished npm timer reifyNode:node_modules/@typescript-eslint/utils 1794454704182
+1087 silly unfinished npm timer reifyNode:node_modules/@typescript-eslint/typescript-estree 1794454704182
+1088 silly unfinished npm timer reifyNode:node_modules/@typescript-eslint/typescript-estree/node_modules/semver 1794454704182
+1089 silly unfinished npm timer reifyNode:node_modules/@typescript-eslint/typescript-estree/node_modules/minimatch 1794454704182
+1090 silly unfinished npm timer reifyNode:node_modules/@typescript-eslint/typescript-estree/node_modules/brace-expansion 1794454704182
+1091 silly unfinished npm timer reifyNode:node_modules/@typescript-eslint/typescript-estree/node_modules/balanced-match 1794454704182
+1092 silly unfinished npm timer reifyNode:node_modules/@typescript-eslint/types 1794454704182
+1093 silly unfinished npm timer reifyNode:node_modules/@typescript-eslint/type-utils 1794454704182
+1094 silly unfinished npm timer reifyNode:node_modules/@typescript-eslint/tsconfig-utils 1794454704182
+1095 silly unfinished npm timer reifyNode:node_modules/@typescript-eslint/scope-manager 1794454704182
+1096 silly unfinished npm timer reifyNode:node_modules/@typescript-eslint/project-service 1794454704182
+1097 silly unfinished npm timer reifyNode:node_modules/@typescript-eslint/parser 1794454704182
+1098 silly unfinished npm timer reifyNode:node_modules/@typescript-eslint/eslint-plugin 1794454704182
+1099 silly unfinished npm timer reifyNode:node_modules/@typescript-eslint/eslint-plugin/node_modules/ignore 1794454704182
+1100 silly unfinished npm timer reifyNode:node_modules/@types/react-dom 1794454704182
+1101 silly unfinished npm timer reifyNode:node_modules/@types/react 1794454704182
+1102 silly unfinished npm timer reifyNode:node_modules/@types/pg 1794454704182
+1103 silly unfinished npm timer reifyNode:node_modules/@types/node 1794454704182
+1104 silly unfinished npm timer reifyNode:node_modules/@types/lodash 1794454704182
+1105 silly unfinished npm timer reifyNode:node_modules/@types/json5 1794454704182
+1106 silly unfinished npm timer reifyNode:node_modules/@types/json-schema 1794454704182
+1107 silly unfinished npm timer reifyNode:node_modules/@types/geojson 1794454704182
+1108 silly unfinished npm timer reifyNode:node_modules/@types/estree 1794454704182
+1109 silly unfinished npm timer reifyNode:node_modules/@types/d3-time-format 1794454704182
+1110 silly unfinished npm timer reifyNode:node_modules/@types/d3-time 1794454704182
+1111 silly unfinished npm timer reifyNode:node_modules/@types/d3-shape 1794454704182
+1112 silly unfinished npm timer reifyNode:node_modules/@types/d3-scale 1794454704182
+1113 silly unfinished npm timer reifyNode:node_modules/@types/d3-path 1794454704182
+1114 silly unfinished npm timer reifyNode:node_modules/@types/d3-interpolate 1794454704182
+1115 silly unfinished npm timer reifyNode:node_modules/@types/d3-geo 1794454704182
+1116 silly unfinished npm timer reifyNode:node_modules/@types/d3-format 1794454704182
+1117 silly unfinished npm timer reifyNode:node_modules/@types/d3-delaunay 1794454704182
+1118 silly unfinished npm timer reifyNode:node_modules/@types/d3-color 1794454704182
+1119 silly unfinished npm timer reifyNode:node_modules/@types/d3-array 1794454704182
+1120 silly unfinished npm timer reifyNode:node_modules/@tailwindcss/turbopack 1794454704182
+1121 silly unfinished npm timer reifyNode:node_modules/@tailwindcss/oxide 1794454704182
+1122 silly unfinished npm timer reifyNode:node_modules/@tailwindcss/node 1794454704182
+1123 silly unfinished npm timer reifyNode:node_modules/@swc/helpers 1794454704182
+1124 silly unfinished npm timer reifyNode:node_modules/@standard-schema/spec 1794454704182
+1125 silly unfinished npm timer reifyNode:node_modules/@rtsao/scc 1794454704182
+1126 silly unfinished npm timer reifyNode:node_modules/@radix-ui/react-use-layout-effect 1794454704182
+1127 silly unfinished npm timer reifyNode:node_modules/@radix-ui/react-use-effect-event 1794454704182
+1128 silly unfinished npm timer reifyNode:node_modules/@radix-ui/react-use-controllable-state 1794454704182
+1129 silly unfinished npm timer reifyNode:node_modules/@radix-ui/react-toggle 1794454704182
+1130 silly unfinished npm timer reifyNode:node_modules/@radix-ui/react-slot 1794454704182
+1131 silly unfinished npm timer reifyNode:node_modules/@radix-ui/react-primitive 1794454704182
+1132 silly unfinished npm timer reifyNode:node_modules/@radix-ui/react-compose-refs 1794454704182
+1133 silly unfinished npm timer reifyNode:node_modules/@radix-ui/primitive 1794454704182
+1134 silly unfinished npm timer reifyNode:node_modules/@prisma/studio-core 1794454704182
+1135 silly unfinished npm timer reifyNode:node_modules/@prisma/streams-local 1794454704182
+1136 silly unfinished npm timer reifyNode:node_modules/@prisma/streams-local/node_modules/json-schema-traverse 1794454704182
+1137 silly unfinished npm timer reifyNode:node_modules/@prisma/streams-local/node_modules/ajv 1794454704182
+1138 silly unfinished npm timer reifyNode:node_modules/@prisma/query-plan-executor 1794454704182
+1139 silly unfinished npm timer reifyNode:node_modules/@prisma/get-platform 1794454704182
+1140 silly unfinished npm timer reifyNode:node_modules/@prisma/get-platform/node_modules/@prisma/debug 1794454704182
+1141 silly unfinished npm timer reifyNode:node_modules/@prisma/fetch-engine 1794454704182
+1142 silly unfinished npm timer reifyNode:node_modules/@prisma/fetch-engine/node_modules/@prisma/get-platform 1794454704182
+1143 silly unfinished npm timer reifyNode:node_modules/@prisma/engines-version 1794454704182
+1144 silly unfinished npm timer reifyNode:node_modules/@prisma/engines 1794454704182
+1145 silly unfinished npm timer reifyNode:node_modules/@prisma/engines/node_modules/@prisma/get-platform 1794454704182
+1146 silly unfinished npm timer reifyNode:node_modules/@prisma/driver-adapter-utils 1794454704182
+1147 silly unfinished npm timer reifyNode:node_modules/@prisma/dev 1794454704182
+1148 silly unfinished npm timer reifyNode:node_modules/@prisma/debug 1794454704182
+1149 silly unfinished npm timer reifyNode:node_modules/@prisma/config 1794454704182
+1150 silly unfinished npm timer reifyNode:node_modules/@prisma/client-runtime-utils 1794454704182
+1151 silly unfinished npm timer reifyNode:node_modules/@prisma/client 1794454704182
+1152 silly unfinished npm timer reifyNode:node_modules/@prisma/adapter-pg 1794454704182
+1153 silly unfinished npm timer reifyNode:node_modules/@nolyfill/is-core-module 1794454704182
+1154 silly unfinished npm timer reifyNode:node_modules/@nodelib/fs.walk 1794454704182
+1155 silly unfinished npm timer reifyNode:node_modules/@nodelib/fs.stat 1794454704182
+1156 silly unfinished npm timer reifyNode:node_modules/@nodelib/fs.scandir 1794454704182
+1157 silly unfinished npm timer reifyNode:node_modules/@next/eslint-plugin-next 1794454704182
+1158 silly unfinished npm timer reifyNode:node_modules/@next/eslint-plugin-next/node_modules/eslint-visitor-keys 1794454704182
+1159 silly unfinished npm timer reifyNode:node_modules/@next/eslint-plugin-next/node_modules/@eslint-community/eslint-utils 1794454704182
+1160 silly unfinished npm timer reifyNode:node_modules/@next/env 1794454704182
+1161 silly unfinished npm timer reifyNode:node_modules/@jridgewell/trace-mapping 1794454704182
+1162 silly unfinished npm timer reifyNode:node_modules/@jridgewell/sourcemap-codec 1794454704182
+1163 silly unfinished npm timer reifyNode:node_modules/@jridgewell/resolve-uri 1794454704182
+1164 silly unfinished npm timer reifyNode:node_modules/@jridgewell/remapping 1794454704182
+1165 silly unfinished npm timer reifyNode:node_modules/@jridgewell/gen-mapping 1794454704182
+1166 silly unfinished npm timer reifyNode:node_modules/@humanwhocodes/retry 1794454704183
+1167 silly unfinished npm timer reifyNode:node_modules/@humanwhocodes/module-importer 1794454704183
+1168 silly unfinished npm timer reifyNode:node_modules/@humanfs/types 1794454704183
+1169 silly unfinished npm timer reifyNode:node_modules/@humanfs/node 1794454704183
+1170 silly unfinished npm timer reifyNode:node_modules/@humanfs/core 1794454704183
+1171 silly unfinished npm timer reifyNode:node_modules/@eslint/plugin-kit 1794454704183
+1172 silly unfinished npm timer reifyNode:node_modules/@eslint/object-schema 1794454704183
+1173 silly unfinished npm timer reifyNode:node_modules/@eslint/js 1794454704183
+1174 silly unfinished npm timer reifyNode:node_modules/@eslint/eslintrc 1794454704183
+1175 silly unfinished npm timer reifyNode:node_modules/@eslint/core 1794454704183
+1176 silly unfinished npm timer reifyNode:node_modules/@eslint/config-helpers 1794454704183
+1177 silly unfinished npm timer reifyNode:node_modules/@eslint/config-array 1794454704183
+1178 silly unfinished npm timer reifyNode:node_modules/@eslint-community/regexpp 1794454704183
+1179 silly unfinished npm timer reifyNode:node_modules/@eslint-community/eslint-utils 1794454704183
+1180 silly unfinished npm timer reifyNode:node_modules/@eslint-community/eslint-utils/node_modules/eslint-visitor-keys 1794454704183
+1181 silly unfinished npm timer reifyNode:node_modules/@electric-sql/pglite-tools 1794454704183
+1182 silly unfinished npm timer reifyNode:node_modules/@electric-sql/pglite-socket 1794454704183
+1183 silly unfinished npm timer reifyNode:node_modules/@electric-sql/pglite 1794454704183
+1184 silly unfinished npm timer reifyNode:node_modules/@babel/types 1794454704183
+1185 silly unfinished npm timer reifyNode:node_modules/@babel/traverse 1794454704183
+1186 silly unfinished npm timer reifyNode:node_modules/@babel/template 1794454704183
+1187 silly unfinished npm timer reifyNode:node_modules/@babel/parser 1794454704183
+1188 silly unfinished npm timer reifyNode:node_modules/@babel/helpers 1794454704183
+1189 silly unfinished npm timer reifyNode:node_modules/@babel/helper-validator-option 1794454704183
+1190 silly unfinished npm timer reifyNode:node_modules/@babel/helper-validator-identifier 1794454704183
+1191 silly unfinished npm timer reifyNode:node_modules/@babel/helper-string-parser 1794454704183
+1192 silly unfinished npm timer reifyNode:node_modules/@babel/helper-module-transforms 1794454704183
+1193 silly unfinished npm timer reifyNode:node_modules/@babel/helper-module-imports 1794454704183
+1194 silly unfinished npm timer reifyNode:node_modules/@babel/helper-globals 1794454704183
+1195 silly unfinished npm timer reifyNode:node_modules/@babel/helper-compilation-targets 1794454704183
+1196 silly unfinished npm timer reifyNode:node_modules/@babel/generator 1794454704183
+1197 silly unfinished npm timer reifyNode:node_modules/@babel/core 1794454704183
+1198 silly unfinished npm timer reifyNode:node_modules/@babel/compat-data 1794454704183
+1199 silly unfinished npm timer reifyNode:node_modules/@babel/code-frame 1794454704183
+1200 silly unfinished npm timer reifyNode:node_modules/@alloc/quick-lru 1794454704183
+1201 verbose cwd D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main
+1202 verbose os Windows_NT 10.0.26300
+1203 verbose node v24.15.0
+1204 verbose npm  v10.8.3
+1205 verbose exit 1
+1206 verbose code 1
+1207 error A complete log of this run can be found in: D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\.npm-cache\_logs\2026-11-12T03_38_23_220Z-debug-0.log

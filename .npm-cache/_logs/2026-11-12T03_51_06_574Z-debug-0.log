@@ -1,0 +1,106 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Users\DORAEMOON\AppData\Roaming\npm\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.8.3
+2 info using node@v24.15.0
+3 silly config load:file:C:\Users\DORAEMOON\AppData\Roaming\npm\node_modules\npm\npmrc
+4 silly config load:file:D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\.npmrc
+5 silly config load:file:C:\Users\DORAEMOON\.npmrc
+6 silly config load:file:C:\Users\DORAEMOON\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install lucide-react @tanstack/react-table recharts radix-ui class-variance-authority clsx tailwind-merge sonner next-themes
+8 verbose argv "install" "lucide-react" "@tanstack/react-table" "recharts" "radix-ui" "class-variance-authority" "clsx" "tailwind-merge" "sonner" "next-themes" "--offline" "false" "--cache" ".npm-cache"
+9 verbose logfile logs-max:10 dir:D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\.npm-cache\_logs\2026-11-12T03_51_06_574Z-
+10 verbose logfile D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\.npm-cache\_logs\2026-11-12T03_51_06_574Z-debug-0.log
+11 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+12 silly logfile done cleaning log files
+13 silly idealTree buildDeps
+14 silly fetch manifest lucide-react@*
+15 silly packumentCache full:https://registry.npmjs.org/lucide-react cache-miss
+16 http fetch GET https://registry.npmjs.org/lucide-react attempt 1 failed with ECONNREFUSED
+17 http fetch GET https://registry.npmjs.org/lucide-react attempt 2 failed with ECONNREFUSED
+18 http fetch GET https://registry.npmjs.org/lucide-react attempt 3 failed with ECONNREFUSED
+19 silly fetch manifest @tanstack/react-table@*
+20 silly packumentCache full:https://registry.npmjs.org/@tanstack%2freact-table cache-miss
+21 http fetch GET https://registry.npmjs.org/@tanstack%2freact-table attempt 1 failed with ECONNREFUSED
+22 http fetch GET https://registry.npmjs.org/@tanstack%2freact-table attempt 2 failed with ECONNREFUSED
+23 http fetch GET https://registry.npmjs.org/@tanstack%2freact-table attempt 3 failed with ECONNREFUSED
+24 silly fetch manifest recharts@*
+25 silly packumentCache full:https://registry.npmjs.org/recharts cache-miss
+26 http fetch GET https://registry.npmjs.org/recharts attempt 1 failed with ECONNREFUSED
+27 http fetch GET https://registry.npmjs.org/recharts attempt 2 failed with ECONNREFUSED
+28 http fetch GET https://registry.npmjs.org/recharts attempt 3 failed with ECONNREFUSED
+29 silly fetch manifest radix-ui@*
+30 silly packumentCache full:https://registry.npmjs.org/radix-ui cache-miss
+31 http fetch GET https://registry.npmjs.org/radix-ui attempt 1 failed with ECONNREFUSED
+32 http fetch GET https://registry.npmjs.org/radix-ui attempt 2 failed with ECONNREFUSED
+33 http fetch GET https://registry.npmjs.org/radix-ui attempt 3 failed with ECONNREFUSED
+34 silly fetch manifest class-variance-authority@*
+35 silly packumentCache full:https://registry.npmjs.org/class-variance-authority cache-miss
+36 http fetch GET https://registry.npmjs.org/class-variance-authority attempt 1 failed with ECONNREFUSED
+37 http fetch GET https://registry.npmjs.org/class-variance-authority attempt 2 failed with ECONNREFUSED
+38 http fetch GET https://registry.npmjs.org/class-variance-authority attempt 3 failed with ECONNREFUSED
+39 silly fetch manifest clsx@*
+40 silly packumentCache full:https://registry.npmjs.org/clsx cache-miss
+41 http fetch GET https://registry.npmjs.org/clsx attempt 1 failed with ECONNREFUSED
+42 http fetch GET https://registry.npmjs.org/clsx attempt 2 failed with ECONNREFUSED
+43 http fetch GET https://registry.npmjs.org/clsx attempt 3 failed with ECONNREFUSED
+44 silly fetch manifest tailwind-merge@*
+45 silly packumentCache full:https://registry.npmjs.org/tailwind-merge cache-miss
+46 http fetch GET https://registry.npmjs.org/tailwind-merge attempt 1 failed with ECONNREFUSED
+47 http fetch GET https://registry.npmjs.org/tailwind-merge attempt 2 failed with ECONNREFUSED
+48 http fetch GET https://registry.npmjs.org/tailwind-merge attempt 3 failed with ECONNREFUSED
+49 silly fetch manifest sonner@*
+50 silly packumentCache full:https://registry.npmjs.org/sonner cache-miss
+51 http fetch GET https://registry.npmjs.org/sonner attempt 1 failed with ECONNREFUSED
+52 http fetch GET https://registry.npmjs.org/sonner attempt 2 failed with ECONNREFUSED
+53 http fetch GET https://registry.npmjs.org/sonner attempt 3 failed with ECONNREFUSED
+54 silly fetch manifest next-themes@*
+55 silly packumentCache full:https://registry.npmjs.org/next-themes cache-miss
+56 http fetch GET https://registry.npmjs.org/next-themes attempt 1 failed with ECONNREFUSED
+57 http fetch GET https://registry.npmjs.org/next-themes attempt 2 failed with ECONNREFUSED
+58 http fetch GET https://registry.npmjs.org/next-themes attempt 3 failed with ECONNREFUSED
+59 silly placeDep ROOT @tanstack/react-table@ OK for: pengadaan-pln-koperasi@0.1.0 want: *
+60 silly placeDep ROOT class-variance-authority@ OK for: pengadaan-pln-koperasi@0.1.0 want: *
+61 silly placeDep ROOT clsx@ OK for: pengadaan-pln-koperasi@0.1.0 want: *
+62 silly placeDep ROOT lucide-react@ OK for: pengadaan-pln-koperasi@0.1.0 want: *
+63 silly placeDep ROOT next-themes@ OK for: pengadaan-pln-koperasi@0.1.0 want: *
+64 silly placeDep ROOT radix-ui@ OK for: pengadaan-pln-koperasi@0.1.0 want: *
+65 silly placeDep ROOT recharts@ OK for: pengadaan-pln-koperasi@0.1.0 want: *
+66 silly placeDep ROOT sonner@ OK for: pengadaan-pln-koperasi@0.1.0 want: *
+67 silly placeDep ROOT tailwind-merge@ OK for: pengadaan-pln-koperasi@0.1.0 want: *
+68 verbose type system
+69 verbose stack FetchError: request to https://registry.npmjs.org/@tanstack%2freact-table failed, reason: connect ECONNREFUSED 127.0.0.1:9
+69 verbose stack     at ClientRequest.<anonymous> (C:\Users\DORAEMOON\AppData\Roaming\npm\node_modules\npm\node_modules\minipass-fetch\lib\index.js:130:14)
+69 verbose stack     at ClientRequest.emit (node:events:509:28)
+69 verbose stack     at emitErrorEvent (node:_http_client:109:11)
+69 verbose stack     at _destroy (node:_http_client:993:9)
+69 verbose stack     at onSocketNT (node:_http_client:1013:5)
+69 verbose stack     at process.processTicksAndRejections (node:internal/process/task_queues:91:21)
+70 error code ECONNREFUSED
+71 error syscall connect
+72 error errno ECONNREFUSED
+73 error FetchError: request to https://registry.npmjs.org/@tanstack%2freact-table failed, reason: connect ECONNREFUSED 127.0.0.1:9
+73 error     at ClientRequest.<anonymous> (C:\Users\DORAEMOON\AppData\Roaming\npm\node_modules\npm\node_modules\minipass-fetch\lib\index.js:130:14)
+73 error     at ClientRequest.emit (node:events:509:28)
+73 error     at emitErrorEvent (node:_http_client:109:11)
+73 error     at _destroy (node:_http_client:993:9)
+73 error     at onSocketNT (node:_http_client:1013:5)
+73 error     at process.processTicksAndRejections (node:internal/process/task_queues:91:21) {
+73 error   code: 'ECONNREFUSED',
+73 error   errno: 'ECONNREFUSED',
+73 error   syscall: 'connect',
+73 error   address: '127.0.0.1',
+73 error   port: 9,
+73 error   type: 'system',
+73 error   requiredBy: '.'
+73 error }
+74 error
+74 error If you are behind a proxy, please make sure that the
+74 error 'proxy' config is set properly.  See: 'npm help config'
+75 silly unfinished npm timer reify 1794455467075
+76 silly unfinished npm timer reify:loadTrees 1794455467079
+77 verbose cwd D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main
+78 verbose os Windows_NT 10.0.26300
+79 verbose node v24.15.0
+80 verbose npm  v10.8.3
+81 verbose exit 1
+82 verbose code 1
+83 error A complete log of this run can be found in: D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\.npm-cache\_logs\2026-11-12T03_51_06_574Z-debug-0.log

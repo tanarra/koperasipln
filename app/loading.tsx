@@ -1,0 +1,2 @@
+import { Skeleton } from "./components/ui/primitives";
+export default function Loading() { return <main aria-busy="true" aria-label="Memuat halaman"><span className="sr-only">Memuat data…</span><Skeleton className="mb-4 h-8 w-64"/><Skeleton className="mb-8 h-4 w-80 max-w-full"/><div className="mb-6 grid grid-cols-2 gap-4 lg:grid-cols-4">{[1, 2, 3, 4].map(n => <Skeleton key={n} className="h-36"/>)}</div><Skeleton className="h-80 w-full"/></main>; }

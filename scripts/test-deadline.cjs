@@ -1,0 +1,17 @@
+const { readFileSync } = require("node:fs");
+const { runInNewContext } = require("node:vm");
+const assert = require("node:assert/strict");
+const ts = require("typescript");
+const compiled = ts.transpileModule(readFileSync("src/lib/deadline.ts", "utf8"), { compilerOptions: { module: ts.ModuleKind.CommonJS } });
+const exportsObject = {};
+runInNewContext(compiled.outputText, { exports: exportsObject });
+const { deadlineState, normalizeStage } = exportsObject;
+const start = new Date("2026-11-10T16:00:00Z");
+assert.equal(deadlineState(start, 3, false, new Date("2026-11-13T16:59:59Z")).state, "pending");
+assert.equal(deadlineState(start, 3, false, new Date("2026-11-13T16:59:59Z")).remaining, 0);
+assert.equal(deadlineState(start, 3, false, new Date("2026-11-13T17:00:00Z")).state, "overdue");
+assert.equal(deadlineState(start, 3, true, new Date("2026-11-20T00:00:00Z")).state, "done");
+assert.equal(deadlineState(new Date("2026-11-10T17:00:00Z"), 3, false, new Date("2026-11-13T17:00:00Z")).remaining, 0);
+assert.equal(normalizeStage("Surat Terkirim"), "Penawaran Dikirim");
+assert.equal(normalizeStage("Penawaran Harga Dibuat"), "Penawaran Dibuat");
+console.log("7 pemeriksaan deadline lulus.");

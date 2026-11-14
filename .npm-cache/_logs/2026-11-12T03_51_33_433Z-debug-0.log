@@ -1,0 +1,88 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Users\DORAEMOON\AppData\Roaming\npm\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.8.3
+2 info using node@v24.15.0
+3 silly config load:file:C:\Users\DORAEMOON\AppData\Roaming\npm\node_modules\npm\npmrc
+4 silly config load:file:D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\.npmrc
+5 silly config load:file:C:\Users\DORAEMOON\.npmrc
+6 silly config load:file:C:\Users\DORAEMOON\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install lucide-react @tanstack/react-table recharts radix-ui class-variance-authority clsx tailwind-merge sonner next-themes
+8 verbose argv "install" "lucide-react" "@tanstack/react-table" "recharts" "radix-ui" "class-variance-authority" "clsx" "tailwind-merge" "sonner" "next-themes" "--offline" "false" "--cache" ".npm-cache" "--fetch-retries" "0" "--fetch-timeout" "20000"
+9 verbose logfile logs-max:10 dir:D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\.npm-cache\_logs\2026-11-12T03_51_33_433Z-
+10 verbose logfile D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\.npm-cache\_logs\2026-11-12T03_51_33_433Z-debug-0.log
+11 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+12 silly logfile done cleaning log files
+13 silly idealTree buildDeps
+14 silly fetch manifest lucide-react@*
+15 silly packumentCache full:https://registry.npmjs.org/lucide-react cache-miss
+16 http fetch GET https://registry.npmjs.org/lucide-react attempt 1 failed with ECONNREFUSED
+17 silly fetch manifest @tanstack/react-table@*
+18 silly packumentCache full:https://registry.npmjs.org/@tanstack%2freact-table cache-miss
+19 http fetch GET https://registry.npmjs.org/@tanstack%2freact-table attempt 1 failed with ECONNREFUSED
+20 silly fetch manifest recharts@*
+21 silly packumentCache full:https://registry.npmjs.org/recharts cache-miss
+22 http fetch GET https://registry.npmjs.org/recharts attempt 1 failed with ECONNREFUSED
+23 silly fetch manifest radix-ui@*
+24 silly packumentCache full:https://registry.npmjs.org/radix-ui cache-miss
+25 http fetch GET https://registry.npmjs.org/radix-ui attempt 1 failed with ECONNREFUSED
+26 silly fetch manifest class-variance-authority@*
+27 silly packumentCache full:https://registry.npmjs.org/class-variance-authority cache-miss
+28 http fetch GET https://registry.npmjs.org/class-variance-authority attempt 1 failed with ECONNREFUSED
+29 silly fetch manifest clsx@*
+30 silly packumentCache full:https://registry.npmjs.org/clsx cache-miss
+31 http fetch GET https://registry.npmjs.org/clsx attempt 1 failed with ECONNREFUSED
+32 silly fetch manifest tailwind-merge@*
+33 silly packumentCache full:https://registry.npmjs.org/tailwind-merge cache-miss
+34 http fetch GET https://registry.npmjs.org/tailwind-merge attempt 1 failed with ECONNREFUSED
+35 silly fetch manifest sonner@*
+36 silly packumentCache full:https://registry.npmjs.org/sonner cache-miss
+37 http fetch GET https://registry.npmjs.org/sonner attempt 1 failed with ECONNREFUSED
+38 silly fetch manifest next-themes@*
+39 silly packumentCache full:https://registry.npmjs.org/next-themes cache-miss
+40 http fetch GET https://registry.npmjs.org/next-themes attempt 1 failed with ECONNREFUSED
+41 silly placeDep ROOT @tanstack/react-table@ OK for: pengadaan-pln-koperasi@0.1.0 want: *
+42 silly placeDep ROOT class-variance-authority@ OK for: pengadaan-pln-koperasi@0.1.0 want: *
+43 silly placeDep ROOT clsx@ OK for: pengadaan-pln-koperasi@0.1.0 want: *
+44 silly placeDep ROOT lucide-react@ OK for: pengadaan-pln-koperasi@0.1.0 want: *
+45 silly placeDep ROOT next-themes@ OK for: pengadaan-pln-koperasi@0.1.0 want: *
+46 silly placeDep ROOT radix-ui@ OK for: pengadaan-pln-koperasi@0.1.0 want: *
+47 silly placeDep ROOT recharts@ OK for: pengadaan-pln-koperasi@0.1.0 want: *
+48 silly placeDep ROOT sonner@ OK for: pengadaan-pln-koperasi@0.1.0 want: *
+49 silly placeDep ROOT tailwind-merge@ OK for: pengadaan-pln-koperasi@0.1.0 want: *
+50 verbose type system
+51 verbose stack FetchError: request to https://registry.npmjs.org/@tanstack%2freact-table failed, reason: connect ECONNREFUSED 127.0.0.1:9
+51 verbose stack     at ClientRequest.<anonymous> (C:\Users\DORAEMOON\AppData\Roaming\npm\node_modules\npm\node_modules\minipass-fetch\lib\index.js:130:14)
+51 verbose stack     at ClientRequest.emit (node:events:509:28)
+51 verbose stack     at emitErrorEvent (node:_http_client:109:11)
+51 verbose stack     at _destroy (node:_http_client:993:9)
+51 verbose stack     at onSocketNT (node:_http_client:1013:5)
+51 verbose stack     at process.processTicksAndRejections (node:internal/process/task_queues:91:21)
+52 error code ECONNREFUSED
+53 error syscall connect
+54 error errno ECONNREFUSED
+55 error FetchError: request to https://registry.npmjs.org/@tanstack%2freact-table failed, reason: connect ECONNREFUSED 127.0.0.1:9
+55 error     at ClientRequest.<anonymous> (C:\Users\DORAEMOON\AppData\Roaming\npm\node_modules\npm\node_modules\minipass-fetch\lib\index.js:130:14)
+55 error     at ClientRequest.emit (node:events:509:28)
+55 error     at emitErrorEvent (node:_http_client:109:11)
+55 error     at _destroy (node:_http_client:993:9)
+55 error     at onSocketNT (node:_http_client:1013:5)
+55 error     at process.processTicksAndRejections (node:internal/process/task_queues:91:21) {
+55 error   code: 'ECONNREFUSED',
+55 error   errno: 'ECONNREFUSED',
+55 error   syscall: 'connect',
+55 error   address: '127.0.0.1',
+55 error   port: 9,
+55 error   type: 'system',
+55 error   requiredBy: '.'
+55 error }
+56 error
+56 error If you are behind a proxy, please make sure that the
+56 error 'proxy' config is set properly.  See: 'npm help config'
+57 silly unfinished npm timer reify 1794455494021
+58 silly unfinished npm timer reify:loadTrees 1794455494023
+59 verbose cwd D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main
+60 verbose os Windows_NT 10.0.26300
+61 verbose node v24.15.0
+62 verbose npm  v10.8.3
+63 verbose exit 1
+64 verbose code 1
+65 error A complete log of this run can be found in: D:\PROJECT\Pengadaan-PLN-Koperasi-main\Pengadaan-PLN-Koperasi-main\.npm-cache\_logs\2026-11-12T03_51_33_433Z-debug-0.log
