@@ -76,3 +76,13 @@ body{line-height:1.6}
 @media(max-width:950px){.landing-content{grid-template-columns:minmax(0,1fr) minmax(320px,.9fr);gap:30px}.login-card{padding:28px}.landing-intro h1{font-size:38px}.landing-organization{font-size:12px}}
 @media(max-width:767px){.login-screen{padding-inline:6%}.landing-header{padding-block:22px}.landing-brand strong{font-size:18px}.landing-brand small{font-size:11px}.landing-login-link{font-size:12px;gap:6px}.landing-mark{width:40px;height:44px}.landing-content{grid-template-columns:minmax(0,1fr);padding-block:22px 38px;gap:36px}.landing-intro h1{font-size:clamp(32px,7.5vw,46px);letter-spacing:-1.3px}.landing-eyebrow{font-size:10px;letter-spacing:1px}.landing-description{font-size:16px}.login-card{padding:28px 24px}.landing-footer{flex-direction:column;gap:4px}.login-card h2{font-size:28px}}
 .page-content .ui-badge.deadline-overdue{background:#fee2e2;color:#991b1b}.page-content .ui-badge.deadline-pending{background:#fef3c7;color:#92400e}.page-content .ui-badge.deadline-done{background:#dcfce7;color:#166534}.dark .page-content .ui-badge.deadline-overdue{background:#7f1d1d;color:#fecaca}.dark .page-content .ui-badge.deadline-pending{background:#78350f;color:#fde68a}.dark .page-content .ui-badge.deadline-done{background:#14532d;color:#bbf7d0}
+
+
+/* Memperbaiki scroll menu sidebar saja */
+.app-sidebar nav {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: thin;
+}
