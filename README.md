@@ -37,6 +37,6 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 ## Login dan pengguna
 
-Jalankan `npx prisma migrate deploy` lalu `npm run admin:reset` pada instalasi baru. Perintah reset membuat atau mengaktifkan akun username `admin` dengan password `12345678` dan role admin. Password disimpan sebagai hash scrypt. Perintah ini juga dapat digunakan untuk mereset password admin; seluruh sesi admin sebelumnya akan dicabut. Koneksi database menggunakan `DATABASE_URL` dari `.env`.
+Jalankan `npx prisma migrate deploy` lalu `npx prisma db seed` pada instalasi baru. Seed membuat akun username `admin` dengan password `12345678` dan role admin hanya jika akun belum ada; akun yang sudah ada tidak diubah. Password disimpan sebagai hash scrypt. `npm run admin:reset` tersedia untuk mereset password admin secara sengaja; seluruh sesi admin sebelumnya akan dicabut. `prisma generate` hanya menghasilkan Prisma Client dan tidak menulis data ke database. Koneksi database menggunakan `DATABASE_URL` dari `.env`.
 
 Buka `/login`. Admin mengakses seluruh menu dan mengelola akun melalui **Kelola User** (`/users`): tambah/edit nama, username, password, role admin/pimpinan, dan status aktif. Pimpinan dapat membaca data; perubahan melalui API hanya diizinkan untuk admin. Akun nonaktif langsung kehilangan akses. Sesi berlaku delapan jam dan tombol Keluar mencabut sesi. Penggantian password mencabut seluruh sesi akun. Akun sendiri tidak dapat dinonaktifkan atau diturunkan rolenya.
