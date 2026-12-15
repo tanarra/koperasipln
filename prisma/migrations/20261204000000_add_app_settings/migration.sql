@@ -1,0 +1,5 @@
+CREATE TABLE "app_settings" (
+  "key" VARCHAR(100) PRIMARY KEY,
+  "value" TEXT NOT NULL,
+  "updatedAt" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP
+);

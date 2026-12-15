@@ -15,6 +15,13 @@ model DeadlineSetting {
   @@map("deadline_settings")
 }
 
+model AppSetting {
+  key String @id @db.VarChar(100)
+  value String
+  updatedAt DateTime @updatedAt
+  @@map("app_settings")
+}
+
 model dokumen_permintaan {
   id                   BigInt               @id @default(autoincrement())
   permintaan_id        BigInt               @unique
@@ -51,6 +58,7 @@ model permintaan_pengadaan {
   procurement_request_items procurement_request_items[]
   status_history            ProcurementStatusHistory[]
   surat_penawaran           surat_penawaran?
+  kontrak_pengadaan        kontrak_pengadaan?
    tanggal_pengiriman       DateTime?
 }
 
@@ -84,6 +92,58 @@ model procurement_request_items {
   @@index([requestId])
 }
 
+model kontrak_pengadaan {
+  id                       BigInt   @id @default(autoincrement())
+  permintaan_id            BigInt   @unique
+  nomor_kontrak            String   @db.VarChar(100)
+  tanggal_kontrak          DateTime @db.Date
+  tanggal_penagihan        DateTime @db.Date
+  dokumen_nama_file        String?  @db.VarChar(255)
+  dokumen_nama_file_simpan String?  @unique @db.VarChar(255)
+  dokumen_path             String?
+  dokumen_mime             String?  @db.VarChar(150)
+  dokumen_ukuran           BigInt?
+  created_at               DateTime @default(now()) @db.Timestamp(6)
+  updated_at               DateTime @updatedAt @db.Timestamp(6)
+
+  permintaan_pengadaan permintaan_pengadaan @relation(fields: [permintaan_id], references: [id], onDelete: Cascade)
+  items                kontrak_pengadaan_item[]
+
+  @@map("kontrak_pengadaan")
+}
+
+model kontrak_pengadaan_item {
+  id               BigInt   @id @default(autoincrement())
+  kontrak_id       BigInt
+  request_item_id  BigInt   @unique
+  nama_item        String   @db.VarChar(255)
+  spesifikasi_item String
+  jumlah           Int
+  jenis_item       String   @db.VarChar(20)
+  harga_negosiasi  Decimal  @db.Decimal(18, 2)
+  created_at       DateTime @default(now()) @db.Timestamp(6)
+  updated_at       DateTime @updatedAt @db.Timestamp(6)
+
+  kontrak kontrak_pengadaan @relation(fields: [kontrak_id], references: [id], onDelete: Cascade)
+
+  @@index([kontrak_id])
+  @@map("kontrak_pengadaan_item")
+}
+
+model MasterItemBarang {
+  id               BigInt   @id @default(autoincrement())
+  nama_item        String   @db.VarChar(255)
+  nama_normalisasi String   @unique @db.VarChar(255)
+  spesifikasi_item String
+  jenis_item       String   @db.VarChar(20)
+  referencePrice   Decimal? @db.Decimal(18, 2)
+  created_at       DateTime @default(now()) @db.Timestamp(6)
+  updated_at       DateTime @updatedAt
+
+  @@index([nama_item])
+  @@map("master_item_barang")
+}
+
 
 model ProcurementStatusHistory {
   id                   BigInt   @id @default(autoincrement())
@@ -102,6 +162,7 @@ model surat_penawaran {
   nomor_surat                String   @unique @db.VarChar(100)
   tanggal_surat              DateTime @db.Date
   catatan                    String?
+  tujuan_surat               String?  @db.VarChar(200)
   penanda_tangan_nip         String?  @db.VarChar(50)
   penanda_tangan_nama        String?  @db.VarChar(150)
   penanda_tangan_jabatan     String?  @db.VarChar(150)
@@ -133,6 +194,13 @@ model Pegawai {
   jabatan String @db.VarChar(150)
   penanda_tangan Boolean @default(false)
   @@map("pegawai")
+}
+
+model TujuanSuratPenawaran {
+  id Int @id @default(autoincrement())
+  nama String @unique @db.VarChar(200)
+  isDefault Boolean @default(false) @map("is_default")
+  @@map("tujuan_surat_penawaran")
 }
 
 model item_surat_penawaran {

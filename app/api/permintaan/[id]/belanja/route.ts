@@ -123,6 +123,7 @@ export async function PUT(
 
     if (
       ![
+        "Kontrak Dibuat",
         "Penawaran Disetujui",
         "Proses Belanja Barang/Jasa",
       ].includes(permintaan.status)
@@ -224,14 +225,15 @@ export async function PUT(
         });
       }
 
-      if (permintaan.status === "Penawaran Disetujui") {
-        await tx.permintaan_pengadaan.update({
-          where: { id: requestId },
+      if (["Kontrak Dibuat", "Penawaran Disetujui"].includes(permintaan.status)) {
+        const statusBaru = await tx.permintaan_pengadaan.updateMany({
+          where: { id: requestId, status: permintaan.status },
           data: {
             status: "Proses Belanja Barang/Jasa",
             updated_at: new Date(),
           },
         });
+        if (statusBaru.count !== 1) throw new Error("Status permintaan gagal diperbarui.");
 
         await tx.procurementStatusHistory.create({
           data: {

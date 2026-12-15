@@ -1,9 +1,13 @@
 export const DEADLINE_STAGES = [
   "Permintaan Diterima", "Proses Referensi Harga", "Referensi Harga Selesai",
-  "Penawaran Dibuat", "Penawaran Dikirim", "Penawaran Disetujui",
-  "Proses Belanja Barang/Jasa", "Pengadaan Siap Dikirim",
+  "Penawaran Dibuat", "Penawaran Dikirim", "Kontrak Dibuat", "Proses Belanja Barang/Jasa",
+  "Pengadaan Siap Dikirim", "Barang Terkirim", "Penagihan", "Sudah Dibayar", "Pekerjaan Selesai",
+  "Penawaran Disetujui", "Pengadaan Telah Selesai",
 ] as const;
 export const COMPLETED_STATUS = "Pengadaan Telah Selesai";
+export function isCompletedStatus(status: string) {
+  return status === COMPLETED_STATUS || status === "Pekerjaan Selesai";
+}
 export function normalizeStage(status: string) {
   if (status === "Surat Terkirim") return "Penawaran Dikirim";
   if (status === "Penawaran Harga Dibuat") return "Penawaran Dibuat";

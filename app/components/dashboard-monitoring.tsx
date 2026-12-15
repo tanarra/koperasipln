@@ -24,6 +24,7 @@ type Permintaan = {
   nama_pengadaan: string;
   jumlah_item: number;
   status: string;
+  ada_kontrak: boolean;
   items: ItemPengadaan[];
   tanggal_pengiriman?: string | null;
 };
@@ -33,6 +34,11 @@ type StatusDashboard =
   | "Referensi Harga Sudah Diinput"
   | "Penawaran Dibuat"
   | "Penawaran Dikirim"
+  | "Kontrak Dibuat"
+  | "Penagihan"
+  | "Sudah Dibayar"
+  | "Pekerjaan Selesai"
+  | "Barang Terkirim"
   | "Penawaran Disetujui"
   | "Proses Belanja Barang/Jasa"
   | "Pengadaan Siap Dikirim"
@@ -59,6 +65,21 @@ function statusDashboard(status: string): StatusDashboard {
     case "Surat Terkirim":
     case "Penawaran Dikirim":
       return "Penawaran Dikirim";
+
+    case "Kontrak Dibuat":
+      return "Kontrak Dibuat";
+
+    case "Penagihan":
+      return "Penagihan";
+
+    case "Sudah Dibayar":
+      return "Sudah Dibayar";
+
+    case "Pekerjaan Selesai":
+      return "Pekerjaan Selesai";
+
+    case "Barang Terkirim":
+      return "Barang Terkirim";
 
     case "Penawaran Disetujui":
       return "Penawaran Disetujui";
@@ -92,6 +113,21 @@ function warnaStatus(status: StatusDashboard) {
     case "Penawaran Dikirim":
       return "bg-purple-100 text-purple-700";
 
+    case "Kontrak Dibuat":
+      return "bg-cyan-100 text-cyan-700";
+
+    case "Penagihan":
+      return "bg-amber-100 text-amber-700";
+
+    case "Sudah Dibayar":
+      return "bg-emerald-100 text-emerald-700";
+
+    case "Pekerjaan Selesai":
+      return "bg-green-100 text-green-800";
+
+    case "Barang Terkirim":
+      return "bg-violet-100 text-violet-700";
+
     case "Penawaran Disetujui":
       return "bg-emerald-100 text-emerald-700";
 
@@ -121,7 +157,22 @@ function prosesSelanjutnya(status: StatusDashboard) {
       return "Kirim penawaran ke PLN";
 
     case "Penawaran Dikirim":
-      return "Menunggu persetujuan PLN";
+      return "Input data kontrak";
+
+    case "Kontrak Dibuat":
+      return "Mulai proses belanja dan pengiriman";
+
+    case "Barang Terkirim":
+      return "Mulai proses penagihan";
+
+    case "Penagihan":
+      return "Tandai pembayaran";
+
+    case "Sudah Dibayar":
+      return "Selesaikan pekerjaan";
+
+    case "Pekerjaan Selesai":
+      return "Pekerjaan telah selesai";
 
     case "Penawaran Disetujui":
       return "Mulai belanja barang/jasa";
@@ -214,12 +265,15 @@ export default function DashboardMonitoring() {
 
   async function ubahStatus(
     item: Permintaan,
-    statusBaru: "Penawaran Dikirim" | "Penawaran Disetujui"
+    statusBaru: "Penawaran Dikirim" | "Proses Belanja Barang/Jasa" | "Penagihan" | "Sudah Dibayar" | "Pekerjaan Selesai"
   ) {
-    const pesanKonfirmasi =
-      statusBaru === "Penawaran Dikirim"
-        ? "Apakah surat penawaran benar-benar sudah dikirim kepada PLN?"
-        : "Apakah penawaran sudah disetujui oleh PLN?";
+    const pesanKonfirmasi = ({
+      "Penawaran Dikirim": "Apakah surat penawaran benar-benar sudah dikirim kepada PLN?",
+      "Proses Belanja Barang/Jasa": "Mulai proses belanja untuk kontrak ini?",
+      Penagihan: "Mulai proses penagihan setelah barang dikirim?",
+      "Sudah Dibayar": "Apakah tagihan benar-benar sudah dibayar?",
+      "Pekerjaan Selesai": "Apakah pekerjaan pada kontrak ini sudah selesai?",
+    } as Record<typeof statusBaru, string>)[statusBaru];
 
     if (!await confirmAction(pesanKonfirmasi)) return;
 
@@ -301,9 +355,9 @@ export default function DashboardMonitoring() {
 
       setPengirimanItem(null);
 
-      setPesan(
-        `Pengadaan ${item.nomor_surat} berhasil dikirim dan telah selesai.`
-      );
+      setPesan(item.ada_kontrak
+        ? `Barang untuk pengadaan ${item.nomor_surat} berhasil dikirim. Proses selanjutnya adalah penagihan.`
+        : `Pengadaan ${item.nomor_surat} berhasil dikirim dan telah selesai.`);
 
       await ambilData();
     } catch (err) {
@@ -334,7 +388,7 @@ export default function DashboardMonitoring() {
     });
   }, [data, pencarian, filterStatus]);
 
-  const table = useTableRows(dataTersaring, (item) => item.nomor_surat);
+  const table = useTableRows(dataTersaring, (item) => item.nomor_surat, (item) => item.tanggal_surat);
 
   return (
     <section className="overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-[0_3px_15px_rgba(15,45,90,0.04)]">
@@ -381,6 +435,11 @@ export default function DashboardMonitoring() {
             </option>
             <option value="Penawaran Dibuat">Penawaran Dibuat</option>
             <option value="Penawaran Dikirim">Penawaran Dikirim</option>
+            <option value="Kontrak Dibuat">Kontrak Dibuat</option>
+            <option value="Penagihan">Penagihan</option>
+            <option value="Sudah Dibayar">Sudah Dibayar</option>
+            <option value="Pekerjaan Selesai">Pekerjaan Selesai</option>
+            <option value="Barang Terkirim">Barang Terkirim</option>
             <option value="Penawaran Disetujui">
               Penawaran Disetujui
             </option>
@@ -479,7 +538,7 @@ export default function DashboardMonitoring() {
                         {item.status}
                       </span>
 
-                      {item.status === "Pengadaan Telah Selesai" &&
+                      {["Pengadaan Telah Selesai", "Barang Terkirim", "Pekerjaan Selesai"].includes(item.status) &&
                         item.tanggal_pengiriman && (
                           <p className="mt-2 whitespace-nowrap text-xs text-green-700">
                             Dikirim:{" "}
@@ -514,6 +573,11 @@ export default function DashboardMonitoring() {
 
                         {(status === "Penawaran Dibuat" ||
                           status === "Penawaran Dikirim" ||
+                          status === "Kontrak Dibuat" ||
+                          status === "Barang Terkirim" ||
+                          status === "Penagihan" ||
+                          status === "Sudah Dibayar" ||
+                          status === "Pekerjaan Selesai" ||
                           status === "Penawaran Disetujui") && (
                           <Link
                             href={`/monitoring/${item.id}/surat-penawaran`}
@@ -539,22 +603,47 @@ export default function DashboardMonitoring() {
                         )}
 
                         {status === "Penawaran Dikirim" && (
+                          <Link
+                            href={`/monitoring/${item.id}/kontrak`}
+                            className="whitespace-nowrap rounded-lg bg-cyan-700 px-3 py-2 text-xs font-semibold text-white"
+                          >Input Kontrak</Link>
+                        )}
+
+                        {(["Kontrak Dibuat", "Penagihan", "Sudah Dibayar", "Pekerjaan Selesai", "Barang Terkirim", "Penawaran Disetujui"].includes(status)) && (
+                          <Link
+                            href={`/monitoring/${item.id}/kontrak`}
+                            className="whitespace-nowrap rounded-lg border border-cyan-300 px-3 py-2 text-xs font-semibold text-cyan-800"
+                          >Lihat Kontrak</Link>
+                        )}
+
+                        {status === "Kontrak Dibuat" && (
                           <button
                             type="button"
-                            onClick={() =>
-                              ubahStatus(item, "Penawaran Disetujui")
-                            }
+                            onClick={() => ubahStatus(item, "Proses Belanja Barang/Jasa")}
                             disabled={sedangDiproses}
-                            className="whitespace-nowrap rounded-lg bg-emerald-600 px-3 py-2 text-xs font-semibold text-white disabled:opacity-50"
-                          >
-                            {sedangDiproses
-                              ? "Memproses..."
-                              : "Penawaran Disetujui"}
+                            className="whitespace-nowrap rounded-lg bg-orange-600 px-3 py-2 text-xs font-semibold text-white disabled:opacity-50"
+                          >{sedangDiproses ? "Memproses..." : "Mulai Proses Belanja"}</button>
+                        )}
+
+                        {status === "Barang Terkirim" && (
+                          <button type="button" onClick={() => ubahStatus(item, "Penagihan")} disabled={sedangDiproses} className="whitespace-nowrap rounded-lg bg-amber-600 px-3 py-2 text-xs font-semibold text-white disabled:opacity-50">
+                            {sedangDiproses ? "Memproses..." : "Penagihan"}
                           </button>
                         )}
 
-                        {(status === "Penawaran Disetujui" ||
-                          status === "Proses Belanja Barang/Jasa") && (
+                        {status === "Penagihan" && (
+                          <button type="button" onClick={() => ubahStatus(item, "Sudah Dibayar")} disabled={sedangDiproses} className="whitespace-nowrap rounded-lg bg-emerald-600 px-3 py-2 text-xs font-semibold text-white disabled:opacity-50">
+                            {sedangDiproses ? "Memproses..." : "Sudah Dibayar"}
+                          </button>
+                        )}
+
+                        {status === "Sudah Dibayar" && (
+                          <button type="button" onClick={() => ubahStatus(item, "Pekerjaan Selesai")} disabled={sedangDiproses} className="whitespace-nowrap rounded-lg bg-green-700 px-3 py-2 text-xs font-semibold text-white disabled:opacity-50">
+                            {sedangDiproses ? "Memproses..." : "Pekerjaan Selesai"}
+                          </button>
+                        )}
+
+                        {(status === "Penawaran Disetujui" || status === "Proses Belanja Barang/Jasa") && (
                           <Link
                             href={`/monitoring/${item.id}/belanja`}
                             className="whitespace-nowrap rounded-lg bg-orange-600 px-3 py-2 text-xs font-semibold text-white hover:bg-orange-700"
@@ -687,9 +776,9 @@ export default function DashboardMonitoring() {
             )}
 
             <div className="mt-5 rounded-lg border border-amber-200 bg-amber-50 p-3 text-sm text-amber-800">
-              Setelah dikonfirmasi, status akan berubah menjadi
-              Pengadaan Telah Selesai. Tanggal dan waktu pengiriman
-              dicatat otomatis oleh server.
+              Setelah dikonfirmasi, {pengirimanItem.ada_kontrak
+                ? "status menjadi Barang Terkirim dan tahap berikutnya adalah penagihan."
+                : "status menjadi Pengadaan Telah Selesai."} Tanggal dan waktu pengiriman dicatat otomatis oleh server.
             </div>
 
             <div className="mt-6 flex flex-wrap justify-end gap-3">

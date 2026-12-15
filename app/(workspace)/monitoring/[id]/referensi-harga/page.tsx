@@ -4,6 +4,7 @@ import {confirmAction} from "@/app/components/feedback";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { useParams, useRouter } from "next/navigation";
+import { printDocument } from "@/src/lib/browser-print";
 
 type ReferenceItem = {
   id: string;
@@ -210,6 +211,12 @@ export default function ReferensiHargaPage() {
           @page {
             size: landscape;
             margin: 12mm;
+            @top-left { content: ""; }
+            @top-center { content: ""; }
+            @top-right { content: ""; }
+            @bottom-left { content: ""; }
+            @bottom-center { content: ""; }
+            @bottom-right { content: ""; }
           }
 
           body * {
@@ -289,11 +296,12 @@ export default function ReferensiHargaPage() {
               {/* Tombol Cetak */}
               <button
                 type="button"
-                onClick={() => window.print()}
+                onClick={printDocument}
                 className="no-print rounded-lg bg-blue-700 px-5 py-3 text-sm font-bold text-white shadow hover:bg-blue-800"
               >
                 🖨 Cetak Referensi Harga
               </button>
+              <p className="no-print w-full text-xs text-gray-500">Untuk menghilangkan URL, tanggal, jam, dan nomor halaman dari browser, matikan Headers and footers di More settings pada dialog cetak.</p>
             </div>
           </div>
         </div>

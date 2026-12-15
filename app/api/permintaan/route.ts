@@ -11,6 +11,7 @@ type ItemPengadaan = {
   spesifikasi_item?: string;
   jumlah_permintaan: number;
   jenis_item: string;
+  referencePrice?: string | null;
 };
 
 export async function POST(request: Request) {
@@ -91,6 +92,10 @@ export async function POST(request: Request) {
               : "",
           jumlah_permintaan: Number(item.jumlah_permintaan),
           jenis_item: item.jenis_item,
+          referencePrice:
+            "referencePrice" in item && item.referencePrice != null && String(item.referencePrice).trim() !== ""
+              ? String(item.referencePrice).trim()
+              : null,
         };
       });
     } catch {
@@ -153,7 +158,9 @@ export async function POST(request: Request) {
         !item.nama_item.trim() ||
         !Number.isInteger(item.jumlah_permintaan) ||
         item.jumlah_permintaan <= 0 ||
-        !["Barang", "Jasa"].includes(item.jenis_item)
+        !["Barang", "Jasa"].includes(item.jenis_item) ||
+        (item.referencePrice !== null && item.referencePrice !== undefined &&
+          (!/^\d+(\.\d{1,2})?$/.test(item.referencePrice) || Number(item.referencePrice) < 0))
       ) {
         return NextResponse.json(
           {
@@ -236,7 +243,35 @@ export async function POST(request: Request) {
     await writeFile(filePath, buffer);
 
     // Simpan permintaan, dokumen, dan item sekaligus
-    const hasil = await prisma.permintaan_pengadaan.create({
+    const hasil = await prisma.$transaction(async (tx) => {
+      const itemsDenganHarga = await Promise.all(items.map(async (item) => {
+        const normalizedName = item.nama_item.trim().toLocaleLowerCase("id-ID");
+        const existingMaster = await tx.masterItemBarang.findUnique({
+          where: { nama_normalisasi: normalizedName },
+        });
+        const price = item.referencePrice ?? existingMaster?.referencePrice?.toString() ?? null;
+        const master = await tx.masterItemBarang.upsert({
+          where: { nama_normalisasi: normalizedName },
+          create: {
+            nama_item: item.nama_item.trim(),
+            nama_normalisasi: normalizedName,
+            spesifikasi_item: item.spesifikasi_item?.trim() || "",
+            jenis_item: item.jenis_item,
+            referencePrice: price,
+          },
+          update: {
+            nama_item: item.nama_item.trim(),
+            spesifikasi_item: item.spesifikasi_item?.trim() || "",
+            jenis_item: item.jenis_item,
+            ...(item.referencePrice !== null && item.referencePrice !== undefined
+              ? { referencePrice: item.referencePrice }
+              : {}),
+          },
+        });
+        return { ...item, referencePrice: price ?? master.referencePrice?.toString() ?? null };
+      }));
+
+      return tx.permintaan_pengadaan.create({
       data: {
         nomor_surat: (nomorSurat as string).trim(),
         tanggal_diterima: tanggalDiterima,
@@ -280,12 +315,13 @@ export async function POST(request: Request) {
 
         // Simpan daftar item pengadaan
         procurement_request_items: {
-          create: items.map((item) => ({
+          create: itemsDenganHarga.map((item) => ({
             nama_item: item.nama_item.trim(),
             spesifikasi_item:
               item.spesifikasi_item?.trim() || "",
             jumlah_permintaan: item.jumlah_permintaan,
             jenis_item: item.jenis_item,
+            referencePrice: item.referencePrice,
           })),
         },
       },
@@ -294,6 +330,7 @@ export async function POST(request: Request) {
         id: true,
         nomor_surat: true,
       },
+      });
     });
 
     return NextResponse.json(

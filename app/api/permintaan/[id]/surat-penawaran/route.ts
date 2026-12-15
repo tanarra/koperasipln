@@ -98,6 +98,7 @@ export async function GET(
     }
 
     const surat = permintaan.surat_penawaran;
+    const tujuanSurat = await prisma.tujuanSuratPenawaran.findMany({ orderBy: [{ isDefault: "desc" }, { nama: "asc" }] });
     const pejabat = await prisma.pegawai.findFirst({ where: { penanda_tangan: true } });
     const penandaTangan = surat?.penanda_tangan_nama && surat.status !== "Draft"
       ? { nip: surat.penanda_tangan_nip, nama: surat.penanda_tangan_nama, jabatan: surat.penanda_tangan_jabatan }
@@ -106,6 +107,7 @@ export async function GET(
     const data = {
       id: permintaan.id.toString(),
       penanda_tangan: penandaTangan,
+      tujuan_surat_tersedia: tujuanSurat,
       nomor_surat_pln: permintaan.nomor_surat,
       nama_unit: permintaan.unit_pln.nama_unit,
       nama_pengadaan: permintaan.nama_pengadaan,
@@ -126,6 +128,7 @@ export async function GET(
             nomor_surat: surat.nomor_surat,
             tanggal_surat: surat.tanggal_surat.toISOString(),
             catatan: surat.catatan,
+            tujuan_surat: surat.tujuan_surat,
             status: surat.status,
             tanggal_dikirim: surat.tanggal_dikirim?.toISOString() ?? null,
             tanggal_diterima: surat.tanggal_diterima?.toISOString() ?? null,
@@ -205,7 +208,7 @@ export async function POST(
 
       const nomorUrut = String(sequence[0].nomor_terakhir).padStart(3, "0");
       const nomorSurat =
-        `${nomorUrut}/KOP-PLN-PELITA/${BULAN_ROMAWI[month - 1]}/${year}`;
+        `${nomorUrut}/KKP/SKL/${BULAN_ROMAWI[month - 1]}/${year}`;
 
       const surat = await tx.surat_penawaran.create({
         data: {
@@ -374,6 +377,7 @@ export async function PUT(
       tanggal_surat,
       tanggal_dikirim,
       catatan,
+      tujuan_surat,
       items,
     } = body;
 
@@ -526,6 +530,9 @@ export async function PUT(
       }
 
       const pejabat = await tx.pegawai.findFirst({ where: { penanda_tangan: true } });
+      let namaTujuan = typeof tujuan_surat === "string" ? tujuan_surat.trim() : "";
+      if (!namaTujuan) namaTujuan = (await tx.tujuanSuratPenawaran.findFirst({ where: { isDefault: true } }))?.nama ?? "";
+      if (namaTujuan && !(await tx.tujuanSuratPenawaran.findUnique({ where: { nama: namaTujuan } }))) throw new Error("Tujuan surat tidak ditemukan. Perbarui pilihan tujuan surat.");
       // Simpan identitas pejabat bersama draft agar surat terkirim tetap konsisten.
       await tx.surat_penawaran.update({
         where: { id: surat.id },
@@ -537,6 +544,7 @@ export async function PUT(
           tanggal_dikirim: tanggalDikirim,
           catatan:
             typeof catatan === "string" ? catatan : null,
+          tujuan_surat: namaTujuan || null,
         },
       });
     });

@@ -21,6 +21,11 @@ type Ringkasan = {
   permintaanDiterima: number;
   prosesReferensiHarga: number;
   referensiHargaSelesai: number;
+  kontrakDibuat: number;
+  penagihan: number;
+  sudahDibayar: number;
+  pekerjaanSelesai: number;
+  barangTerkirim: number;
   penawaranDisetujui: number;
   prosesBelanja: number;
   pengadaanSiapDikirim: number;
@@ -31,15 +36,26 @@ type StatusDashboard =
   | "Referensi Harga Sudah Diinput"
   | "Penawaran Dibuat"
   | "Penawaran Dikirim"
+  | "Kontrak Dibuat"
+  | "Penagihan"
+  | "Sudah Dibayar"
+  | "Pekerjaan Selesai"
+  | "Barang Terkirim"
   | "Penawaran Disetujui"
   | "Proses Belanja Barang/Jasa"
-  | "Pengadaan Siap Dikirim";
+  | "Pengadaan Siap Dikirim"
+  | "Pengadaan Telah Selesai";
 
 const ringkasanAwal: Ringkasan = {
   total: 0,
   permintaanDiterima: 0,
   prosesReferensiHarga: 0,
   referensiHargaSelesai: 0,
+  kontrakDibuat: 0,
+  penagihan: 0,
+  sudahDibayar: 0,
+  pekerjaanSelesai: 0,
+  barangTerkirim: 0,
   penawaranDisetujui: 0,
   prosesBelanja: 0,
   pengadaanSiapDikirim: 0,
@@ -63,6 +79,24 @@ function statusDashboard(status: string): StatusDashboard {
     case "Surat Terkirim":
     case "Penawaran Dikirim":
       return "Penawaran Dikirim";
+
+    case "Kontrak Dibuat":
+      return "Kontrak Dibuat";
+
+    case "Penagihan":
+      return "Penagihan";
+
+    case "Sudah Dibayar":
+      return "Sudah Dibayar";
+
+    case "Pekerjaan Selesai":
+      return "Pekerjaan Selesai";
+
+    case "Barang Terkirim":
+      return "Barang Terkirim";
+
+    case "Pengadaan Telah Selesai":
+      return "Pengadaan Telah Selesai";
 
     case "Penawaran Disetujui":
       return "Penawaran Disetujui";
@@ -92,6 +126,24 @@ function warnaStatus(status: StatusDashboard) {
     case "Penawaran Dikirim":
       return "bg-purple-100 text-purple-700";
 
+    case "Kontrak Dibuat":
+      return "bg-cyan-100 text-cyan-700";
+
+    case "Penagihan":
+      return "bg-amber-100 text-amber-700";
+
+    case "Sudah Dibayar":
+      return "bg-emerald-100 text-emerald-700";
+
+    case "Pekerjaan Selesai":
+      return "bg-green-100 text-green-800";
+
+    case "Barang Terkirim":
+      return "bg-violet-100 text-violet-700";
+
+    case "Pengadaan Telah Selesai":
+      return "bg-green-100 text-green-800";
+
     case "Penawaran Disetujui":
       return "bg-emerald-100 text-emerald-700";
 
@@ -115,7 +167,25 @@ function prosesSelanjutnya(status: StatusDashboard) {
       return "Kirim penawaran ke PLN";
 
     case "Penawaran Dikirim":
-      return "Menunggu persetujuan PLN";
+      return "Input data kontrak";
+
+    case "Kontrak Dibuat":
+      return "Mulai proses belanja dan pengiriman";
+
+    case "Barang Terkirim":
+      return "Mulai proses penagihan";
+
+    case "Penagihan":
+      return "Tandai pembayaran";
+
+    case "Sudah Dibayar":
+      return "Selesaikan pekerjaan";
+
+    case "Pekerjaan Selesai":
+      return "Pekerjaan telah selesai";
+
+    case "Pengadaan Telah Selesai":
+      return "Pengadaan telah selesai";
 
     case "Penawaran Disetujui":
       return "Siap belanja barang/jasa";
@@ -177,12 +247,15 @@ export default function MonitoringPage() {
 
   async function ubahStatus(
     item: Permintaan,
-    statusBaru: "Penawaran Dikirim" | "Penawaran Disetujui"
+    statusBaru: "Penawaran Dikirim" | "Proses Belanja Barang/Jasa" | "Penagihan" | "Sudah Dibayar" | "Pekerjaan Selesai"
   ) {
-    const pesan =
-      statusBaru === "Penawaran Dikirim"
-        ? "Apakah surat penawaran benar-benar sudah dikirim kepada PLN?"
-        : "Apakah penawaran sudah disetujui oleh PLN?";
+    const pesan = ({
+      "Penawaran Dikirim": "Apakah surat penawaran benar-benar sudah dikirim kepada PLN?",
+      "Proses Belanja Barang/Jasa": "Mulai proses belanja untuk kontrak ini?",
+      Penagihan: "Mulai proses penagihan untuk kontrak ini?",
+      "Sudah Dibayar": "Apakah tagihan benar-benar sudah dibayar?",
+      "Pekerjaan Selesai": "Apakah pekerjaan pada kontrak ini sudah selesai?",
+    } as Record<typeof statusBaru, string>)[statusBaru];
 
     if (!await confirmAction(pesan)) return;
 
@@ -218,6 +291,22 @@ export default function MonitoringPage() {
           ? err.message
           : "Terjadi kesalahan saat mengubah status."
       );
+    } finally {
+      setProcessingId(null);
+    }
+  }
+
+  async function konfirmasiPengiriman(item: Permintaan) {
+    if (!await confirmAction("Apakah barang/jasa pada kontrak ini sudah dikirim ke PLN?")) return;
+    try {
+      setProcessingId(item.id);
+      setError("");
+      const response = await fetch(`/api/permintaan/${item.id}/kirim`, { method: "POST" });
+      const result = await response.json();
+      if (!response.ok || !result.success) throw new Error(result.message || "Gagal mengonfirmasi pengiriman.");
+      await ambilData();
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "Gagal mengonfirmasi pengiriman.");
     } finally {
       setProcessingId(null);
     }
@@ -317,6 +406,33 @@ export default function MonitoringPage() {
           </div>
 
           <div className="rounded-xl border bg-white p-5 shadow-sm">
+            <p className="text-sm text-gray-500">Kontrak Dibuat</p>
+            <p className="mt-2 text-3xl font-bold text-cyan-600">
+              {ringkasan.kontrakDibuat}
+            </p>
+          </div>
+
+          <div className="rounded-xl border bg-white p-5 shadow-sm">
+            <p className="text-sm text-gray-500">Penagihan</p>
+            <p className="mt-2 text-3xl font-bold text-amber-600">{ringkasan.penagihan}</p>
+          </div>
+
+          <div className="rounded-xl border bg-white p-5 shadow-sm">
+            <p className="text-sm text-gray-500">Sudah Dibayar</p>
+            <p className="mt-2 text-3xl font-bold text-emerald-600">{ringkasan.sudahDibayar}</p>
+          </div>
+
+          <div className="rounded-xl border bg-white p-5 shadow-sm">
+            <p className="text-sm text-gray-500">Barang Terkirim</p>
+            <p className="mt-2 text-3xl font-bold text-violet-600">{ringkasan.barangTerkirim}</p>
+          </div>
+
+          <div className="rounded-xl border bg-white p-5 shadow-sm">
+            <p className="text-sm text-gray-500">Pekerjaan Selesai</p>
+            <p className="mt-2 text-3xl font-bold text-green-700">{ringkasan.pekerjaanSelesai}</p>
+          </div>
+
+          <div className="rounded-xl border bg-white p-5 shadow-sm">
             <p className="text-sm text-gray-500">Proses Belanja</p>
             <p className="mt-2 text-3xl font-bold text-orange-600">
               {ringkasan.prosesBelanja}
@@ -378,6 +494,11 @@ export default function MonitoringPage() {
                 Penawaran Dikirim
               </option>
 
+              <option value="Kontrak Dibuat">Kontrak Dibuat</option>
+              <option value="Penagihan">Penagihan</option>
+              <option value="Sudah Dibayar">Sudah Dibayar</option>
+              <option value="Pekerjaan Selesai">Pekerjaan Selesai</option>
+              <option value="Barang Terkirim">Barang Terkirim</option>
               <option value="Penawaran Disetujui">
                 Penawaran Disetujui
               </option>
@@ -494,6 +615,7 @@ export default function MonitoringPage() {
                             {(
                               status === "Penawaran Dibuat" ||
                               status === "Penawaran Dikirim" ||
+                              status === "Kontrak Dibuat" ||
                               status === "Penawaran Disetujui"
                             ) && (
                               <Link
@@ -520,17 +642,44 @@ export default function MonitoringPage() {
                             )}
 
                             {status === "Penawaran Dikirim" && (
-                              <button
-                                type="button"
-                                onClick={() =>
-                                  ubahStatus(item, "Penawaran Disetujui")
-                                }
-                                disabled={sedangDiproses}
-                                className="whitespace-nowrap rounded-lg bg-emerald-600 px-3 py-2 text-xs font-semibold text-white hover:bg-emerald-700 disabled:opacity-50"
+                              <Link
+                                href={`/monitoring/${item.id}/kontrak`}
+                                className="whitespace-nowrap rounded-lg bg-cyan-700 px-3 py-2 text-xs font-semibold text-white hover:bg-cyan-800"
                               >
-                                {sedangDiproses
-                                  ? "Memproses..."
-                                  : "Penawaran Disetujui"}
+                                Input Kontrak
+                              </Link>
+                            )}
+
+                            {["Kontrak Dibuat", "Penagihan", "Sudah Dibayar", "Pekerjaan Selesai", "Barang Terkirim", "Penawaran Disetujui"].includes(status) && (
+                              <Link
+                                href={`/monitoring/${item.id}/kontrak`}
+                                className="whitespace-nowrap rounded-lg border border-cyan-300 px-3 py-2 text-xs font-semibold text-cyan-800 hover:bg-cyan-50"
+                              >
+                                Lihat Kontrak
+                              </Link>
+                            )}
+
+                            {status === "Kontrak Dibuat" && (
+                              <button type="button" onClick={() => ubahStatus(item, "Proses Belanja Barang/Jasa")} disabled={sedangDiproses} className="whitespace-nowrap rounded-lg bg-orange-600 px-3 py-2 text-xs font-semibold text-white hover:bg-orange-700 disabled:opacity-50">
+                                {sedangDiproses ? "Memproses..." : "Mulai Proses Belanja"}
+                              </button>
+                            )}
+
+                            {status === "Penagihan" && (
+                              <button type="button" onClick={() => ubahStatus(item, "Sudah Dibayar")} disabled={sedangDiproses} className="whitespace-nowrap rounded-lg bg-emerald-600 px-3 py-2 text-xs font-semibold text-white hover:bg-emerald-700 disabled:opacity-50">
+                                {sedangDiproses ? "Memproses..." : "Sudah Dibayar"}
+                              </button>
+                            )}
+
+                            {status === "Barang Terkirim" && (
+                              <button type="button" onClick={() => ubahStatus(item, "Penagihan")} disabled={sedangDiproses} className="whitespace-nowrap rounded-lg bg-amber-600 px-3 py-2 text-xs font-semibold text-white hover:bg-amber-700 disabled:opacity-50">
+                                {sedangDiproses ? "Memproses..." : "Penagihan"}
+                              </button>
+                            )}
+
+                            {status === "Sudah Dibayar" && (
+                              <button type="button" onClick={() => ubahStatus(item, "Pekerjaan Selesai")} disabled={sedangDiproses} className="whitespace-nowrap rounded-lg bg-green-700 px-3 py-2 text-xs font-semibold text-white hover:bg-green-800 disabled:opacity-50">
+                                {sedangDiproses ? "Memproses..." : "Pekerjaan Selesai"}
                               </button>
                             )}
 
@@ -547,12 +696,10 @@ export default function MonitoringPage() {
                             )}
 
                             {status === "Pengadaan Siap Dikirim" && (
-                              <Link
-                                href={`/monitoring/${item.id}/belanja`}
-                                className="whitespace-nowrap rounded-lg bg-teal-600 px-3 py-2 text-xs font-semibold text-white hover:bg-teal-700"
-                              >
-                                Lihat Checklist Belanja
-                              </Link>
+                              <>
+                                <Link href={`/monitoring/${item.id}/belanja`} className="whitespace-nowrap rounded-lg bg-teal-600 px-3 py-2 text-xs font-semibold text-white hover:bg-teal-700">Lihat Checklist Belanja</Link>
+                                <button type="button" onClick={() => konfirmasiPengiriman(item)} disabled={sedangDiproses} className="whitespace-nowrap rounded-lg bg-green-600 px-3 py-2 text-xs font-semibold text-white hover:bg-green-700 disabled:opacity-50">{sedangDiproses ? "Memproses..." : "Kirim Barang/Jasa"}</button>
+                              </>
                             )}
 
                             <Link

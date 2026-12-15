@@ -1,4 +1,4 @@
-﻿@import "tailwindcss";
+@import "tailwindcss";
 @custom-variant dark (&:where(.dark, .dark *));
 :root{--background:#f5f7fb;--foreground:#182b43;--card:#fff;--muted:#64748b;--border:#e5eaf1;--primary:#00AEEF;--ring:#00AEEF;--radius:12px}
 .dark{--background:#0d1421;--foreground:#e4eaf4;--card:#151f2f;--muted:#99a9bf;--border:#29364a;--primary:#00AEEF;--ring:#00AEEF;color-scheme:dark}
@@ -85,4 +85,52 @@ body{line-height:1.6}
   overflow-y: auto;
   overflow-x: hidden;
   scrollbar-width: thin;
+}
+
+.pdf-print-root{display:none}
+@media print{
+  @page{
+    size:A4 portrait;
+    margin:25mm 25mm 20mm;
+    @top-left{content:""}
+    @top-center{content:""}
+    @top-right{content:""}
+    @bottom-left{content:""}
+    @bottom-center{content:""}
+    @bottom-right{content:""}
+  }
+  body.printing-report{margin:0!important;background:#fff!important;color:#000!important;font-family:"Times New Roman",Times,serif!important}
+  body.printing-report> *:not(.pdf-print-root){display:none!important}
+  body.printing-report *{visibility:hidden!important;box-shadow:none!important;text-shadow:none!important}
+  body.printing-report .pdf-print-root,body.printing-report .pdf-print-root *{visibility:visible!important;color:#000!important;background:#fff!important;border-color:#555!important;border-radius:0!important;box-shadow:none!important;text-shadow:none!important;print-color-adjust:economy!important;-webkit-print-color-adjust:economy!important}
+  body.printing-report .pdf-print-root{display:block!important;position:static;box-sizing:border-box;width:auto;margin:0;padding:0;font:10pt/1.35 "Times New Roman",Times,serif!important}
+  .pdf-header{position:static;padding:0 0 10pt!important;border:0!important;text-align:center}
+  .pdf-header h1{margin:0 0 9pt!important;font:700 14pt/1.2 Arial,Helvetica,sans-serif!important;text-align:center;text-transform:uppercase}
+  .pdf-header h2{margin:0 0 5pt!important;font:700 12pt/1.2 "Times New Roman",Times,serif!important;text-align:center}
+  .pdf-header p{margin:0!important;font:10pt "Times New Roman",Times,serif!important;text-align:center}
+  .pdf-header hr{margin:10pt 0 0;border:0!important;border-top:1px solid #000!important}
+  .pdf-section{margin:13pt 0 0!important;break-inside:auto!important}
+  .pdf-section>h2{margin:0 0 6pt!important;padding:0 0 3pt!important;border:0!important;font:700 11pt/1.25 Arial,Helvetica,sans-serif!important;break-after:avoid-page!important}
+  .pdf-section>h3{margin:9pt 0 4pt!important;font:700 10pt Arial,Helvetica,sans-serif!important;break-after:avoid-page!important}
+  .pdf-table{width:100%!important;border-collapse:collapse!important;table-layout:auto;font:9pt/1.25 "Times New Roman",Times,serif!important}
+  .pdf-table thead{display:table-header-group}
+  .pdf-table tfoot{display:table-row-group}
+  .pdf-table th,.pdf-table td{padding:4pt 5pt!important;border:0.6pt solid #555!important;vertical-align:top!important;text-align:left!important;overflow-wrap:anywhere;white-space:normal!important}
+  .pdf-table th{font-weight:700!important}
+  .pdf-profile-table{table-layout:fixed!important}
+  .pdf-profile-table th{width:17%}.pdf-profile-table td{width:33%}
+  .pdf-profile-table .pdf-preserve-lines{white-space:pre-wrap!important}
+  .pdf-summary-table{width:78%!important;margin:0 0 8pt!important;table-layout:fixed!important}
+  .pdf-summary-table th{width:48%}
+  .pdf-note{margin:6pt 0 8pt!important;font-size:8.5pt!important;line-height:1.3}
+  .pdf-finance-table{table-layout:fixed!important;font-size:6.5pt!important;line-height:1.2!important}
+  .pdf-finance-table th,.pdf-finance-table td{padding:3pt 2pt!important;font-size:6.5pt!important;overflow-wrap:anywhere!important}
+  .pdf-finance-table th:first-child,.pdf-finance-table td:first-child{width:20%}
+  .pdf-finance-table th:nth-child(2),.pdf-finance-table td:nth-child(2){width:5%}
+  .pdf-finance-table th:nth-child(9),.pdf-finance-table td:nth-child(9){width:13%}
+  .pdf-contract-table{margin-top:8pt!important}
+  .pdf-table tr,.pdf-profile-table tr,.pdf-summary-table tr{break-inside:avoid-page!important;page-break-inside:avoid}
+  .pdf-table td small{display:block;margin-top:2pt;font-size:8pt!important;white-space:pre-wrap!important}
+  .pdf-footer{margin-top:14pt!important;padding-top:5pt!important;border-top:0.6pt solid #555!important;font-size:8pt!important;text-align:left!important;break-inside:avoid}
+  .pdf-note,.pdf-section p{orphans:3;widows:3}
 }

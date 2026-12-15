@@ -26,6 +26,7 @@ export async function POST(
         where: { id: requestId },
         include: {
           procurement_request_items: true,
+          kontrak_pengadaan: true,
         },
       });
 
@@ -54,6 +55,9 @@ export async function POST(
       }
 
       const tanggalPengiriman = new Date();
+      const statusTujuan = permintaan.kontrak_pengadaan
+        ? "Barang Terkirim"
+        : "Pengadaan Telah Selesai";
 
       // Pastikan status belum berubah sebelum diproses.
       const update = await tx.permintaan_pengadaan.updateMany({
@@ -62,7 +66,7 @@ export async function POST(
           status: "Pengadaan Siap Dikirim",
         },
         data: {
-          status: "Pengadaan Telah Selesai",
+          status: statusTujuan,
           tanggal_pengiriman: tanggalPengiriman,
           updated_at: tanggalPengiriman,
         },
@@ -75,12 +79,12 @@ export async function POST(
       await tx.procurementStatusHistory.create({
         data: {
           requestId,
-          status: "Pengadaan Telah Selesai",
+          status: statusTujuan,
         },
       });
 
       return {
-        status: "Pengadaan Telah Selesai",
+        status: statusTujuan,
         tanggal_pengiriman: tanggalPengiriman.toISOString(),
         jumlah_item: items.length,
         items: items.map((item) => ({
@@ -94,7 +98,9 @@ export async function POST(
 
     return NextResponse.json({
     success: true,
-    message: "Pengiriman berhasil dikonfirmasi.",
+    message: hasil.status === "Barang Terkirim"
+      ? "Barang berhasil dikirim. Proses selanjutnya adalah penagihan."
+      : "Pengiriman berhasil dikonfirmasi.",
     data: hasil,
     });
   } catch (error) {

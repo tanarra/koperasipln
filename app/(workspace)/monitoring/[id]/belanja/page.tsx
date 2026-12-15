@@ -38,6 +38,7 @@ export default function BelanjaPage() {
   const [memfinalisasi, setMemfinalisasi] = useState(false);
 
   const bolehEdit =
+    data?.status === "Kontrak Dibuat" ||
     data?.status === "Penawaran Disetujui" ||
     data?.status === "Proses Belanja Barang/Jasa";
 
@@ -364,7 +365,7 @@ async function finalisasiPengadaan() {
         {!bolehEdit && (
           <div className="mb-4 rounded-lg border border-amber-200 bg-amber-50 p-4 text-sm text-amber-800">
             Checklist belum dapat diubah karena status permintaan
-            belum Penawaran Disetujui atau Proses Belanja Barang/Jasa.
+            belum Kontrak Dibuat atau Proses Belanja Barang/Jasa.
           </div>
         )}
 

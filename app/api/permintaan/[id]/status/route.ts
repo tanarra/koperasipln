@@ -6,7 +6,7 @@ type Context = {
   params: Promise<{ id: string }>;
 };
 
-type StatusTujuan = "Penawaran Dikirim" | "Penawaran Disetujui";
+type StatusTujuan = "Penawaran Dikirim" | "Proses Belanja Barang/Jasa" | "Penagihan" | "Sudah Dibayar" | "Pekerjaan Selesai";
 
 function tanggalJakartaHariIni() {
   const parts = new Intl.DateTimeFormat("en-CA", {
@@ -43,10 +43,7 @@ export async function POST(
     const body = await request.json();
     const statusTujuan = body.status as StatusTujuan;
 
-    if (
-      statusTujuan !== "Penawaran Dikirim" &&
-      statusTujuan !== "Penawaran Disetujui"
-    ) {
+    if (!["Penawaran Dikirim", "Proses Belanja Barang/Jasa", "Penagihan", "Sudah Dibayar", "Pekerjaan Selesai"].includes(statusTujuan)) {
       return NextResponse.json(
         { success: false, message: "Status tujuan tidak valid." },
         { status: 400 }
@@ -58,6 +55,7 @@ export async function POST(
         where: { id: requestId },
         include: {
           surat_penawaran: true,
+          kontrak_pengadaan: true,
         },
       });
 
@@ -102,28 +100,30 @@ export async function POST(
         });
       }
 
-      if (statusTujuan === "Penawaran Disetujui") {
-        const statusSebelumnyaValid = [
-          "Surat Terkirim",
-          "Penawaran Dikirim",
-        ].includes(permintaan.status);
-
-        if (!statusSebelumnyaValid) {
-          throw new Error(
-            "INVALID:Penawaran harus dikirim sebelum dapat disetujui."
-          );
+      if (statusTujuan === "Proses Belanja Barang/Jasa") {
+        if (permintaan.status !== "Kontrak Dibuat") {
+          throw new Error("INVALID:Kontrak harus dibuat sebelum proses belanja.");
         }
-
-        if (surat.status !== "Surat Terkirim") {
-          throw new Error(
-            "INVALID:Status surat belum menunjukkan bahwa surat telah dikirim."
-          );
+        if (!permintaan.kontrak_pengadaan) {
+          throw new Error("INVALID:Data kontrak belum disimpan.");
         }
+      }
 
-        await tx.surat_penawaran.update({
-          where: { id: surat.id },
-          data: { status: "Penawaran Disetujui" },
-        });
+      if (statusTujuan === "Penagihan") {
+        if (permintaan.status !== "Barang Terkirim") {
+          throw new Error("INVALID:Barang harus dikirim sebelum proses penagihan.");
+        }
+        if (!permintaan.kontrak_pengadaan) {
+          throw new Error("INVALID:Data kontrak belum disimpan.");
+        }
+      }
+
+      if (statusTujuan === "Sudah Dibayar" && permintaan.status !== "Penagihan") {
+        throw new Error("INVALID:Status harus Penagihan sebelum ditandai sudah dibayar.");
+      }
+
+      if (statusTujuan === "Pekerjaan Selesai" && permintaan.status !== "Sudah Dibayar") {
+        throw new Error("INVALID:Tagihan harus ditandai sudah dibayar sebelum pekerjaan diselesaikan.");
       }
 
       // Pastikan status belum berubah oleh proses lain.
@@ -156,10 +156,13 @@ export async function POST(
 
     return NextResponse.json({
       success: true,
-      message:
-        hasil.status === "Penawaran Dikirim"
-          ? "Penawaran berhasil ditandai telah dikirim."
-          : "Penawaran berhasil ditandai telah disetujui.",
+      message: ({
+        "Penawaran Dikirim": "Penawaran berhasil ditandai telah dikirim.",
+        "Proses Belanja Barang/Jasa": "Proses belanja berhasil dimulai.",
+        Penagihan: "Proses penagihan berhasil dimulai.",
+        "Sudah Dibayar": "Tagihan berhasil ditandai sudah dibayar.",
+        "Pekerjaan Selesai": "Pekerjaan berhasil ditandai selesai.",
+      } as Record<StatusTujuan, string>)[hasil.status],
       data: hasil,
     });
   } catch (error) {

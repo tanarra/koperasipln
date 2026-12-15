@@ -4,6 +4,7 @@
 import { useEffect, useState, FormEvent } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
+import MasterItemInput, { type MasterItemSuggestion } from "@/app/components/master-item-input";
 
 type Unit = {
   id: string;
@@ -15,6 +16,7 @@ type Item = {
   spesifikasi_item: string;
   jumlah_permintaan: string;
   jenis_item: string;
+  referencePrice: string;
 };
 
 export default function TambahPermintaanPage() {
@@ -48,6 +50,7 @@ export default function TambahPermintaanPage() {
     spesifikasi_item: "",
     jumlah_permintaan: "1",
     jenis_item: "Barang",
+    referencePrice: "",
   },
   ]);
 
@@ -71,12 +74,23 @@ export default function TambahPermintaanPage() {
         spesifikasi_item: "",
         jumlah_permintaan: "1",
         jenis_item: "Barang",
+        referencePrice: "",
       },
     ]);
   }
 
   function handleRemoveItem(index: number) {
     setItems((previous) => previous.filter((_, i) => i !== index));
+  }
+
+  function handleSelectMasterItem(index: number, master: MasterItemSuggestion) {
+    setItems((previous) => previous.map((item, i) => i === index ? {
+      ...item,
+      nama_item: master.nama_item,
+      spesifikasi_item: master.spesifikasi_item,
+      jenis_item: master.jenis_item,
+      referencePrice: master.referencePrice,
+    } : item));
   }
 
 
@@ -448,14 +462,11 @@ export default function TambahPermintaanPage() {
                   <div className="grid gap-5 sm:grid-cols-2">
                     <div>
                       <label className={labelClass}>Nama Item *
-                      <input
+                      <MasterItemInput
                         value={item.nama_item}
-                        onChange={(e) =>
-                          handleItemChange(index, "nama_item", e.target.value)
-                        }
+                        onChange={(value) => handleItemChange(index, "nama_item", value)}
+                        onSelect={(master) => handleSelectMasterItem(index, master)}
                         className={inputClass}
-                        placeholder="Masukkan nama item"
-                        required
                       /></label>
                     </div>
 
@@ -490,6 +501,19 @@ export default function TambahPermintaanPage() {
                         <option value="Barang">Barang</option>
                         <option value="Jasa">Jasa</option>
                       </select></label>
+                    </div>
+
+                    <div>
+                      <label className={labelClass}>Harga Satuan Referensi
+                      <input
+                        type="number"
+                        min="0"
+                        step="0.01"
+                        value={item.referencePrice}
+                        onChange={(e) => handleItemChange(index, "referencePrice", e.target.value)}
+                        className={inputClass}
+                        placeholder="Isi harga barang (opsional)"
+                      /></label>
                     </div>
 
                     <div>

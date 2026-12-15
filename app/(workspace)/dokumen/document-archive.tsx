@@ -32,7 +32,7 @@ export default function DocumentArchive({ documents }: { documents: DocumentRow[
   function reset() { setQuery(""); setDivision(""); setFrom(""); setTo(""); }
 
   return <main className="min-h-screen p-4 md:p-8"><div className="mx-auto max-w-7xl space-y-6">
-    <div className="dashboard-welcome"><div><p className="eyebrow">ARSIP PENGADAAN</p><h1 className="font-bold">Dokumen</h1><p>Temukan dan unduh dokumen permintaan pengadaan dalam satu tempat.</p></div><Link className="ui-button ui-button-outline" href="/permintaan"><Icon name="list" />Daftar permintaan</Link></div>
+    <div className="dashboard-welcome"><div><p className="eyebrow">ARSIP PENGADAAN</p><h1 className="font-bold">Dokumen</h1><p>Temukan dan unduh dokumen permintaan pengadaan dalam satu tempat.</p><p className="print:hidden mt-1 text-xs text-gray-500">PDF arsip dibuka apa adanya. Untuk menghilangkan URL, tanggal, jam, dan nomor halaman browser saat mencetak, matikan Headers and footers di More settings.</p></div><Link className="ui-button ui-button-outline" href="/permintaan"><Icon name="list" />Daftar permintaan</Link></div>
     <div className="grid gap-4 sm:grid-cols-3">
       {[{ label: "Total dokumen", value: documents.length.toLocaleString("id-ID"), note: "Dokumen permintaan PDF", icon: "file" },
         { label: "Divisi", value: divisions.length.toLocaleString("id-ID"), note: "Divisi dengan dokumen tersimpan", icon: "building" },

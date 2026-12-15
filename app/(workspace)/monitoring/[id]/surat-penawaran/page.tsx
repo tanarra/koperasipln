@@ -5,6 +5,8 @@ import {confirmAction} from "@/app/components/feedback";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { useParams, useRouter } from "next/navigation";
 import Link from "next/link";
+import Letterhead from "@/app/components/letterhead";
+import { printDocument } from "@/src/lib/browser-print";
 
 type ItemPermintaan = {
   id: string;
@@ -31,6 +33,7 @@ type SuratPenawaran = {
   nomor_surat: string;
   tanggal_surat: string;
   catatan: string | null;
+  tujuan_surat: string | null;
   status: string;
   tanggal_dikirim: string | null;
   tanggal_diterima: string | null;
@@ -44,6 +47,7 @@ type DataPenawaran = {
   nama_pengadaan: string;
   status_permintaan: string;
   penanda_tangan: { nip: string | null; nama: string; jabatan: string | null } | null;
+  tujuan_surat_tersedia: { id: number; nama: string; isDefault: boolean }[];
   items_permintaan: ItemPermintaan[];
   surat_penawaran: SuratPenawaran | null;
 };
@@ -89,8 +93,10 @@ export default function SuratPenawaranPage() {
   const [tanggalSurat, setTanggalSurat] = useState("");
   const [tanggalDikirim, setTanggalDikirim] = useState("");
   const [catatan, setCatatan] = useState("");
+  const [tujuanSurat, setTujuanSurat] = useState("");
   const [harga, setHarga] = useState<Record<string, string>>({});
   const [sending, setSending] = useState(false);
+  const [letterhead, setLetterhead] = useState<string | null>(null);
 
   const loadData = useCallback(async () => {
     try {
@@ -109,6 +115,8 @@ export default function SuratPenawaranPage() {
       }
 
       const detail: DataPenawaran = result.data;
+      const letterheadResponse = await fetch("/api/letterhead", { cache: "no-store" });
+      if (letterheadResponse.ok) setLetterhead((await letterheadResponse.json()).imageUrl ?? null);
       console.log(
       "Tanggal pengiriman dari database:", 
       detail.surat_penawaran?.tanggal_dikirim
@@ -122,6 +130,7 @@ export default function SuratPenawaranPage() {
         setTanggalSurat(tanggalInput(surat.tanggal_surat));
         setTanggalDikirim(tanggalInput(surat.tanggal_dikirim ?? ""));
         setCatatan(surat.catatan ?? "");
+        setTujuanSurat(surat.tujuan_surat ?? detail.tujuan_surat_tersedia.find((tujuan) => tujuan.isDefault)?.nama ?? "");
 
         const hargaAwal: Record<string, string> = {};
 
@@ -232,6 +241,7 @@ async function simpanDraft() {
           tanggal_surat: tanggalSurat,
           tanggal_dikirim: tanggalDikirim || null,
           catatan,
+          tujuan_surat: tujuanSurat,
           items,
         }),
       }
@@ -291,6 +301,7 @@ async function simpanDraft() {
         tanggal_surat: tanggalSurat,
         tanggal_dikirim: tanggalDikirim || null,
         catatan,
+        tujuan_surat: tujuanSurat,
         items: surat.items.map((item) => ({
           id: item.id,
           harga_satuan: harga[item.id]?.trim() || null,
@@ -355,7 +366,7 @@ async function simpanDraft() {
     return;
   }
 
-window.print();
+printDocument();
 }
 
   if (loading) {
@@ -441,7 +452,7 @@ window.print();
 
           <p className="mt-2 text-sm text-gray-500">
             Sistem akan membuat nomor surat otomatis dengan format
-            001/KOP-PLN-PELITA/XI/2026 ketika Anda menekan tombol berikut.
+            001/KKP/SKL/XI/2026 ketika Anda menekan tombol berikut.
           </p>
 
           <button
@@ -467,14 +478,12 @@ window.print();
             id="area-cetak"
             className="rounded-lg border bg-white p-5 shadow-sm md:p-8"
           >
-            <div className="mb-6 border-b-2 border-black pb-4 text-center">
-              <h2 className="text-xl font-bold uppercase">
-                KOPERASI KONSUMEN KARYAWAN PLN PELITA
-              </h2>
-              <p className="mt-1 text-sm">
-                SURAT PENAWARAN HARGA
-              </p>
+            <div className="border-b-2 border-black pb-4">
+              <Letterhead imageUrl={letterhead} />
             </div>
+            <p className="mb-6 mt-3 text-center text-sm font-semibold">
+              SURAT PENAWARAN HARGA
+            </p>
 
             <div className="mb-6 grid gap-4 md:grid-cols-2">
               <div>
@@ -517,12 +526,14 @@ window.print();
               <p>
                 Kepada Yth.
               </p>
-              <p className="font-semibold">
-                PT PLN (Persero) - {data.nama_unit}
-              </p>
-              <p>
-                Perihal: Penawaran Harga {data.nama_pengadaan}
-              </p>
+              {isDraft ? <>
+                <select aria-label="Tujuan surat penawaran" className="max-w-full rounded-md border border-gray-400 bg-white px-2 py-1 font-semibold print:hidden" value={tujuanSurat} onChange={(event) => setTujuanSurat(event.target.value)}>
+                  {!tujuanSurat && <option value="">Pilih tujuan surat</option>}
+                  {data.tujuan_surat_tersedia.map((tujuan) => <option key={tujuan.id} value={tujuan.nama}>{tujuan.nama}</option>)}
+                </select>
+                <p className="hidden font-semibold print:block">{tujuanSurat}</p>
+              </> : <p className="font-semibold">{surat.tujuan_surat || data.tujuan_surat_tersedia.find((tujuan) => tujuan.isDefault)?.nama}</p>}
+              <p>Perihal: Informasi Harga</p>
               <p className="pt-3">
                 Dengan hormat,
               </p>
@@ -659,7 +670,7 @@ window.print();
 
           <section className="space-y-4 no-print">
             {!data.penanda_tangan && <p className="rounded border border-amber-300 p-3">Pejabat penanda tangan belum dipilih. Admin dapat mengisi NIP, nama, jabatan, lalu mencentang pejabat di <Link className="underline" href="/pengaturan">Pengaturan Pegawai</Link>. Setelah itu muat ulang surat.</p>}
-            <p className="text-sm text-gray-500">Cetak menggunakan kertas A4 portrait. Pilih Simpan sebagai PDF pada dialog cetak.</p>
+            <p className="text-sm text-gray-500">Cetak menggunakan kertas A4 portrait. Pada dialog cetak, pilih Simpan sebagai PDF. Untuk menghilangkan URL, tanggal, jam, dan nomor halaman dari browser, matikan Headers and footers di More settings.</p>
             {isEditable && (
               <div className="grid max-w-2xl gap-4 rounded-lg border bg-white p-4 sm:grid-cols-2">
                 <div>
@@ -695,10 +706,13 @@ window.print();
             )}
 
             {surat.status === "Surat Terkirim" && (
-              <div className="rounded-lg border border-blue-200 bg-blue-50 p-4 text-sm text-blue-800">
+              <div className="flex flex-wrap items-center justify-between gap-3 rounded-lg border border-blue-200 bg-blue-50 p-4 text-sm text-blue-800">
                 Surat sudah dikirim pada tanggal{" "}
                 <strong>{formatTanggal(surat.tanggal_dikirim ?? "")}</strong>.
                 Draft sudah dikunci dan tidak dapat diedit.
+                <Link href={`/monitoring/${id}/kontrak`} className="rounded-lg bg-cyan-700 px-4 py-2 font-semibold text-white hover:bg-cyan-800">
+                  {["Kontrak Dibuat", "Proses Belanja Barang/Jasa", "Pengadaan Siap Dikirim", "Barang Terkirim", "Penagihan", "Sudah Dibayar", "Pekerjaan Selesai"].includes(data.status_permintaan) ? "Lihat Data Kontrak" : "Input Data Kontrak"}
+                </Link>
               </div>
             )}
 
@@ -751,7 +765,13 @@ window.print();
         @media print {
           @page {
             size: A4 portrait;
-            margin: 15mm;
+            margin: 0;
+            @top-left { content: ""; }
+            @top-center { content: ""; }
+            @top-right { content: ""; }
+            @bottom-left { content: ""; }
+            @bottom-center { content: ""; }
+            @bottom-right { content: ""; }
           }
 
           body {
@@ -767,15 +787,27 @@ window.print();
             padding: 0 !important;
           }
           #area-cetak {
+            box-sizing: border-box;
             width: 100%;
             border: none !important;
             border-radius: 0 !important;
             box-shadow: none !important;
-            padding: 0 !important;
+            padding: 15mm !important;
             background: white !important;
             color: black !important;
             font-size: 11pt;
+            font-family: "Times New Roman", Times, serif;
           }
+          #area-cetak .letterhead {
+            grid-template-columns: 32mm minmax(0, 1fr);
+            gap: 2mm;
+            font-family: "Times New Roman", Times, serif;
+          }
+          #area-cetak .letterhead-logo { height: 34mm; }
+          #area-cetak .letterhead-name { font-size: 11pt; }
+          #area-cetak .letterhead-title { font-size: 22pt; line-height: 1; }
+          #area-cetak .letterhead-address,
+          #area-cetak .letterhead-email { font-size: 9pt; line-height: 1.2; }
           #area-cetak * { color: black !important; }
           #area-cetak .overflow-x-auto { overflow: visible !important; }
           #area-cetak table { table-layout: fixed; width: 100%; font-size: 9pt; }

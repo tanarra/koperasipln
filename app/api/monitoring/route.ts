@@ -11,6 +11,7 @@ export async function GET() {
       include: {
         unit_pln: true,
         procurement_request_items: true,
+        kontrak_pengadaan: { select: { id: true } },
       },
       orderBy: {
         created_at: "desc",
@@ -25,6 +26,7 @@ export async function GET() {
       nama_pengadaan: item.nama_pengadaan,
       jumlah_item: item.procurement_request_items.length,
       status: item.status,
+      ada_kontrak: Boolean(item.kontrak_pengadaan),
 
       // Waktu pengiriman barang/jasa
       tanggal_pengiriman: item.tanggal_pengiriman
@@ -59,6 +61,15 @@ export async function GET() {
       referensiHargaSelesai: data.filter(
         (item) => item.status === "Referensi Harga Selesai"
       ).length,
+
+      kontrakDibuat: data.filter(
+        (item) => item.status === "Kontrak Dibuat"
+      ).length,
+
+      penagihan: data.filter((item) => item.status === "Penagihan").length,
+      sudahDibayar: data.filter((item) => item.status === "Sudah Dibayar").length,
+      pekerjaanSelesai: data.filter((item) => item.status === "Pekerjaan Selesai").length,
+      barangTerkirim: data.filter((item) => item.status === "Barang Terkirim").length,
 
       penawaranDisetujui: data.filter(
         (item) => item.status === "Penawaran Disetujui"
